@@ -8,7 +8,7 @@ from collections import Counter, defaultdict
 
 import numpy as np
 
-from src.common.schemas import Chunk, RetrievedChunk
+from src.schemas.chunk import Chunk, RetrievedChunk
 from src.retrieval.corpus import indexed_text
 
 # Decimals stay whole ("7,5"). Arabic diacritics are not \w, so they are listed
