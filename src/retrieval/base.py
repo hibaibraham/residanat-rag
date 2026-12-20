@@ -1,7 +1,4 @@
-"""Base retriever interface.
-Owner: Rihem (R2)
-Contract frozen after 29 Nov 2026 - all retrievers must implement this protocol.
-"""
+
 from typing import Protocol
 
 from src.schemas.chunk import RetrievedChunk
