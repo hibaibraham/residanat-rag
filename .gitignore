@@ -1,10 +1,54 @@
+# Python
 .venv/
+venv/
 __pycache__/
 *.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
 .env
+.env.local
+
+# Notebooks
 .ipynb_checkpoints/
+*_outputs/
+
+# Data (large files kept out of git)
 data/raw/
 data/processed/
 indexes/
 *.bz2
+*.gz
+*.zip
+*.tar
 *.pdf
+*.jsonl.gz
+
+# Models
+models/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# Results
+results/
+experiments/
+wandb/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
