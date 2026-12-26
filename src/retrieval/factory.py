@@ -1,10 +1,11 @@
-#build_retriever("hybrid_rerank", chunks), utilisable aussi en ligne de commande.
+# build_retriever("hybrid_rerank", chunks), utilisable aussi en ligne de commande.
 
 """Build the four compared configurations by name.
 
 Try one from the command line:
     python -m src.retrieval.factory data/processed/chunks.jsonl "question" --config hybrid
 """
+
 from __future__ import annotations
 
 import argparse
@@ -21,8 +22,9 @@ from src.retrieval.reranker import RerankedRetriever
 RetrieverName = Literal["bm25", "dense", "hybrid", "hybrid_rerank"]
 
 
-def build_retriever(name: RetrieverName, chunks: list[Chunk],
-                    dense_model: str = DEFAULT_MODEL) -> Retriever:
+def build_retriever(
+    name: RetrieverName, chunks: list[Chunk], dense_model: str = DEFAULT_MODEL
+) -> Retriever:
     if name == "bm25":
         return BM25Retriever(chunks)
     if name == "dense":

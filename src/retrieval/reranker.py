@@ -1,8 +1,10 @@
-#cross-encoder multilingue.
+# cross-encoder multilingue.
 """Cross-encoder reranking on top of any retriever."""
+
 from __future__ import annotations
 
-from typing import Protocol, Sequence
+from collections.abc import Sequence
+from typing import Protocol
 
 from src.common.schemas import RetrievedChunk, Retriever
 from src.retrieval.corpus import indexed_text
@@ -17,12 +19,18 @@ class PairScorer(Protocol):
 
 
 class RerankedRetriever:
-    def __init__(self, base: Retriever, model_name: str = DEFAULT_MODEL,
-                 candidates: int = 20, scorer: PairScorer | None = None):
+    def __init__(
+        self,
+        base: Retriever,
+        model_name: str = DEFAULT_MODEL,
+        candidates: int = 20,
+        scorer: PairScorer | None = None,
+    ):
         self.base = base
         self.candidates = candidates
         if scorer is None:
             from sentence_transformers import CrossEncoder  # slow import
+
             scorer = CrossEncoder(model_name, max_length=512)
         self.scorer = scorer
 
@@ -30,8 +38,11 @@ class RerankedRetriever:
         hits = self.base.search(query, max(k, self.candidates))
         if not hits:
             return []
-        scores = self.scorer.predict([(query, indexed_text(h.chunk)) for h in hits],
-                                     show_progress_bar=False)
-        ranked = sorted(zip(hits, scores), key=lambda pair: -float(pair[1]))[:k]
-        return [RetrievedChunk(chunk=h.chunk, score=float(s), rank=r)
-                for r, (h, s) in enumerate(ranked, start=1)]
+        scores = self.scorer.predict(
+            [(query, indexed_text(h.chunk)) for h in hits], show_progress_bar=False
+        )
+        ranked = sorted(zip(hits, scores, strict=False), key=lambda pair: -float(pair[1]))[:k]
+        return [
+            RetrievedChunk(chunk=h.chunk, score=float(s), rank=r)
+            for r, (h, s) in enumerate(ranked, start=1)
+        ]

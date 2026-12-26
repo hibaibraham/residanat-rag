@@ -1,4 +1,5 @@
 """Offline tests: the neural models are replaced by small fakes."""
+
 import numpy as np
 import pytest
 
@@ -24,6 +25,7 @@ CHUNKS = [
 
 class FakeEncoder:
     """Bag-of-words over a tiny vocabulary; records what it was given."""
+
     VOCAB = ["salbutamol", "metformine", "pression"]
 
     def __init__(self):
@@ -40,8 +42,10 @@ class FixedRetriever:
         self.ids = ids
 
     def search(self, query, k=10):
-        return [RetrievedChunk(chunk=chunk(c, c), score=0.0, rank=r)
-                for r, c in enumerate(self.ids[:k], start=1)]
+        return [
+            RetrievedChunk(chunk=chunk(c, c), score=0.0, rank=r)
+            for r, c in enumerate(self.ids[:k], start=1)
+        ]
 
 
 def ids(hits):
@@ -50,7 +54,11 @@ def ids(hits):
 
 def test_tokenize_french():
     assert tokenize("L'hypertension artérielle à 7,5 mmol") == [
-        "hypertension", "arterielle", "7,5", "mmol"]
+        "hypertension",
+        "arterielle",
+        "7,5",
+        "mmol",
+    ]
 
 
 def test_tokenize_keeps_arabic_words_whole():

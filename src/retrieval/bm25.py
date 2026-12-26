@@ -1,5 +1,6 @@
-#recherche par mots-clés, gère les accents et l'arabe.
+# recherche par mots-clés, gère les accents et l'arabe.
 """BM25 (Okapi) over an inverted index."""
+
 from __future__ import annotations
 
 import re
@@ -8,8 +9,8 @@ from collections import Counter, defaultdict
 
 import numpy as np
 
-from src.schemas.chunk import Chunk, RetrievedChunk
 from src.retrieval.corpus import indexed_text
+from src.schemas.chunk import Chunk, RetrievedChunk
 
 # Decimals stay whole ("7,5"). Arabic diacritics are not \w, so they are listed
 # explicitly, otherwise a vocalised word would be split into single letters.
@@ -65,5 +66,8 @@ class BM25Retriever:
                 scores[ids] += weights
         order = np.argsort(-scores, kind="stable")[:k]
         # No shared term means no result, rather than arbitrary chunks at score 0.
-        return [RetrievedChunk(chunk=self.chunks[i], score=float(scores[i]), rank=r)
-                for r, i in enumerate(order, start=1) if scores[i] > 0]
+        return [
+            RetrievedChunk(chunk=self.chunks[i], score=float(scores[i]), rank=r)
+            for r, i in enumerate(order, start=1)
+            if scores[i] > 0
+        ]

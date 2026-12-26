@@ -1,4 +1,5 @@
 """Tests for Chunk schema (R2)."""
+
 import pytest
 from pydantic import ValidationError
 
@@ -11,7 +12,7 @@ def test_chunk_minimal():
         id="test:doc1#1",
         text="Le diabète de type 2 est une maladie métabolique.",
         source="wikipedia_fr",
-        doc_title="Diabète de type 2"
+        doc_title="Diabète de type 2",
     )
     assert chunk.id == "test:doc1#1"
     assert chunk.lang == "fr"  # default
@@ -30,7 +31,7 @@ def test_chunk_full():
         lang="fr",
         version="2024-11",
         url="https://fr.wikipedia.org/wiki/Hypertension_artérielle",
-        module="cardiologie"
+        module="cardiologie",
     )
     assert chunk.module == "cardiologie"
     assert chunk.url is not None
@@ -49,20 +50,15 @@ def test_chunk_arabic():
         text="السكري من النوع الثاني هو مرض استقلابي مزمن",
         source="wikipedia_ar",
         doc_title="السكري",
-        lang="ar"
+        lang="ar",
     )
     assert chunk.lang == "ar"
 
 
 def test_retrieved_chunk():
     """Test RetrievedChunk wraps Chunk with score and rank."""
-    chunk = Chunk(
-        id="test:doc1#1",
-        text="Test text",
-        source="test",
-        doc_title="Test Doc"
-    )
-    
+    chunk = Chunk(id="test:doc1#1", text="Test text", source="test", doc_title="Test Doc")
+
     retrieved = RetrievedChunk(chunk=chunk, score=0.95, rank=1)
     assert retrieved.score == 0.95
     assert retrieved.rank == 1
@@ -74,13 +70,13 @@ def test_retrieved_chunk_ordering():
     chunk1 = Chunk(id="1", text="A", source="s", doc_title="D")
     chunk2 = Chunk(id="2", text="B", source="s", doc_title="D")
     chunk3 = Chunk(id="3", text="C", source="s", doc_title="D")
-    
+
     results = [
         RetrievedChunk(chunk=chunk1, score=0.5, rank=3),
         RetrievedChunk(chunk=chunk2, score=0.9, rank=1),
         RetrievedChunk(chunk=chunk3, score=0.7, rank=2),
     ]
-    
+
     sorted_results = sorted(results, key=lambda x: x.score, reverse=True)
     assert sorted_results[0].chunk.id == "2"
     assert sorted_results[1].chunk.id == "3"

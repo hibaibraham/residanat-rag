@@ -1,4 +1,5 @@
 """Prompts that force grounded answers: cite chunk ids, refuse when unsupported."""
+
 from __future__ import annotations
 
 import re
@@ -8,8 +9,12 @@ from src.common.schemas import Lang, RetrievedChunk
 REFUSAL_TOKEN = "[NO_ANSWER]"
 CITATION_RE = re.compile(r"\[([^\[\]\s]+#\d+)\]")
 
-_LANG_NAME = {"fr": "French", "en": "English", "ar": "Arabic (Modern Standard)",
-              "darija": "Arabic (Modern Standard)"}
+_LANG_NAME = {
+    "fr": "French",
+    "en": "English",
+    "ar": "Arabic (Modern Standard)",
+    "darija": "Arabic (Modern Standard)",
+}
 
 SYSTEM_OPEN = """You are a study assistant for the Tunisian medical residency exam (résidanat).
 Rules:
@@ -44,8 +49,9 @@ def open_prompt(question: str, chunks: list[RetrievedChunk], lang: Lang) -> tupl
     return system, user
 
 
-def mcq_prompt(question: str, options: dict[str, str], chunks: list[RetrievedChunk],
-               lang: Lang) -> tuple[str, str]:
+def mcq_prompt(
+    question: str, options: dict[str, str], chunks: list[RetrievedChunk], lang: Lang
+) -> tuple[str, str]:
     system = SYSTEM_MCQ.format(refusal=REFUSAL_TOKEN, lang_name=_LANG_NAME[lang])
     opts = "\n".join(f"{k}. {v}" for k, v in sorted(options.items()))
     user = f"CONTEXT:\n{format_context(chunks)}\n\nQUESTION: {question}\nOPTIONS:\n{opts}"
@@ -54,8 +60,10 @@ def mcq_prompt(question: str, options: dict[str, str], chunks: list[RetrievedChu
 
 def no_context_prompt(question: str, lang: Lang) -> tuple[str, str]:
     """Baseline B0 (LLM only, no retrieval)."""
-    system = ("You are a study assistant for the Tunisian medical residency exam. "
-              f"Answer concisely in {_LANG_NAME[lang]}. If you do not know, reply {REFUSAL_TOKEN}.")
+    system = (
+        "You are a study assistant for the Tunisian medical residency exam. "
+        f"Answer concisely in {_LANG_NAME[lang]}. If you do not know, reply {REFUSAL_TOKEN}."
+    )
     return system, f"QUESTION: {question}"
 
 

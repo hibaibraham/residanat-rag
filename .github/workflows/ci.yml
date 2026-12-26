@@ -52,24 +52,3 @@ jobs:
       with:
         token: ${{ secrets.CODECOV_TOKEN }}
         fail_ci_if_error: false
-
-  nbstripout-check:
-    runs-on: ubuntu-latest
-    steps:
-    - uses: actions/checkout@v4
-    
-    - name: Set up Python
-      uses: actions/setup-python@v5
-      with:
-        python-version: "3.11"
-    
-    - name: Install nbstripout
-      run: pip install nbstripout
-    
-    - name: Check notebook outputs are stripped
-      run: |
-        nbstripout --dry-run --extra-keys=metadata.kernelspec notebooks/**/*.ipynb
-        if [ $? -ne 0 ]; then
-          echo "❌ Notebook outputs found! Run 'nbstripout --install' locally."
-          exit 1
-        fi

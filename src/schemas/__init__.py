@@ -1,5 +1,8 @@
-"""Data schemas for the RAG system."""
-from src.schemas.chunk import Chunk, RetrievedChunk
-from src.schemas.question import Question, Answer
+"""Data schemas for the RAG system.
 
-__all__ = ["Chunk", "RetrievedChunk", "Question", "Answer"]
+Re-exports from src.common.schemas for compatibility.
+"""
+
+from src.common.schemas import Answer, Chunk, Question, RetrievedChunk, Retriever
+
+__all__ = ["Chunk", "RetrievedChunk", "Question", "Answer", "Retriever"]
