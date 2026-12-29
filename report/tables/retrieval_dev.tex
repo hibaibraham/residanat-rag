@@ -1,0 +1,15 @@
+\begin{tabular}{llcccccccc}
+\toprule
+ & & \multicolumn{4}{c}{MRR@10} & \multicolumn{4}{c}{Hit@5} \\
+Chunking & Retriever & FR & EN & AR & Mean & FR & EN & AR & Mean \\
+\midrule
+Fixed & BM25 & 0.42 & 0.29 & 0.08 & 0.27 & 0.58 & 0.33 & 0.08 & 0.33 \\
+Fixed & Dense & 0.42 & 0.62 & 0.31 & 0.45 & 0.67 & 0.83 & 0.50 & 0.67 \\
+Fixed & Hybrid & 0.53 & 0.47 & 0.32 & 0.44 & 0.75 & 0.83 & 0.50 & 0.69 \\
+Fixed & Hybrid + rerank & 0.68 & 0.82 & 0.44 & 0.65 & 0.83 & 0.92 & 0.67 & 0.81 \\
+Structure & BM25 & 0.44 & 0.29 & 0.08 & 0.27 & 0.50 & 0.42 & 0.08 & 0.33 \\
+Structure & Dense & 0.58 & 0.61 & 0.42 & 0.54 & 0.75 & 0.75 & 0.50 & 0.67 \\
+Structure & Hybrid & 0.58 & 0.50 & 0.42 & 0.50 & 0.75 & 0.67 & 0.50 & 0.64 \\
+Structure & Hybrid + rerank & 0.68 & 0.94 & 0.44 & 0.69 & 0.83 & 1.00 & 0.50 & 0.78 \\
+\bottomrule
+\end{tabular}
