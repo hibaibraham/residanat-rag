@@ -1,0 +1,67 @@
+# Code ownership for PR review automation
+# Each folder/file is owned by one person to avoid conflicts
+
+# Rihem's retrieval & indexing chain
+/src/ingestion/wikipedia.py @rihem-ben-tekaya
+/src/chunking/ @rihem-ben-tekaya
+/src/retrieval/ @rihem-ben-tekaya
+/src/training/rerank_pairs.py @rihem-ben-tekaya
+/src/training/train_reranker.py @rihem-ben-tekaya
+/src/evaluation/retrieval_metrics.py @rihem-ben-tekaya
+/src/evaluation/leakage_check.py @rihem-ben-tekaya
+/app/backend/ @rihem-ben-tekaya
+/scripts/download_data.sh @rihem-ben-tekaya
+/scripts/build_wiki_corpus.py @rihem-ben-tekaya
+/scripts/validate_questions.py @rihem-ben-tekaya
+/scripts/run_retrieval_grid.py @rihem-ben-tekaya
+/scripts/run_retrieval_test.py @rihem-ben-tekaya
+/scripts/reproduce_all.sh @rihem-ben-tekaya
+/configs/retrieval/ @rihem-ben-tekaya
+/results/retrieval/ @rihem-ben-tekaya
+/notebooks/rihem/ @rihem-ben-tekaya
+/requirements/retrieval.txt @rihem-ben-tekaya
+/data/eval/open_questions/fr_rihem.jsonl @rihem-ben-tekaya
+/data/eval/open_questions/ar_rihem.jsonl @rihem-ben-tekaya
+/data/eval/open_questions/en_rihem.jsonl @rihem-ben-tekaya
+/docs/licences.md @rihem-ben-tekaya
+/docs/api.md @rihem-ben-tekaya
+/docs/repro_check_rihem.md @rihem-ben-tekaya
+/docs/timesheet_rihem.md @rihem-ben-tekaya
+
+# Hiba's cross-lingual & generation chain
+/src/ingestion/pdf_guidelines.py @hibaibraham
+/src/crosslingual/ @hibaibraham
+/src/data_prep/ @hibaibraham
+/src/generation/ @hibaibraham
+/src/mcq/ @hibaibraham
+/src/training/crossling_pairs.py @hibaibraham
+/src/training/train_embedder.py @hibaibraham
+/src/evaluation/answer_metrics.py @hibaibraham
+/src/evaluation/llm_judge.py @hibaibraham
+/src/rag_pipeline.py @hibaibraham
+/app/frontend/ @hibaibraham
+/scripts/make_splits.py @hibaibraham
+/scripts/run_generation_exp.py @hibaibraham
+/configs/generation/ @hibaibraham
+/results/generation/ @hibaibraham
+/notebooks/hiba/ @hibaibraham
+/requirements/generation.txt @hibaibraham
+/data/eval/open_questions/fr_hiba.jsonl @hibaibraham
+/data/eval/open_questions/ar_hiba.jsonl @hibaibraham
+/data/eval/open_questions/en_hiba.jsonl @hibaibraham
+/data/eval/mediqal/ @hibaibraham
+/docs/question_guidelines.md @hibaibraham
+/docs/clinician_protocol.md @hibaibraham
+/docs/usage_generation.md @hibaibraham
+/docs/repro_check_hiba.md @hibaibraham
+/docs/timesheet_hiba.md @hibaibraham
+
+# Shared contracts (require approval from both)
+/src/common/schemas.py @rihem-ben-tekaya @hibaibraham
+
+# Project structure (created once by R1)
+/pyproject.toml @rihem-ben-tekaya
+/.gitignore @rihem-ben-tekaya
+/.github/ @rihem-ben-tekaya
+/README.md @rihem-ben-tekaya
+/Makefile @rihem-ben-tekaya

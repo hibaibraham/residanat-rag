@@ -1,10 +1,21 @@
 from src.common.schemas import Chunk, RetrievedChunk
-from src.generation.prompts import (REFUSAL_TOKEN, extract_citations, is_refusal,
-                                    mcq_prompt, open_prompt)
+from src.generation.prompts import (
+    REFUSAL_TOKEN,
+    extract_citations,
+    is_refusal,
+    mcq_prompt,
+    open_prompt,
+)
 
-RC = [RetrievedChunk(chunk=Chunk(id="wiki:Asthme#2", text="Le salbutamol...",
-                                 source="wikipedia_fr", doc_title="Asthme"),
-                     score=1.0, rank=1)]
+RC = [
+    RetrievedChunk(
+        chunk=Chunk(
+            id="wiki:Asthme#2", text="Le salbutamol...", source="wikipedia_fr", doc_title="Asthme"
+        ),
+        score=1.0,
+        rank=1,
+    )
+]
 
 
 def test_open_prompt_contains_ids_and_lang():

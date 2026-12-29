@@ -1,5 +1,6 @@
-#multilingual-e5-small, avec les embeddings gardés en cache dans indexes/.
+# multilingual-e5-small, avec les embeddings gardés en cache dans indexes/.
 """Multilingual dense retrieval: exact cosine search, embeddings cached on disk."""
+
 from __future__ import annotations
 
 import hashlib
@@ -24,7 +25,7 @@ class DenseRetriever:
         self,
         chunks: list[Chunk],
         model_name: str = DEFAULT_MODEL,
-        index_dir: Path | None = config.INDEX_DIR,   # None disables the cache
+        index_dir: Path | None = config.INDEX_DIR,  # None disables the cache
         batch_size: int = 32,
         encoder: Encoder | None = None,
     ):
@@ -33,6 +34,7 @@ class DenseRetriever:
         self.batch_size = batch_size
         if encoder is None:
             from sentence_transformers import SentenceTransformer  # slow import
+
             encoder = SentenceTransformer(model_name)
         self.encoder = encoder
         # E5 models are trained with these prefixes; BGE-M3 takes raw text.
@@ -42,9 +44,15 @@ class DenseRetriever:
         self.embeddings = self._load_or_build(index_dir)
 
     def _encode(self, texts: list[str], progress: bool = False) -> np.ndarray:
-        return np.asarray(self.encoder.encode(
-            texts, batch_size=self.batch_size, normalize_embeddings=True,
-            show_progress_bar=progress), dtype=np.float32)
+        return np.asarray(
+            self.encoder.encode(
+                texts,
+                batch_size=self.batch_size,
+                normalize_embeddings=True,
+                show_progress_bar=progress,
+            ),
+            dtype=np.float32,
+        )
 
     def _load_or_build(self, index_dir: Path | None) -> np.ndarray:
         texts = [self._passage_prefix + indexed_text(c) for c in self.chunks]
@@ -70,5 +78,7 @@ class DenseRetriever:
             return []
         scores = self.embeddings @ self._encode([self._query_prefix + query])[0]
         order = np.argsort(-scores, kind="stable")[:k]
-        return [RetrievedChunk(chunk=self.chunks[i], score=float(scores[i]), rank=r)
-                for r, i in enumerate(order, start=1)]
+        return [
+            RetrievedChunk(chunk=self.chunks[i], score=float(scores[i]), rank=r)
+            for r, i in enumerate(order, start=1)
+        ]

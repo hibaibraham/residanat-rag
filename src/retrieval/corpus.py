@@ -1,9 +1,10 @@
 """Load chunks produced by the chunking step (JSONL, one Chunk per line)."""
+
 from __future__ import annotations
 
 from pathlib import Path
 
-from src.common.schemas import Chunk
+from src.schemas.chunk import Chunk
 
 
 def load_chunks(path: str | Path) -> list[Chunk]:

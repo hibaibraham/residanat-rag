@@ -1,5 +1,6 @@
-#fusion RRF des deux
+# fusion RRF des deux
 """Hybrid retrieval with reciprocal rank fusion (RRF)."""
+
 from __future__ import annotations
 
 from collections import defaultdict
@@ -26,5 +27,7 @@ class HybridRetriever:
                 scores[hit.chunk.id] += 1 / (self.rrf_k + hit.rank)
                 chunks[hit.chunk.id] = hit.chunk
         top = sorted(scores, key=lambda cid: -scores[cid])[:k]
-        return [RetrievedChunk(chunk=chunks[cid], score=scores[cid], rank=r)
-                for r, cid in enumerate(top, start=1)]
+        return [
+            RetrievedChunk(chunk=chunks[cid], score=scores[cid], rank=r)
+            for r, cid in enumerate(top, start=1)
+        ]

@@ -1,4 +1,5 @@
 """LLM client: local Ollama first, Groq (OpenAI-compatible API) as fallback."""
+
 from __future__ import annotations
 
 import time
@@ -19,7 +20,7 @@ class LLMError(RuntimeError):
 @dataclass
 class LLMResponse:
     text: str
-    model: str          # "ollama:<name>" or "groq:<name>"
+    model: str  # "ollama:<name>" or "groq:<name>"
     latency_s: float
 
 
@@ -57,12 +58,12 @@ class LLMClient:
                 raise LLMError(f"Ollama failed and no Groq fallback: {e}") from e
             text = self._groq(messages, temperature, max_tokens, json_mode)
             model = f"groq:{self.groq_model}"
-        return LLMResponse(text=text.strip(), model=model,
-                           latency_s=time.perf_counter() - t0)
+        return LLMResponse(text=text.strip(), model=model, latency_s=time.perf_counter() - t0)
 
     def generate(self, system: str, user: str, **kw) -> LLMResponse:
-        return self.chat([{"role": "system", "content": system},
-                          {"role": "user", "content": user}], **kw)
+        return self.chat(
+            [{"role": "system", "content": system}, {"role": "user", "content": user}], **kw
+        )
 
     # --- backends ---------------------------------------------------------
     def _ollama(self, messages, temperature, max_tokens, json_mode) -> str:
@@ -70,8 +71,7 @@ class LLMClient:
             "model": self.model,
             "messages": messages,
             "stream": False,
-            "options": {"temperature": temperature, "num_predict": max_tokens,
-                        "seed": config.SEED},
+            "options": {"temperature": temperature, "num_predict": max_tokens, "seed": config.SEED},
         }
         if json_mode:
             payload["format"] = "json"
@@ -92,8 +92,9 @@ class LLMClient:
         }
         if json_mode:
             payload["response_format"] = {"type": "json_object"}
-        r = self.http.post(GROQ_URL, json=payload,
-                           headers={"Authorization": f"Bearer {self.groq_api_key}"})
+        r = self.http.post(
+            GROQ_URL, json=payload, headers={"Authorization": f"Bearer {self.groq_api_key}"}
+        )
         r.raise_for_status()
         try:
             return r.json()["choices"][0]["message"]["content"]
