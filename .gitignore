@@ -43,8 +43,14 @@ checkpoints/
 *.safetensors
 *.bin
 
-# Results
-results/
+# Results: only the CSV tables used in the report are versioned
+results/*
+!results/retrieval/
+results/retrieval/*
+!results/retrieval/*.csv
+!results/generation/
+results/generation/*
+!results/generation/*.csv
 experiments/
 wandb/
 
