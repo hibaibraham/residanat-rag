@@ -48,19 +48,20 @@ alternative, averaged over languages.}
 \input{tables/differences_dev}
 \end{table}
 
-\paragraph{Reranking gives the largest gain.} The reranker raises the mean MRR@10 from 0.50 to
-0.69 with structure-aware chunks and from 0.44 to 0.65 with fixed-size chunks
+\paragraph{Reranking gives the largest gain.} The reranker raises the mean MRR@10 from 0.43 to
+0.63 with structure-aware chunks and from 0.40 to 0.62 with fixed-size chunks
 (Table~\ref{tab:retrieval-dev}). Its advantage over every system without reranking has an interval
 above zero (Table~\ref{tab:differences-dev}). These intervals are optimistic, because the selected
 system is evaluated on the questions used to select it.
 
-\paragraph{Fusion alone does not help on average.} Hybrid retrieval does not improve on dense
-retrieval. In Arabic BM25 usually returns nothing, so fusion adds no information. In English the
-weak lexical ranking lowers the MRR of the dense system.
+\paragraph{Fusion alone brings no clear gain.} Hybrid retrieval is slightly better than dense
+retrieval with fixed-size chunks and slightly worse with structure-aware chunks. In Arabic BM25
+usually returns nothing, so fusion adds almost no information. In English the weak lexical ranking
+lowers the MRR of the dense system.
 
-\paragraph{The chunking strategy is not settled.} Structure-aware chunks score slightly higher
-with the selected retriever, but the interval of the difference includes zero. We keep them
-because they also provide the section shown in citations.
+\paragraph{The chunking strategy is not settled.} With the selected retriever, both strategies
+obtain almost the same score. We keep structure-aware chunks because they also provide the section
+shown in citations.
 
 \subsection{Differences between languages}
 
@@ -68,21 +69,20 @@ BM25 fails almost completely in Arabic, as expected with a French corpus. For 11
 questions it returns no result at all. The only success comes from a question that contains the
 Latin-script term PaO$_2$/FiO$_2$.
 
-Arabic remains the weakest language for every system. With the selected configuration, the
-reference passage is missing from the first ten results for 6 of the 12 Arabic questions, against 2
-in French and none in English. Improving Arabic retrieval is therefore the main objective of the
-cross-lingual experiments.
+Arabic is the weakest language for every system. With the selected configuration, the reference
+passage is missing from the first ten results for 6 of the 12 Arabic questions, against 2 in
+French and 2 in English. Improving Arabic retrieval is therefore the main objective of the
+cross-lingual experiments. The scores in French (0.68) and English (0.74) are too close to be
+separated with 12 questions.
 
-The higher scores in English should not be read as an advantage of English over French. Several
-French questions deliberately use a synonym that differs from the title of the article, while
-their English versions use the standard term. For example, the French question on Guillain-Barré
-syndrome calls it \emph{polyradiculonévrite aiguë}. The system misses this question in French but
-ranks the reference passage first in English and Arabic. This suggests that medical synonyms are a
-source of error independent of the language.
+Medical synonyms are another source of errors. Some questions deliberately avoid the term used in
+the title of the article. The question that describes Hirschsprung disease as \emph{congenital
+aganglionic megacolon} is missed in all three languages, although the corpus contains an article
+on this disease.
 
 \subsection{Cost}
 
-Without reranking, a query takes about 30~ms or less. Reranking 20 passages takes about 2~s on a
+Without reranking, a query takes between 20 and 45~ms with dense or hybrid retrieval, and less than 1~ms with BM25. Reranking 20 passages takes about 2~s on a
 laptop CPU. This is acceptable for the 30~s target of the assistant, where generation dominates.
 
 \subsection{Limitations}
