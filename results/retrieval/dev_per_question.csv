@@ -1,0 +1,289 @@
+chunking,retriever,question_id,lang,module,mrr,top1,gold
+fixed,bm25,HEM01-fr,fr,hematologie,0.1111,wiki:Drépanocytose#53,wiki:Drépanocytose#1
+fixed,bm25,HEM05-fr,fr,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
+fixed,bm25,HEM09-fr,fr,hematologie,0.5,wiki:Thrombopénie#3,wiki:Thrombopénie#1
+fixed,bm25,PED05-fr,fr,pediatrie,0.25,wiki:Mucoviscidose#5,wiki:Mucoviscidose#2
+fixed,bm25,PED07-fr,fr,pediatrie,1.0,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#1
+fixed,bm25,PED09-fr,fr,pediatrie,0.0,wiki:Maladie_de_Hirschsprung#1,wiki:Maladie_de_Hirschsprung#2
+fixed,bm25,NEU01-fr,fr,neurologie,0.0,wiki:Accident_vasculaire_cérébral#29,wiki:Accident_vasculaire_cérébral#7 wiki:Accident_vasculaire_cérébral#8
+fixed,bm25,NEU03-fr,fr,neurologie,0.0,wiki:Maladie_de_Parkinson#44,wiki:Maladie_de_Parkinson#1
+fixed,bm25,NEU05-fr,fr,neurologie,0.0,wiki:Croup#3,wiki:Syndrome_de_Guillain-Barré#5
+fixed,bm25,URG06-fr,fr,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+fixed,bm25,URG07-fr,fr,urgences_reanimation,0.2,wiki:Pancréatite_aiguë#6,wiki:Pancréatite_aiguë#2
+fixed,bm25,URG08-fr,fr,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+fixed,bm25,HEM01-en,en,hematologie,0.0,wiki:Drépanocytose#62,wiki:Drépanocytose#1
+fixed,bm25,HEM05-en,en,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
+fixed,bm25,HEM09-en,en,hematologie,0.0,wiki:Néphroangiosclérose#34,wiki:Thrombopénie#1
+fixed,bm25,PED05-en,en,pediatrie,0.0,wiki:Mucoviscidose#98,wiki:Mucoviscidose#2
+fixed,bm25,PED07-en,en,pediatrie,1.0,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#1
+fixed,bm25,PED09-en,en,pediatrie,0.0,wiki:Maladie_de_Hirschsprung#3,wiki:Maladie_de_Hirschsprung#2
+fixed,bm25,NEU01-en,en,neurologie,0.0,wiki:Dengue#29,wiki:Accident_vasculaire_cérébral#7 wiki:Accident_vasculaire_cérébral#8
+fixed,bm25,NEU03-en,en,neurologie,0.0,wiki:Maladie_de_Parkinson#51,wiki:Maladie_de_Parkinson#1
+fixed,bm25,NEU05-en,en,neurologie,0.0,wiki:Syndrome_de_Guillain-Barré#26,wiki:Syndrome_de_Guillain-Barré#5
+fixed,bm25,URG06-en,en,urgences_reanimation,0.5,wiki:Syndrome_de_détresse_respiratoire_aigu#2,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+fixed,bm25,URG07-en,en,urgences_reanimation,0.0,wiki:Algie_vasculaire_de_la_face#7,wiki:Pancréatite_aiguë#2
+fixed,bm25,URG08-en,en,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+fixed,bm25,HEM01-ar,ar,hematologie,0.0,,wiki:Drépanocytose#1
+fixed,bm25,HEM05-ar,ar,hematologie,0.0,,wiki:Lymphome_de_Hodgkin#1
+fixed,bm25,HEM09-ar,ar,hematologie,0.0,,wiki:Thrombopénie#1
+fixed,bm25,PED05-ar,ar,pediatrie,0.0,,wiki:Mucoviscidose#2
+fixed,bm25,PED07-ar,ar,pediatrie,0.0,,wiki:Score_d'Apgar#1
+fixed,bm25,PED09-ar,ar,pediatrie,0.0,,wiki:Maladie_de_Hirschsprung#2
+fixed,bm25,NEU01-ar,ar,neurologie,0.0,,wiki:Accident_vasculaire_cérébral#7 wiki:Accident_vasculaire_cérébral#8
+fixed,bm25,NEU03-ar,ar,neurologie,0.0,,wiki:Maladie_de_Parkinson#1
+fixed,bm25,NEU05-ar,ar,neurologie,0.0,,wiki:Syndrome_de_Guillain-Barré#5
+fixed,bm25,URG06-ar,ar,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+fixed,bm25,URG07-ar,ar,urgences_reanimation,0.0,,wiki:Pancréatite_aiguë#2
+fixed,bm25,URG08-ar,ar,urgences_reanimation,0.0,,wiki:Torsion_testiculaire#1
+fixed,dense,HEM01-fr,fr,hematologie,1.0,wiki:Drépanocytose#1,wiki:Drépanocytose#1
+fixed,dense,HEM05-fr,fr,hematologie,0.5,wiki:Lymphome_de_Hodgkin#5,wiki:Lymphome_de_Hodgkin#1
+fixed,dense,HEM09-fr,fr,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
+fixed,dense,PED05-fr,fr,pediatrie,0.0,wiki:Hydatidose#4,wiki:Mucoviscidose#2
+fixed,dense,PED07-fr,fr,pediatrie,0.5,wiki:Score_d'Apgar#3,wiki:Score_d'Apgar#1
+fixed,dense,PED09-fr,fr,pediatrie,0.0,wiki:Syndrome_du_bébé_secoué#19,wiki:Maladie_de_Hirschsprung#2
+fixed,dense,NEU01-fr,fr,neurologie,0.5,wiki:Accident_vasculaire_cérébral#3,wiki:Accident_vasculaire_cérébral#7 wiki:Accident_vasculaire_cérébral#8
+fixed,dense,NEU03-fr,fr,neurologie,0.0,wiki:Maladie_de_Parkinson#33,wiki:Maladie_de_Parkinson#1
+fixed,dense,NEU05-fr,fr,neurologie,0.0,wiki:Pyélonéphrite_aiguë#5,wiki:Syndrome_de_Guillain-Barré#5
+fixed,dense,URG06-fr,fr,urgences_reanimation,0.3333,wiki:Syndrome_de_détresse_respiratoire_aigu#5,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+fixed,dense,URG07-fr,fr,urgences_reanimation,0.25,wiki:Pancréatite_aiguë#3,wiki:Pancréatite_aiguë#2
+fixed,dense,URG08-fr,fr,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+fixed,dense,HEM01-en,en,hematologie,0.3333,wiki:Sclérose_latérale_amyotrophique#6,wiki:Drépanocytose#1
+fixed,dense,HEM05-en,en,hematologie,0.5,wiki:Lymphome_de_Hodgkin#5,wiki:Lymphome_de_Hodgkin#1
+fixed,dense,HEM09-en,en,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
+fixed,dense,PED05-en,en,pediatrie,0.0,wiki:Mucoviscidose#50,wiki:Mucoviscidose#2
+fixed,dense,PED07-en,en,pediatrie,1.0,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#1
+fixed,dense,PED09-en,en,pediatrie,1.0,wiki:Maladie_de_Hirschsprung#2,wiki:Maladie_de_Hirschsprung#2
+fixed,dense,NEU01-en,en,neurologie,1.0,wiki:Accident_vasculaire_cérébral#7,wiki:Accident_vasculaire_cérébral#7 wiki:Accident_vasculaire_cérébral#8
+fixed,dense,NEU03-en,en,neurologie,0.0,wiki:Maladie_de_Parkinson#38,wiki:Maladie_de_Parkinson#1
+fixed,dense,NEU05-en,en,neurologie,1.0,wiki:Syndrome_de_Guillain-Barré#5,wiki:Syndrome_de_Guillain-Barré#5
+fixed,dense,URG06-en,en,urgences_reanimation,0.25,wiki:Syndrome_de_détresse_respiratoire_aigu#2,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+fixed,dense,URG07-en,en,urgences_reanimation,0.3333,wiki:Pancréatite_aiguë#4,wiki:Pancréatite_aiguë#2
+fixed,dense,URG08-en,en,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+fixed,dense,HEM01-ar,ar,hematologie,0.0,wiki:Lymphome_non_hodgkinien#5,wiki:Drépanocytose#1
+fixed,dense,HEM05-ar,ar,hematologie,0.3333,wiki:Lymphome_de_Hodgkin#6,wiki:Lymphome_de_Hodgkin#1
+fixed,dense,HEM09-ar,ar,hematologie,0.0,wiki:Insuffisance_rénale_chronique_chez_l'humain#5,wiki:Thrombopénie#1
+fixed,dense,PED05-ar,ar,pediatrie,0.0,wiki:Colique_néphrétique#6,wiki:Mucoviscidose#2
+fixed,dense,PED07-ar,ar,pediatrie,1.0,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#1
+fixed,dense,PED09-ar,ar,pediatrie,0.0,wiki:Maladie_de_Hirschsprung#6,wiki:Maladie_de_Hirschsprung#2
+fixed,dense,NEU01-ar,ar,neurologie,0.5,wiki:Accident_vasculaire_cérébral#10,wiki:Accident_vasculaire_cérébral#7 wiki:Accident_vasculaire_cérébral#8
+fixed,dense,NEU03-ar,ar,neurologie,0.0,wiki:Maladie_à_corps_de_Lewy#12,wiki:Maladie_de_Parkinson#1
+fixed,dense,NEU05-ar,ar,neurologie,0.5,wiki:Syndrome_de_Guillain-Barré#4,wiki:Syndrome_de_Guillain-Barré#5
+fixed,dense,URG06-ar,ar,urgences_reanimation,0.3333,wiki:Syndrome_de_détresse_respiratoire_aigu#5,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+fixed,dense,URG07-ar,ar,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#2,wiki:Pancréatite_aiguë#2
+fixed,dense,URG08-ar,ar,urgences_reanimation,0.0,wiki:Oreillons#3,wiki:Torsion_testiculaire#1
+fixed,hybrid,HEM01-fr,fr,hematologie,0.5,wiki:Drépanocytose#53,wiki:Drépanocytose#1
+fixed,hybrid,HEM05-fr,fr,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
+fixed,hybrid,HEM09-fr,fr,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
+fixed,hybrid,PED05-fr,fr,pediatrie,0.0,wiki:Hépatite_C#13,wiki:Mucoviscidose#2
+fixed,hybrid,PED07-fr,fr,pediatrie,1.0,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#1
+fixed,hybrid,PED09-fr,fr,pediatrie,0.25,wiki:Coma#18,wiki:Maladie_de_Hirschsprung#2
+fixed,hybrid,NEU01-fr,fr,neurologie,0.25,wiki:Accident_vasculaire_cérébral#29,wiki:Accident_vasculaire_cérébral#7 wiki:Accident_vasculaire_cérébral#8
+fixed,hybrid,NEU03-fr,fr,neurologie,0.0,wiki:Maladie_de_Parkinson#44,wiki:Maladie_de_Parkinson#1
+fixed,hybrid,NEU05-fr,fr,neurologie,0.0,wiki:Poliomyélite#42,wiki:Syndrome_de_Guillain-Barré#5
+fixed,hybrid,URG06-fr,fr,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+fixed,hybrid,URG07-fr,fr,urgences_reanimation,0.3333,wiki:Pancréatite_aiguë#6,wiki:Pancréatite_aiguë#2
+fixed,hybrid,URG08-fr,fr,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+fixed,hybrid,HEM01-en,en,hematologie,0.1667,wiki:Drépanocytose#62,wiki:Drépanocytose#1
+fixed,hybrid,HEM05-en,en,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
+fixed,hybrid,HEM09-en,en,hematologie,0.25,wiki:Hémolyse#9,wiki:Thrombopénie#1
+fixed,hybrid,PED05-en,en,pediatrie,0.0,wiki:Mucoviscidose#10,wiki:Mucoviscidose#2
+fixed,hybrid,PED07-en,en,pediatrie,1.0,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#1
+fixed,hybrid,PED09-en,en,pediatrie,0.2,wiki:Maladie_de_Hirschsprung#1,wiki:Maladie_de_Hirschsprung#2
+fixed,hybrid,NEU01-en,en,neurologie,0.5,wiki:Dengue#29,wiki:Accident_vasculaire_cérébral#7 wiki:Accident_vasculaire_cérébral#8
+fixed,hybrid,NEU03-en,en,neurologie,0.25,wiki:Maladie_de_Parkinson#51,wiki:Maladie_de_Parkinson#1
+fixed,hybrid,NEU05-en,en,neurologie,0.25,wiki:Syndrome_de_Guillain-Barré#1,wiki:Syndrome_de_Guillain-Barré#5
+fixed,hybrid,URG06-en,en,urgences_reanimation,0.5,wiki:Syndrome_de_détresse_respiratoire_aigu#2,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+fixed,hybrid,URG07-en,en,urgences_reanimation,0.5,wiki:Ictère#17,wiki:Pancréatite_aiguë#2
+fixed,hybrid,URG08-en,en,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+fixed,hybrid,HEM01-ar,ar,hematologie,0.0,wiki:Lymphome_non_hodgkinien#5,wiki:Drépanocytose#1
+fixed,hybrid,HEM05-ar,ar,hematologie,0.3333,wiki:Lymphome_de_Hodgkin#6,wiki:Lymphome_de_Hodgkin#1
+fixed,hybrid,HEM09-ar,ar,hematologie,0.0,wiki:Insuffisance_rénale_chronique_chez_l'humain#5,wiki:Thrombopénie#1
+fixed,hybrid,PED05-ar,ar,pediatrie,0.0,wiki:Colique_néphrétique#6,wiki:Mucoviscidose#2
+fixed,hybrid,PED07-ar,ar,pediatrie,1.0,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#1
+fixed,hybrid,PED09-ar,ar,pediatrie,0.0,wiki:Maladie_de_Hirschsprung#6,wiki:Maladie_de_Hirschsprung#2
+fixed,hybrid,NEU01-ar,ar,neurologie,0.5,wiki:Accident_vasculaire_cérébral#10,wiki:Accident_vasculaire_cérébral#7 wiki:Accident_vasculaire_cérébral#8
+fixed,hybrid,NEU03-ar,ar,neurologie,0.0,wiki:Maladie_à_corps_de_Lewy#12,wiki:Maladie_de_Parkinson#1
+fixed,hybrid,NEU05-ar,ar,neurologie,0.5,wiki:Syndrome_de_Guillain-Barré#4,wiki:Syndrome_de_Guillain-Barré#5
+fixed,hybrid,URG06-ar,ar,urgences_reanimation,0.5,wiki:Syndrome_de_détresse_respiratoire_aigu#5,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+fixed,hybrid,URG07-ar,ar,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#2,wiki:Pancréatite_aiguë#2
+fixed,hybrid,URG08-ar,ar,urgences_reanimation,0.0,wiki:Oreillons#3,wiki:Torsion_testiculaire#1
+fixed,hybrid_rerank,HEM01-fr,fr,hematologie,0.5,wiki:Drépanocytose#53,wiki:Drépanocytose#1
+fixed,hybrid_rerank,HEM05-fr,fr,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
+fixed,hybrid_rerank,HEM09-fr,fr,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
+fixed,hybrid_rerank,PED05-fr,fr,pediatrie,0.0,wiki:Hydatidose#7,wiki:Mucoviscidose#2
+fixed,hybrid_rerank,PED07-fr,fr,pediatrie,1.0,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#1
+fixed,hybrid_rerank,PED09-fr,fr,pediatrie,1.0,wiki:Maladie_de_Hirschsprung#2,wiki:Maladie_de_Hirschsprung#2
+fixed,hybrid_rerank,NEU01-fr,fr,neurologie,1.0,wiki:Accident_vasculaire_cérébral#7,wiki:Accident_vasculaire_cérébral#7 wiki:Accident_vasculaire_cérébral#8
+fixed,hybrid_rerank,NEU03-fr,fr,neurologie,1.0,wiki:Maladie_de_Parkinson#1,wiki:Maladie_de_Parkinson#1
+fixed,hybrid_rerank,NEU05-fr,fr,neurologie,0.0,wiki:Bronchiolite#6,wiki:Syndrome_de_Guillain-Barré#5
+fixed,hybrid_rerank,URG06-fr,fr,urgences_reanimation,0.5,wiki:Syndrome_de_détresse_respiratoire_aigu#2,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+fixed,hybrid_rerank,URG07-fr,fr,urgences_reanimation,0.2,wiki:Pancréatite_aiguë#8,wiki:Pancréatite_aiguë#2
+fixed,hybrid_rerank,URG08-fr,fr,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+fixed,hybrid_rerank,HEM01-en,en,hematologie,1.0,wiki:Drépanocytose#1,wiki:Drépanocytose#1
+fixed,hybrid_rerank,HEM05-en,en,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
+fixed,hybrid_rerank,HEM09-en,en,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
+fixed,hybrid_rerank,PED05-en,en,pediatrie,0.0,wiki:Sphérocytose#2,wiki:Mucoviscidose#2
+fixed,hybrid_rerank,PED07-en,en,pediatrie,1.0,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#1
+fixed,hybrid_rerank,PED09-en,en,pediatrie,1.0,wiki:Maladie_de_Hirschsprung#2,wiki:Maladie_de_Hirschsprung#2
+fixed,hybrid_rerank,NEU01-en,en,neurologie,1.0,wiki:Accident_vasculaire_cérébral#8,wiki:Accident_vasculaire_cérébral#7 wiki:Accident_vasculaire_cérébral#8
+fixed,hybrid_rerank,NEU03-en,en,neurologie,1.0,wiki:Maladie_de_Parkinson#1,wiki:Maladie_de_Parkinson#1
+fixed,hybrid_rerank,NEU05-en,en,neurologie,1.0,wiki:Syndrome_de_Guillain-Barré#5,wiki:Syndrome_de_Guillain-Barré#5
+fixed,hybrid_rerank,URG06-en,en,urgences_reanimation,0.3333,wiki:Syndrome_de_détresse_respiratoire_aigu#2,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+fixed,hybrid_rerank,URG07-en,en,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#2,wiki:Pancréatite_aiguë#2
+fixed,hybrid_rerank,URG08-en,en,urgences_reanimation,0.5,wiki:Oreillons#7,wiki:Torsion_testiculaire#1
+fixed,hybrid_rerank,HEM01-ar,ar,hematologie,0.5,wiki:Neutropénie#1,wiki:Drépanocytose#1
+fixed,hybrid_rerank,HEM05-ar,ar,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
+fixed,hybrid_rerank,HEM09-ar,ar,hematologie,0.0,wiki:Déficit_en_glucose-6-phosphate_déshydrogénase#8,wiki:Thrombopénie#1
+fixed,hybrid_rerank,PED05-ar,ar,pediatrie,0.0,wiki:Hépatite_C#13,wiki:Mucoviscidose#2
+fixed,hybrid_rerank,PED07-ar,ar,pediatrie,1.0,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#1
+fixed,hybrid_rerank,PED09-ar,ar,pediatrie,0.3333,wiki:Maladie_de_Hirschsprung#9,wiki:Maladie_de_Hirschsprung#2
+fixed,hybrid_rerank,NEU01-ar,ar,neurologie,0.5,wiki:Syndrome_du_bébé_secoué#22,wiki:Accident_vasculaire_cérébral#7 wiki:Accident_vasculaire_cérébral#8
+fixed,hybrid_rerank,NEU03-ar,ar,neurologie,0.0,wiki:Maladie_de_Parkinson#33,wiki:Maladie_de_Parkinson#1
+fixed,hybrid_rerank,NEU05-ar,ar,neurologie,0.5,wiki:Syndrome_de_Guillain-Barré#11,wiki:Syndrome_de_Guillain-Barré#5
+fixed,hybrid_rerank,URG06-ar,ar,urgences_reanimation,0.5,wiki:Syndrome_de_détresse_respiratoire_aigu#2,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+fixed,hybrid_rerank,URG07-ar,ar,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#2,wiki:Pancréatite_aiguë#2
+fixed,hybrid_rerank,URG08-ar,ar,urgences_reanimation,0.0,wiki:Oreillons#7,wiki:Torsion_testiculaire#1
+structure,bm25,HEM01-fr,fr,hematologie,0.1667,wiki:Anémie#10,wiki:Drépanocytose#1
+structure,bm25,HEM05-fr,fr,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
+structure,bm25,HEM09-fr,fr,hematologie,0.5,wiki:Thrombopénie#4,wiki:Thrombopénie#1
+structure,bm25,PED05-fr,fr,pediatrie,1.0,wiki:Mucoviscidose#2,wiki:Mucoviscidose#1 wiki:Mucoviscidose#2
+structure,bm25,PED07-fr,fr,pediatrie,0.5,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#2 wiki:Score_d'Apgar#3
+structure,bm25,PED09-fr,fr,pediatrie,0.0,wiki:Maladie_de_Hirschsprung#3,wiki:Maladie_de_Hirschsprung#5
+structure,bm25,NEU01-fr,fr,neurologie,0.0,wiki:Drépanocytose#9,wiki:Accident_vasculaire_cérébral#9
+structure,bm25,NEU03-fr,fr,neurologie,0.0,wiki:Maladie_de_Parkinson#45,wiki:Maladie_de_Parkinson#1
+structure,bm25,NEU05-fr,fr,neurologie,0.0,wiki:Otite_moyenne_aiguë#1,wiki:Syndrome_de_Guillain-Barré#5
+structure,bm25,URG06-fr,fr,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+structure,bm25,URG07-fr,fr,urgences_reanimation,0.1,wiki:Pancréatite_aiguë#10,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
+structure,bm25,URG08-fr,fr,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,bm25,HEM01-en,en,hematologie,0.0,wiki:Drépanocytose#59,wiki:Drépanocytose#1
+structure,bm25,HEM05-en,en,hematologie,0.5,wiki:Lymphome_de_Hodgkin#22,wiki:Lymphome_de_Hodgkin#1
+structure,bm25,HEM09-en,en,hematologie,0.0,wiki:Hémolyse#13,wiki:Thrombopénie#1
+structure,bm25,PED05-en,en,pediatrie,0.3333,wiki:Mucoviscidose#8,wiki:Mucoviscidose#1 wiki:Mucoviscidose#2
+structure,bm25,PED07-en,en,pediatrie,0.5,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#2 wiki:Score_d'Apgar#3
+structure,bm25,PED09-en,en,pediatrie,0.0,wiki:Maladie_de_Hirschsprung#6,wiki:Maladie_de_Hirschsprung#5
+structure,bm25,NEU01-en,en,neurologie,0.0,wiki:Lymphome_non_hodgkinien#21,wiki:Accident_vasculaire_cérébral#9
+structure,bm25,NEU03-en,en,neurologie,0.1,wiki:Syndrome_de_Guillain-Barré#18,wiki:Maladie_de_Parkinson#1
+structure,bm25,NEU05-en,en,neurologie,0.0,wiki:Syndrome_de_Guillain-Barré#29,wiki:Syndrome_de_Guillain-Barré#5
+structure,bm25,URG06-en,en,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+structure,bm25,URG07-en,en,urgences_reanimation,0.0,wiki:Algie_vasculaire_de_la_face#6,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
+structure,bm25,URG08-en,en,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,bm25,HEM01-ar,ar,hematologie,0.0,,wiki:Drépanocytose#1
+structure,bm25,HEM05-ar,ar,hematologie,0.0,,wiki:Lymphome_de_Hodgkin#1
+structure,bm25,HEM09-ar,ar,hematologie,0.0,,wiki:Thrombopénie#1
+structure,bm25,PED05-ar,ar,pediatrie,0.0,,wiki:Mucoviscidose#1 wiki:Mucoviscidose#2
+structure,bm25,PED07-ar,ar,pediatrie,0.0,,wiki:Score_d'Apgar#2 wiki:Score_d'Apgar#3
+structure,bm25,PED09-ar,ar,pediatrie,0.0,,wiki:Maladie_de_Hirschsprung#5
+structure,bm25,NEU01-ar,ar,neurologie,0.0,,wiki:Accident_vasculaire_cérébral#9
+structure,bm25,NEU03-ar,ar,neurologie,0.0,,wiki:Maladie_de_Parkinson#1
+structure,bm25,NEU05-ar,ar,neurologie,0.0,,wiki:Syndrome_de_Guillain-Barré#5
+structure,bm25,URG06-ar,ar,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+structure,bm25,URG07-ar,ar,urgences_reanimation,0.0,,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
+structure,bm25,URG08-ar,ar,urgences_reanimation,0.0,,wiki:Torsion_testiculaire#1
+structure,dense,HEM01-fr,fr,hematologie,0.5,wiki:Drépanocytose#50,wiki:Drépanocytose#1
+structure,dense,HEM05-fr,fr,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
+structure,dense,HEM09-fr,fr,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
+structure,dense,PED05-fr,fr,pediatrie,0.3333,wiki:Hydatidose#8,wiki:Mucoviscidose#1 wiki:Mucoviscidose#2
+structure,dense,PED07-fr,fr,pediatrie,0.5,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#2 wiki:Score_d'Apgar#3
+structure,dense,PED09-fr,fr,pediatrie,0.0,wiki:Diabète_gestationnel#10,wiki:Maladie_de_Hirschsprung#5
+structure,dense,NEU01-fr,fr,neurologie,1.0,wiki:Accident_vasculaire_cérébral#9,wiki:Accident_vasculaire_cérébral#9
+structure,dense,NEU03-fr,fr,neurologie,0.1111,wiki:Maladie_de_Parkinson#34,wiki:Maladie_de_Parkinson#1
+structure,dense,NEU05-fr,fr,neurologie,0.0,wiki:Choléra#5,wiki:Syndrome_de_Guillain-Barré#5
+structure,dense,URG06-fr,fr,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+structure,dense,URG07-fr,fr,urgences_reanimation,0.5,wiki:Pancréatite_aiguë#1,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
+structure,dense,URG08-fr,fr,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,dense,HEM01-en,en,hematologie,0.1429,wiki:Drépanocytose#13,wiki:Drépanocytose#1
+structure,dense,HEM05-en,en,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
+structure,dense,HEM09-en,en,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
+structure,dense,PED05-en,en,pediatrie,0.2,wiki:Hydatidose#8,wiki:Mucoviscidose#1 wiki:Mucoviscidose#2
+structure,dense,PED07-en,en,pediatrie,0.5,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#2 wiki:Score_d'Apgar#3
+structure,dense,PED09-en,en,pediatrie,0.3333,wiki:Maladie_de_Hirschsprung#1,wiki:Maladie_de_Hirschsprung#5
+structure,dense,NEU01-en,en,neurologie,0.1667,wiki:Accident_vasculaire_cérébral#4,wiki:Accident_vasculaire_cérébral#9
+structure,dense,NEU03-en,en,neurologie,0.0,wiki:Maladie_de_Parkinson#39,wiki:Maladie_de_Parkinson#1
+structure,dense,NEU05-en,en,neurologie,1.0,wiki:Syndrome_de_Guillain-Barré#5,wiki:Syndrome_de_Guillain-Barré#5
+structure,dense,URG06-en,en,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+structure,dense,URG07-en,en,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#4,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
+structure,dense,URG08-en,en,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,dense,HEM01-ar,ar,hematologie,0.0,wiki:Hémoglobine_glyquée#2,wiki:Drépanocytose#1
+structure,dense,HEM05-ar,ar,hematologie,0.5,wiki:Lymphome_de_Hodgkin#5,wiki:Lymphome_de_Hodgkin#1
+structure,dense,HEM09-ar,ar,hematologie,0.0,wiki:Aplasie_médullaire#5,wiki:Thrombopénie#1
+structure,dense,PED05-ar,ar,pediatrie,0.0,wiki:Colique_néphrétique#7,wiki:Mucoviscidose#1 wiki:Mucoviscidose#2
+structure,dense,PED07-ar,ar,pediatrie,0.5,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#2 wiki:Score_d'Apgar#3
+structure,dense,PED09-ar,ar,pediatrie,0.0,wiki:Maladie_de_Hirschsprung#3,wiki:Maladie_de_Hirschsprung#5
+structure,dense,NEU01-ar,ar,neurologie,1.0,wiki:Accident_vasculaire_cérébral#9,wiki:Accident_vasculaire_cérébral#9
+structure,dense,NEU03-ar,ar,neurologie,0.0,wiki:Mucoviscidose#52,wiki:Maladie_de_Parkinson#1
+structure,dense,NEU05-ar,ar,neurologie,1.0,wiki:Syndrome_de_Guillain-Barré#5,wiki:Syndrome_de_Guillain-Barré#5
+structure,dense,URG06-ar,ar,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+structure,dense,URG07-ar,ar,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#4,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
+structure,dense,URG08-ar,ar,urgences_reanimation,0.0,wiki:Insuffisance_rénale_aiguë#5,wiki:Torsion_testiculaire#1
+structure,hybrid,HEM01-fr,fr,hematologie,1.0,wiki:Drépanocytose#1,wiki:Drépanocytose#1
+structure,hybrid,HEM05-fr,fr,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
+structure,hybrid,HEM09-fr,fr,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
+structure,hybrid,PED05-fr,fr,pediatrie,1.0,wiki:Mucoviscidose#2,wiki:Mucoviscidose#1 wiki:Mucoviscidose#2
+structure,hybrid,PED07-fr,fr,pediatrie,0.5,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#2 wiki:Score_d'Apgar#3
+structure,hybrid,PED09-fr,fr,pediatrie,0.0,wiki:Maladie_de_Hirschsprung#3,wiki:Maladie_de_Hirschsprung#5
+structure,hybrid,NEU01-fr,fr,neurologie,0.2,wiki:Accident_vasculaire_cérébral#31,wiki:Accident_vasculaire_cérébral#9
+structure,hybrid,NEU03-fr,fr,neurologie,0.0,wiki:Maladie_de_Parkinson#45,wiki:Maladie_de_Parkinson#1
+structure,hybrid,NEU05-fr,fr,neurologie,0.0,wiki:Poliomyélite#55,wiki:Syndrome_de_Guillain-Barré#5
+structure,hybrid,URG06-fr,fr,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+structure,hybrid,URG07-fr,fr,urgences_reanimation,0.25,wiki:Pancréatite_aiguë#1,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
+structure,hybrid,URG08-fr,fr,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,hybrid,HEM01-en,en,hematologie,0.0,wiki:Drépanocytose#50,wiki:Drépanocytose#1
+structure,hybrid,HEM05-en,en,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
+structure,hybrid,HEM09-en,en,hematologie,0.5,wiki:Hémolyse#13,wiki:Thrombopénie#1
+structure,hybrid,PED05-en,en,pediatrie,0.5,wiki:Mucoviscidose#24,wiki:Mucoviscidose#1 wiki:Mucoviscidose#2
+structure,hybrid,PED07-en,en,pediatrie,0.5,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#2 wiki:Score_d'Apgar#3
+structure,hybrid,PED09-en,en,pediatrie,0.1111,wiki:Maladie_de_Hirschsprung#4,wiki:Maladie_de_Hirschsprung#5
+structure,hybrid,NEU01-en,en,neurologie,0.0,wiki:Hémorragie_méningée#5,wiki:Accident_vasculaire_cérébral#9
+structure,hybrid,NEU03-en,en,neurologie,1.0,wiki:Maladie_de_Parkinson#1,wiki:Maladie_de_Parkinson#1
+structure,hybrid,NEU05-en,en,neurologie,0.1429,wiki:Syndrome_de_Guillain-Barré#1,wiki:Syndrome_de_Guillain-Barré#5
+structure,hybrid,URG06-en,en,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+structure,hybrid,URG07-en,en,urgences_reanimation,0.25,wiki:Ictère#17,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
+structure,hybrid,URG08-en,en,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,hybrid,HEM01-ar,ar,hematologie,0.0,wiki:Hémoglobine_glyquée#2,wiki:Drépanocytose#1
+structure,hybrid,HEM05-ar,ar,hematologie,0.5,wiki:Lymphome_de_Hodgkin#5,wiki:Lymphome_de_Hodgkin#1
+structure,hybrid,HEM09-ar,ar,hematologie,0.0,wiki:Aplasie_médullaire#5,wiki:Thrombopénie#1
+structure,hybrid,PED05-ar,ar,pediatrie,0.0,wiki:Colique_néphrétique#7,wiki:Mucoviscidose#1 wiki:Mucoviscidose#2
+structure,hybrid,PED07-ar,ar,pediatrie,0.5,wiki:Score_d'Apgar#1,wiki:Score_d'Apgar#2 wiki:Score_d'Apgar#3
+structure,hybrid,PED09-ar,ar,pediatrie,0.0,wiki:Maladie_de_Hirschsprung#3,wiki:Maladie_de_Hirschsprung#5
+structure,hybrid,NEU01-ar,ar,neurologie,1.0,wiki:Accident_vasculaire_cérébral#9,wiki:Accident_vasculaire_cérébral#9
+structure,hybrid,NEU03-ar,ar,neurologie,0.0,wiki:Mucoviscidose#52,wiki:Maladie_de_Parkinson#1
+structure,hybrid,NEU05-ar,ar,neurologie,1.0,wiki:Syndrome_de_Guillain-Barré#5,wiki:Syndrome_de_Guillain-Barré#5
+structure,hybrid,URG06-ar,ar,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+structure,hybrid,URG07-ar,ar,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#4,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
+structure,hybrid,URG08-ar,ar,urgences_reanimation,0.0,wiki:Insuffisance_rénale_aiguë#5,wiki:Torsion_testiculaire#1
+structure,hybrid_rerank,HEM01-fr,fr,hematologie,0.5,wiki:Drépanocytose#50,wiki:Drépanocytose#1
+structure,hybrid_rerank,HEM05-fr,fr,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
+structure,hybrid_rerank,HEM09-fr,fr,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
+structure,hybrid_rerank,PED05-fr,fr,pediatrie,1.0,wiki:Mucoviscidose#2,wiki:Mucoviscidose#1 wiki:Mucoviscidose#2
+structure,hybrid_rerank,PED07-fr,fr,pediatrie,1.0,wiki:Score_d'Apgar#2,wiki:Score_d'Apgar#2 wiki:Score_d'Apgar#3
+structure,hybrid_rerank,PED09-fr,fr,pediatrie,0.0,wiki:Maladie_de_Hirschsprung#3,wiki:Maladie_de_Hirschsprung#5
+structure,hybrid_rerank,NEU01-fr,fr,neurologie,0.5,wiki:Accident_vasculaire_cérébral#31,wiki:Accident_vasculaire_cérébral#9
+structure,hybrid_rerank,NEU03-fr,fr,neurologie,1.0,wiki:Maladie_de_Parkinson#1,wiki:Maladie_de_Parkinson#1
+structure,hybrid_rerank,NEU05-fr,fr,neurologie,0.0,wiki:Pyélonéphrite_aiguë#1,wiki:Syndrome_de_Guillain-Barré#5
+structure,hybrid_rerank,URG06-fr,fr,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+structure,hybrid_rerank,URG07-fr,fr,urgences_reanimation,0.2,wiki:Pancréatite_aiguë#10,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
+structure,hybrid_rerank,URG08-fr,fr,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,hybrid_rerank,HEM01-en,en,hematologie,0.3333,wiki:Syphilis#31,wiki:Drépanocytose#1
+structure,hybrid_rerank,HEM05-en,en,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
+structure,hybrid_rerank,HEM09-en,en,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
+structure,hybrid_rerank,PED05-en,en,pediatrie,1.0,wiki:Mucoviscidose#2,wiki:Mucoviscidose#1 wiki:Mucoviscidose#2
+structure,hybrid_rerank,PED07-en,en,pediatrie,1.0,wiki:Score_d'Apgar#2,wiki:Score_d'Apgar#2 wiki:Score_d'Apgar#3
+structure,hybrid_rerank,PED09-en,en,pediatrie,1.0,wiki:Maladie_de_Hirschsprung#5,wiki:Maladie_de_Hirschsprung#5
+structure,hybrid_rerank,NEU01-en,en,neurologie,1.0,wiki:Accident_vasculaire_cérébral#9,wiki:Accident_vasculaire_cérébral#9
+structure,hybrid_rerank,NEU03-en,en,neurologie,1.0,wiki:Maladie_de_Parkinson#1,wiki:Maladie_de_Parkinson#1
+structure,hybrid_rerank,NEU05-en,en,neurologie,1.0,wiki:Syndrome_de_Guillain-Barré#5,wiki:Syndrome_de_Guillain-Barré#5
+structure,hybrid_rerank,URG06-en,en,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+structure,hybrid_rerank,URG07-en,en,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#4,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
+structure,hybrid_rerank,URG08-en,en,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,hybrid_rerank,HEM01-ar,ar,hematologie,0.0,wiki:Agranulocytose#1,wiki:Drépanocytose#1
+structure,hybrid_rerank,HEM05-ar,ar,hematologie,0.3333,wiki:Lymphome_de_Hodgkin#2,wiki:Lymphome_de_Hodgkin#1
+structure,hybrid_rerank,HEM09-ar,ar,hematologie,0.0,wiki:Trisomie_21#1,wiki:Thrombopénie#1
+structure,hybrid_rerank,PED05-ar,ar,pediatrie,0.0,wiki:Hydatidose#5,wiki:Mucoviscidose#1 wiki:Mucoviscidose#2
+structure,hybrid_rerank,PED07-ar,ar,pediatrie,1.0,wiki:Score_d'Apgar#2,wiki:Score_d'Apgar#2 wiki:Score_d'Apgar#3
+structure,hybrid_rerank,PED09-ar,ar,pediatrie,0.0,wiki:Maladie_de_Hirschsprung#11,wiki:Maladie_de_Hirschsprung#5
+structure,hybrid_rerank,NEU01-ar,ar,neurologie,1.0,wiki:Accident_vasculaire_cérébral#9,wiki:Accident_vasculaire_cérébral#9
+structure,hybrid_rerank,NEU03-ar,ar,neurologie,0.0,wiki:Tamponnade_cardiaque#7,wiki:Maladie_de_Parkinson#1
+structure,hybrid_rerank,NEU05-ar,ar,neurologie,1.0,wiki:Syndrome_de_Guillain-Barré#5,wiki:Syndrome_de_Guillain-Barré#5
+structure,hybrid_rerank,URG06-ar,ar,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
+structure,hybrid_rerank,URG07-ar,ar,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#4,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
+structure,hybrid_rerank,URG08-ar,ar,urgences_reanimation,0.0,wiki:Herpès#12,wiki:Torsion_testiculaire#1
