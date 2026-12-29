@@ -14,8 +14,9 @@ mkdir -p data/processed
 mkdir -p data/samples
 mkdir -p indexes
 
-# Wikipedia French medical dump
-# Using WikiProject Medicine categories
+# Full Wikipedia FR dump: optional (several GB). The corpus used in the experiments is built
+# by scripts/build_wiki_corpus.py, which does not need it.
+if [ "${1:-}" = "--full-dump" ]; then
 echo "⬇️  Downloading Wikipedia FR dump (medical categories)..."
 WIKI_DUMP_URL="https://dumps.wikimedia.org/frwiki/latest/frwiki-latest-pages-articles.xml.bz2"
 WIKI_FILE="data/raw/wikipedia/frwiki-latest-pages-articles.xml.bz2"
@@ -34,6 +35,7 @@ if [ ! -f "$WIKI_FILE" ]; then
     echo "   ✅ Downloaded $(du -h "$WIKI_FILE" | cut -f1)"
 else
     echo "   ✅ Wikipedia dump already exists"
+fi
 fi
 
 # Medical guidelines (PDFs)
@@ -64,6 +66,6 @@ echo ""
 echo "✅ Data download complete!"
 echo ""
 echo "Next steps:"
-echo "1. Run scripts/build_wiki_corpus.py to process the Wikipedia dump"
+echo "1. Run python -m scripts.build_wiki_corpus to build the Wikipedia corpus"
 echo "2. Add guideline PDFs to data/raw/guidelines/"
 echo "3. See README.md for full setup instructions"

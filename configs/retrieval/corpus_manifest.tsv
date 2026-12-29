@@ -1,0 +1,297 @@
+module	title	shard	row_group
+cardiologie	Angine de poitrine	3	372
+cardiologie	Anticoagulant	2	19
+cardiologie	Anévrisme de l'aorte abdominale	2	6
+cardiologie	Artériopathie oblitérante des membres inférieurs	0	41
+cardiologie	Athérosclérose	2	388
+cardiologie	Bloc atrio-ventriculaire	3	9
+cardiologie	Bêta-bloquant	0	92
+cardiologie	Cardiomyopathie dilatée	5	380
+cardiologie	Cardiomyopathie hypertrophique	4	2
+cardiologie	Digoxine	5	416
+cardiologie	Dissection aortique	2	378
+cardiologie	Embolie pulmonaire	0	402
+cardiologie	Fibrillation atriale	1	427
+cardiologie	Fibrillation ventriculaire	5	72
+cardiologie	Flutter atrial	4	220
+cardiologie	Hypertension artérielle	4	417
+cardiologie	Infarctus du myocarde	1	437
+cardiologie	Inhibiteur de l'enzyme de conversion	1	412
+cardiologie	Insuffisance aortique	3	267
+cardiologie	Insuffisance cardiaque chez l'humain	0	19
+cardiologie	Insuffisance mitrale	2	357
+cardiologie	Myocardite	3	124
+cardiologie	Péricardite	1	353
+cardiologie	Rhumatisme articulaire aigu	3	375
+cardiologie	Rétrécissement aortique	5	430
+cardiologie	Rétrécissement mitral	5	291
+cardiologie	Stimulateur cardiaque	3	209
+cardiologie	Syncope (médecine)	3	364
+cardiologie	Syndrome coronarien aigu	5	23
+cardiologie	Syndrome de Wolff-Parkinson-White	2	382
+cardiologie	Tachycardie ventriculaire	0	188
+cardiologie	Tamponnade cardiaque	3	46
+cardiologie	Thrombose veineuse profonde	2	395
+cardiologie	Électrocardiographie	0	39
+endocrinologie	Acidocétose diabétique	0	39
+endocrinologie	Acromégalie	0	440
+endocrinologie	Cancer de la thyroïde	5	150
+endocrinologie	Diabète de type 1	5	59
+endocrinologie	Diabète de type 2	0	415
+endocrinologie	Diabète gestationnel	5	106
+endocrinologie	Diabète insipide	4	64
+endocrinologie	Diabète sucré	5	364
+endocrinologie	Goitre	4	139
+endocrinologie	Hypercalcémie	0	40
+endocrinologie	Hypercholestérolémie	1	126
+endocrinologie	Hyperparathyroïdie	0	29
+endocrinologie	Hyperthyroïdie	3	180
+endocrinologie	Hypocalcémie	3	214
+endocrinologie	Hypoglycémie	2	64
+endocrinologie	Hypoparathyroïdie	0	299
+endocrinologie	Hypothyroïdie	3	408
+endocrinologie	Hémoglobine glyquée	4	416
+endocrinologie	Insuffisance surrénalienne	5	149
+endocrinologie	Insuline	5	50
+endocrinologie	Maladie d'Addison	4	298
+endocrinologie	Maladie de Basedow	1	389
+endocrinologie	Metformine	4	34
+endocrinologie	Nodule thyroïdien	5	56
+endocrinologie	Obésité	4	47
+endocrinologie	Panhypopituitarisme	4	349
+endocrinologie	Phéochromocytome	1	112
+endocrinologie	Prolactinome	2	263
+endocrinologie	Rétinopathie diabétique	3	243
+endocrinologie	Syndrome de Conn	0	176
+endocrinologie	Syndrome de Cushing	1	425
+endocrinologie	Syndrome métabolique	0	17
+endocrinologie	Thyroïdite de Hashimoto	1	326
+hematologie	Agranulocytose	4	357
+hematologie	Anémie	2	352
+hematologie	Anémie ferriprive	1	403
+hematologie	Anémie inflammatoire	3	380
+hematologie	Anémie macrocytaire	4	373
+hematologie	Anémie microcytaire	0	388
+hematologie	Anémie pernicieuse	4	375
+hematologie	Aplasie médullaire	4	360
+hematologie	Carence martiale	3	144
+hematologie	Coagulation intravasculaire disséminée	5	90
+hematologie	Drépanocytose	3	26
+hematologie	Déficit en glucose-6-phosphate déshydrogénase	1	216
+hematologie	Hémochromatose	3	6
+hematologie	Hémolyse	4	128
+hematologie	Hémophilie	3	353
+hematologie	Héparine	1	412
+hematologie	Imatinib	3	33
+hematologie	Leucémie aiguë lymphoblastique	0	381
+hematologie	Leucémie aigüe myéloïde	5	376
+hematologie	Leucémie lymphoïde chronique	4	287
+hematologie	Leucémie myéloïde chronique	4	4
+hematologie	Lymphome de Hodgkin	4	33
+hematologie	Lymphome non hodgkinien	5	433
+hematologie	Maladie de Vaquez	3	171
+hematologie	Maladie de Willebrand	4	224
+hematologie	Myélome	4	416
+hematologie	Neutropénie	0	441
+hematologie	Polyglobulie	0	315
+hematologie	Purpura thrombopénique immunologique	4	10
+hematologie	Purpura thrombotique thrombocytopénique	1	74
+hematologie	Sphérocytose	4	29
+hematologie	Syndrome myélodysplasique	3	19
+hematologie	Thalassémie	1	424
+hematologie	Thrombocytémie essentielle	4	248
+hematologie	Thrombopénie	1	284
+hematologie	Transfusion sanguine	1	76
+hematologie	Vitamine B12	2	50
+hematologie	Vitamine K	5	57
+infectiologie	Antibiotique	2	25
+infectiologie	Botulisme	3	39
+infectiologie	Brucellose	0	109
+infectiologie	Choc septique	2	100
+infectiologie	Choléra	2	363
+infectiologie	Dengue	5	424
+infectiologie	Diphtérie	3	81
+infectiologie	Endocardite infectieuse	3	363
+infectiologie	Fièvre boutonneuse méditerranéenne	0	166
+infectiologie	Fièvre jaune	3	45
+infectiologie	Fièvre typhoïde	0	24
+infectiologie	Gonorrhée	4	58
+infectiologie	Grippe	5	430
+infectiologie	Herpès	5	6
+infectiologie	Hydatidose	3	227
+infectiologie	Hépatite A	5	232
+infectiologie	Hépatite B	3	370
+infectiologie	Hépatite C	5	224
+infectiologie	Infection urinaire	0	383
+infectiologie	Leishmaniose	5	416
+infectiologie	Leptospirose	5	41
+infectiologie	Maladie à coronavirus 2019	0	84
+infectiologie	Mononucléose infectieuse	5	369
+infectiologie	Paludisme	4	57
+infectiologie	Pneumonie aiguë	0	83
+infectiologie	Pyélonéphrite aiguë	2	84
+infectiologie	Pénicilline	2	40
+infectiologie	Rage (maladie)	0	89
+infectiologie	Rickettsiose	4	397
+infectiologie	Sepsis	5	43
+infectiologie	Syndrome d'immunodéficience acquise	3	29
+infectiologie	Syphilis	3	45
+infectiologie	Toxoplasmose	2	86
+infectiologie	Tuberculose	3	66
+infectiologie	Tétanos	1	14
+infectiologie	Virus de l'immunodéficience humaine	0	91
+infectiologie	Zona	5	275
+infectiologie	Échinococcose	5	349
+infectiologie	Érysipèle	5	361
+nephrologie	Acidose métabolique	1	384
+nephrologie	Alcalose métabolique	4	370
+nephrologie	Colique néphrétique	3	356
+nephrologie	Créatinine	0	410
+nephrologie	Dialyse	5	126
+nephrologie	Dialyse péritonéale	0	151
+nephrologie	Diurétique	0	25
+nephrologie	Débit de filtration glomérulaire	2	104
+nephrologie	Glomérulonéphrite	1	98
+nephrologie	Glomérulonéphrite extramembraneuse	0	119
+nephrologie	Glomérulonéphrite rapidement progressive	1	100
+nephrologie	Hyperkaliémie	3	27
+nephrologie	Hypernatrémie	4	187
+nephrologie	Hypokaliémie	4	401
+nephrologie	Hyponatrémie	0	406
+nephrologie	Hématurie	3	124
+nephrologie	Hémodialyse	5	173
+nephrologie	Insuffisance rénale aiguë	5	157
+nephrologie	Insuffisance rénale chronique chez l'humain	4	10
+nephrologie	Lithiase urinaire	1	90
+nephrologie	Lupus érythémateux disséminé	1	68
+nephrologie	Maladie de Berger	4	388
+nephrologie	Néphroangiosclérose	4	276
+nephrologie	Néphropathie diabétique	1	168
+nephrologie	Polykystose rénale autosomique dominante	1	415
+nephrologie	Protéinurie	3	341
+nephrologie	Rhabdomyolyse	0	439
+nephrologie	Syndrome néphrotique	2	250
+nephrologie	Transplantation rénale	5	434
+neurologie	Accident ischémique transitoire	0	413
+neurologie	Accident vasculaire cérébral	4	40
+neurologie	Acide valproïque	5	421
+neurologie	Algie vasculaire de la face	5	400
+neurologie	Aphasie	4	33
+neurologie	Carbamazépine	5	419
+neurologie	Coma	3	37
+neurologie	Compression médullaire	0	392
+neurologie	Démence vasculaire	4	57
+neurologie	Encéphalite	0	410
+neurologie	Encéphalopathie de Wernicke	1	24
+neurologie	Gliome	1	74
+neurologie	Hydrocéphalie	3	187
+neurologie	Hypertension intracrânienne	4	157
+neurologie	Hématome extradural	5	190
+neurologie	Hématome sous-dural	1	426
+neurologie	Hémorragie méningée	1	423
+neurologie	Maladie d'Alzheimer	0	95
+neurologie	Maladie de Huntington	0	387
+neurologie	Maladie de Parkinson	1	24
+neurologie	Maladie à corps de Lewy	4	44
+neurologie	Migraine	2	65
+neurologie	Myasthénie	2	71
+neurologie	Méningite	1	423
+neurologie	Méningite tuberculeuse	2	365
+neurologie	Neuropathie périphérique	5	52
+neurologie	Névralgie du trijumeau	3	259
+neurologie	Paralysie faciale	1	280
+neurologie	Ponction lombaire	1	374
+neurologie	Sclérose en plaques	5	57
+neurologie	Sclérose latérale amyotrophique	4	38
+neurologie	Syndrome de Guillain-Barré	0	40
+neurologie	Syndrome de la queue de cheval	2	234
+neurologie	Syndrome du canal carpien	5	406
+neurologie	Thrombolyse	4	248
+neurologie	Épilepsie	3	405
+neurologie	État de mal épileptique	3	326
+pediatrie	Allaitement maternel	1	395
+pediatrie	Bronchiolite	5	17
+pediatrie	Convulsion hyperthermique	5	91
+pediatrie	Coqueluche	5	352
+pediatrie	Croup	2	379
+pediatrie	Déshydratation (médecine)	5	127
+pediatrie	Enfant prématuré	4	59
+pediatrie	Exanthème subit	3	109
+pediatrie	Gastro-entérite	5	9
+pediatrie	Ictère	4	382
+pediatrie	Ictère nucléaire	4	179
+pediatrie	Infection urinaire chez l'enfant	4	234
+pediatrie	Invagination intestinale	5	302
+pediatrie	Kwashiorkor	2	138
+pediatrie	Laryngite	1	391
+pediatrie	Maladie cœliaque	3	24
+pediatrie	Maladie de Hirschsprung	5	114
+pediatrie	Maladie de Kawasaki	3	13
+pediatrie	Maladie des membranes hyalines	0	367
+pediatrie	Marasme nutritionnel	0	152
+pediatrie	Mort subite du nourrisson	3	45
+pediatrie	Mucoviscidose	2	45
+pediatrie	Neuroblastome	2	40
+pediatrie	Oreillons	4	288
+pediatrie	Otite moyenne aiguë	1	113
+pediatrie	Phénylcétonurie	4	25
+pediatrie	Poliomyélite	4	402
+pediatrie	Purpura rhumatoïde	1	282
+pediatrie	Rachitisme	1	399
+pediatrie	Rougeole	3	36
+pediatrie	Rubéole	4	407
+pediatrie	Scarlatine	2	393
+pediatrie	Score d'Apgar	5	275
+pediatrie	Sténose hypertrophique du pylore	5	289
+pediatrie	Syndrome du bébé secoué	1	403
+pediatrie	Trisomie 21	4	55
+pediatrie	Tumeur de Wilms	5	265
+pediatrie	Tétralogie de Fallot	2	406
+pediatrie	Vaccination	0	15
+pediatrie	Varicelle	4	52
+pediatrie	Énurésie nocturne	2	393
+pediatrie	Épiglottite	0	333
+urgences_reanimation	Acétylcystéine	0	418
+urgences_reanimation	Adrénaline	2	390
+urgences_reanimation	Appendicite	0	52
+urgences_reanimation	Arrêt cardiorespiratoire	5	331
+urgences_reanimation	Asthme	5	425
+urgences_reanimation	Atropine	2	43
+urgences_reanimation	Brûlure	1	406
+urgences_reanimation	Choc anaphylactique	3	11
+urgences_reanimation	Choc cardiogénique	4	137
+urgences_reanimation	Choc hypovolémique	2	95
+urgences_reanimation	Choc hémorragique	1	120
+urgences_reanimation	Coup de chaud	5	49
+urgences_reanimation	Défibrillateur automatisé externe	4	46
+urgences_reanimation	Envenimation	2	101
+urgences_reanimation	Flumazénil	2	39
+urgences_reanimation	Grossesse extra-utérine	3	207
+urgences_reanimation	Hypothermie	4	227
+urgences_reanimation	Hémorragie digestive	5	173
+urgences_reanimation	Hémothorax	0	249
+urgences_reanimation	Intoxication au monoxyde de carbone	3	408
+urgences_reanimation	Intoxication au paracétamol	2	403
+urgences_reanimation	Intoxication aux organophosphorés	1	186
+urgences_reanimation	Intoxication médicamenteuse	1	183
+urgences_reanimation	Intubation trachéale	5	362
+urgences_reanimation	Morsure de serpent	5	53
+urgences_reanimation	Méthode de Heimlich	3	364
+urgences_reanimation	Naloxone	5	420
+urgences_reanimation	Noyade	3	55
+urgences_reanimation	Occlusion intestinale	4	314
+urgences_reanimation	Overdose	2	186
+urgences_reanimation	Pancréatite aiguë	5	21
+urgences_reanimation	Paracétamol	5	20
+urgences_reanimation	Pneumothorax	5	410
+urgences_reanimation	Polytraumatisé	4	267
+urgences_reanimation	Position latérale de sécurité	2	373
+urgences_reanimation	Péritonite	1	389
+urgences_reanimation	Réanimation cardiopulmonaire	2	63
+urgences_reanimation	Scorpiones	4	38
+urgences_reanimation	Syndrome de détresse respiratoire aigu	4	253
+urgences_reanimation	Torsion testiculaire	1	299
+urgences_reanimation	Traumatisme crânien	3	28
+urgences_reanimation	Échelle de Glasgow	0	354
+urgences_reanimation	Électrisation (santé)	5	382
+urgences_reanimation	Œdème aigu du poumon	4	323
