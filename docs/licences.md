@@ -8,7 +8,11 @@ This document tracks all external data sources used in the Residanat RAG project
 **URL**: https://fr.wikipedia.org/  
 **Dump**: https://dumps.wikimedia.org/frwiki/  
 **License**: CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0)  
-**Usage**: Medical articles filtered by WikiProject Medicine categories
+**Usage**: 296 medical articles listed in `configs/retrieval/corpus_manifest.tsv`
+
+The corpus is read from **FineWiki** (https://huggingface.co/datasets/HuggingFaceFW/finewiki,
+CC BY-SA 4.0 / GFDL), an extraction of the August 2025 Wikipedia dumps. The dataset revision is
+pinned in `src/ingestion/finewiki.py`, and each chunk keeps the article URL and revision id.
 
 **Attribution**: 
 > Content from French Wikipedia is licensed under CC BY-SA 4.0.
@@ -83,14 +87,14 @@ This document tracks all external data sources used in the Residanat RAG project
 
 ### Sentence Transformers (Embeddings)
 
-**Model**: paraphrase-multilingual-mpnet-base-v2  
-**Source**: Hugging Face / sentence-transformers  
-**License**: Apache 2.0  
+**Model**: intfloat/multilingual-e5-small  
+**Source**: Hugging Face / intfloat  
+**License**: MIT  
 **Usage**: Multilingual dense retrieval
 
 ### Cross-Encoder Reranker
 
-**Model**: ms-marco-MiniLM-L-6-v2  
+**Model**: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1  
 **Source**: Hugging Face / cross-encoder  
 **License**: Apache 2.0  
 **Usage**: Re-ranking retrieved passages

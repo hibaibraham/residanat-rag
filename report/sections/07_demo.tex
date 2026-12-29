@@ -1,0 +1,24 @@
+% Owner: Rihem (R22)
+\section{Demonstration system}
+\label{sec:demo}
+
+The assistant is exposed through a FastAPI backend with two main routes: one for free questions
+and one for multiple-choice questions with two to five options. The retrieval configuration is
+read from the file written by the development experiments, so the demonstration runs the system
+that was evaluated.
+
+Both routes return the same structure: the answer, the selected options, the cited identifiers
+and the passages given to the model. Each passage comes with its title, section, URL and article
+revision, and indicates whether the answer cites it. The user can therefore check a statement
+against its source.
+
+A refusal is a normal response, with a message in the language of the question and a reason, for
+example that no passage was found or that the model cited no valid source. Every response carries a
+notice stating that the system is a research prototype and not medical advice.
+
+We checked the system end to end with \texttt{gemma3:4b} running locally on three requests, which
+took between 8 and 31~s. An answerable question received a cited answer, and a question on a dose
+missing from the corpus was refused. The multiple-choice request failed in part: the model selected
+protamine, the correct antidote of heparin, but also vitamin~K. This check shows that the
+components work together. It does not measure the quality of the answers.
+% TODO: add a screenshot of the web interface once H20 is merged.

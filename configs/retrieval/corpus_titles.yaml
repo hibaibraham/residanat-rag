@@ -1,0 +1,305 @@
+# French Wikipedia articles of the corpus, by résidanat module (proposal, section 1).
+infectiologie:
+- Tuberculose
+- Paludisme
+- Virus de l'immunodéficience humaine
+- Syndrome d'immunodéficience acquise
+- Hépatite B
+- Hépatite C
+- Hépatite A
+- Sepsis
+- Choc septique
+- Endocardite infectieuse
+- Pneumonie aiguë
+- Fièvre typhoïde
+- Brucellose
+- Leishmaniose
+- Rage (maladie)
+- Tétanos
+- Choléra
+- Grippe
+- Syphilis
+- Toxoplasmose
+- Érysipèle
+- Infection urinaire
+- Pyélonéphrite aiguë
+- Hydatidose
+- Échinococcose
+- Leptospirose
+- Rickettsiose
+- Fièvre boutonneuse méditerranéenne
+- Zona
+- Herpès
+- Mononucléose infectieuse
+- Antibiotique
+- Pénicilline
+- Gonorrhée
+- Botulisme
+- Diphtérie
+- Fièvre jaune
+- Dengue
+- Maladie à coronavirus 2019
+cardiologie:
+- Hypertension artérielle
+- Infarctus du myocarde
+- Insuffisance cardiaque chez l'humain
+- Fibrillation atriale
+- Angine de poitrine
+- Péricardite
+- Tamponnade cardiaque
+- Embolie pulmonaire
+- Thrombose veineuse profonde
+- Rétrécissement aortique
+- Insuffisance aortique
+- Insuffisance mitrale
+- Rétrécissement mitral
+- Dissection aortique
+- Bloc atrio-ventriculaire
+- Tachycardie ventriculaire
+- Fibrillation ventriculaire
+- Flutter atrial
+- Syndrome coronarien aigu
+- Électrocardiographie
+- Bêta-bloquant
+- Inhibiteur de l'enzyme de conversion
+- Rhumatisme articulaire aigu
+- Myocardite
+- Cardiomyopathie hypertrophique
+- Cardiomyopathie dilatée
+- Syncope (médecine)
+- Syndrome de Wolff-Parkinson-White
+- Athérosclérose
+- Anévrisme de l'aorte abdominale
+- Artériopathie oblitérante des membres inférieurs
+- Stimulateur cardiaque
+- Anticoagulant
+- Digoxine
+endocrinologie:
+- Diabète sucré
+- Diabète de type 1
+- Diabète de type 2
+- Acidocétose diabétique
+- Hypoglycémie
+- Hyperthyroïdie
+- Hypothyroïdie
+- Maladie de Basedow
+- Thyroïdite de Hashimoto
+- Goitre
+- Cancer de la thyroïde
+- Syndrome de Cushing
+- Maladie d'Addison
+- Insuffisance surrénalienne
+- Phéochromocytome
+- Syndrome de Conn
+- Acromégalie
+- Panhypopituitarisme
+- Hyperparathyroïdie
+- Hypoparathyroïdie
+- Hypercalcémie
+- Hypocalcémie
+- Diabète insipide
+- Obésité
+- Hypercholestérolémie
+- Metformine
+- Insuline
+- Rétinopathie diabétique
+- Syndrome métabolique
+- Prolactinome
+- Diabète gestationnel
+- Hémoglobine glyquée
+- Nodule thyroïdien
+nephrologie:
+- Insuffisance rénale aiguë
+- Insuffisance rénale chronique chez l'humain
+- Syndrome néphrotique
+- Glomérulonéphrite
+- Glomérulonéphrite rapidement progressive
+- Glomérulonéphrite extramembraneuse
+- Maladie de Berger
+- Néphropathie diabétique
+- Hyperkaliémie
+- Hypokaliémie
+- Hyponatrémie
+- Hypernatrémie
+- Acidose métabolique
+- Alcalose métabolique
+- Dialyse
+- Hémodialyse
+- Dialyse péritonéale
+- Transplantation rénale
+- Polykystose rénale autosomique dominante
+- Lithiase urinaire
+- Colique néphrétique
+- Protéinurie
+- Hématurie
+- Débit de filtration glomérulaire
+- Créatinine
+- Lupus érythémateux disséminé
+- Néphroangiosclérose
+- Rhabdomyolyse
+- Diurétique
+hematologie:
+- Anémie
+- Anémie ferriprive
+- Carence martiale
+- Anémie macrocytaire
+- Anémie pernicieuse
+- Hémolyse
+- Anémie microcytaire
+- Drépanocytose
+- Thalassémie
+- Anémie inflammatoire
+- Déficit en glucose-6-phosphate déshydrogénase
+- Sphérocytose
+- Aplasie médullaire
+- Leucémie aiguë lymphoblastique
+- Leucémie aigüe myéloïde
+- Leucémie myéloïde chronique
+- Leucémie lymphoïde chronique
+- Lymphome de Hodgkin
+- Lymphome non hodgkinien
+- Myélome
+- Polyglobulie
+- Maladie de Vaquez
+- Thrombocytémie essentielle
+- Hémophilie
+- Maladie de Willebrand
+- Purpura thrombopénique immunologique
+- Purpura thrombotique thrombocytopénique
+- Thrombopénie
+- Coagulation intravasculaire disséminée
+- Transfusion sanguine
+- Héparine
+- Neutropénie
+- Agranulocytose
+- Syndrome myélodysplasique
+- Hémochromatose
+- Vitamine B12
+- Vitamine K
+- Imatinib
+pediatrie:
+- Bronchiolite
+- Rougeole
+- Coqueluche
+- Varicelle
+- Rubéole
+- Oreillons
+- Scarlatine
+- Exanthème subit
+- Maladie de Kawasaki
+- Invagination intestinale
+- Sténose hypertrophique du pylore
+- Mucoviscidose
+- Rachitisme
+- Kwashiorkor
+- Marasme nutritionnel
+- Convulsion hyperthermique
+- Ictère
+- Ictère nucléaire
+- Maladie des membranes hyalines
+- Score d'Apgar
+- Enfant prématuré
+- Purpura rhumatoïde
+- Phénylcétonurie
+- Trisomie 21
+- Mort subite du nourrisson
+- Gastro-entérite
+- Déshydratation (médecine)
+- Laryngite
+- Épiglottite
+- Otite moyenne aiguë
+- Maladie cœliaque
+- Poliomyélite
+- Infection urinaire chez l'enfant
+- Vaccination
+- Tumeur de Wilms
+- Neuroblastome
+- Allaitement maternel
+- Tétralogie de Fallot
+- Maladie de Hirschsprung
+- Énurésie nocturne
+- Syndrome du bébé secoué
+- Croup
+neurologie:
+- Accident vasculaire cérébral
+- Accident ischémique transitoire
+- Épilepsie
+- État de mal épileptique
+- Maladie de Parkinson
+- Maladie d'Alzheimer
+- Sclérose en plaques
+- Migraine
+- Algie vasculaire de la face
+- Méningite
+- Méningite tuberculeuse
+- Encéphalite
+- Syndrome de Guillain-Barré
+- Myasthénie
+- Sclérose latérale amyotrophique
+- Démence vasculaire
+- Hémorragie méningée
+- Hématome extradural
+- Hématome sous-dural
+- Hydrocéphalie
+- Hypertension intracrânienne
+- Paralysie faciale
+- Névralgie du trijumeau
+- Syndrome du canal carpien
+- Maladie de Huntington
+- Maladie à corps de Lewy
+- Encéphalopathie de Wernicke
+- Syndrome de la queue de cheval
+- Neuropathie périphérique
+- Coma
+- Aphasie
+- Acide valproïque
+- Carbamazépine
+- Thrombolyse
+- Compression médullaire
+- Gliome
+- Ponction lombaire
+urgences_reanimation:
+- Choc anaphylactique
+- Intoxication au paracétamol
+- Arrêt cardiorespiratoire
+- Réanimation cardiopulmonaire
+- Choc hypovolémique
+- Choc hémorragique
+- Choc cardiogénique
+- Intoxication au monoxyde de carbone
+- Paracétamol
+- Naloxone
+- Flumazénil
+- Acétylcystéine
+- Brûlure
+- Coup de chaud
+- Hypothermie
+- Noyade
+- Traumatisme crânien
+- Échelle de Glasgow
+- Polytraumatisé
+- Pneumothorax
+- Hémothorax
+- Œdème aigu du poumon
+- Syndrome de détresse respiratoire aigu
+- Asthme
+- Intoxication médicamenteuse
+- Pancréatite aiguë
+- Appendicite
+- Péritonite
+- Occlusion intestinale
+- Hémorragie digestive
+- Grossesse extra-utérine
+- Envenimation
+- Morsure de serpent
+- Scorpiones
+- Intoxication aux organophosphorés
+- Adrénaline
+- Défibrillateur automatisé externe
+- Intubation trachéale
+- Méthode de Heimlich
+- Position latérale de sécurité
+- Torsion testiculaire
+- Overdose
+- Atropine
+- Électrisation (santé)

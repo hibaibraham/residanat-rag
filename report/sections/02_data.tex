@@ -1,0 +1,71 @@
+% Owner: Rihem (R22)
+\section{Data}
+\label{sec:data}
+
+\subsection{Knowledge source}
+
+The corpus contains 296 medical articles from French Wikipedia, about 880{,}000 words. We read
+them from FineWiki~\cite{finewiki}, a public extraction of the August 2025 Wikipedia dumps that
+preserves section headings and the revision identifier of each article. This choice avoids
+processing the full dump on a laptop. The dataset revision is pinned and the list of articles is
+versioned, so the same corpus can be rebuilt with one command. The content is distributed under
+CC~BY-SA~4.0, and every passage keeps the URL and revision of its article for attribution.
+
+Articles were selected from a list of exam topics written for eight résidanat modules
+(Table~\ref{tab:corpus}). The corpus is therefore smaller than the several thousand articles
+planned in the proposal, but every article is relevant to the exam. Bibliographies, external
+links and navigation sections are removed.
+
+\begin{table}[ht]
+\centering
+\caption{Corpus by résidanat module.}
+\label{tab:corpus}
+\begin{tabular}{lrr}
+\toprule
+Module & Articles & Words \\
+\midrule
+Infectious diseases & 39 & 212{,}729 \\
+Paediatrics & 42 & 137{,}208 \\
+Neurology & 37 & 120{,}115 \\
+Emergency medicine & 44 & 110{,}448 \\
+Cardiology & 34 & 92{,}964 \\
+Haematology & 38 & 87{,}405 \\
+Endocrinology & 33 & 72{,}459 \\
+Nephrology & 29 & 49{,}203 \\
+\midrule
+Total & 296 & 882{,}531 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Chunking}
+
+We compare two strategies.
+\begin{itemize}
+  \item \textbf{Fixed-size}: windows of 200 words with an overlap of 40 words, which gives 5{,}592
+        chunks.
+  \item \textbf{Structure-aware}: the text is split at headings, then at paragraph and sentence
+        boundaries when a section exceeds a target of 260 words. This gives 6{,}566 chunks with a
+        median of 136 words. Each chunk keeps its section path, which is shown to the user as part
+        of the citation.
+\end{itemize}
+In both cases the article title, and the section path when available, are added to the indexed
+text, because a passage often omits the name of the disease it describes. The 260-word target is
+not strict: 208 structure-aware chunks (3.2\%) exceed it once the overlap is added.
+
+\subsection{Retrieval questions}
+\label{sec:data-questions}
+
+The retrieval experiments use 50 questions on haematology, paediatrics, neurology and emergency
+medicine, each available in French, English and Arabic. Forty-one are answerable and nine (18\%)
+are not. The unanswerable ones ask for a detail, usually a dose, that the corpus does not give,
+even when it mentions the drug.
+
+Each answerable question is linked to an exact quotation from the corpus rather than to a chunk
+identifier. The quotation is mapped to chunks at evaluation time, so both chunking strategies are
+scored on the same questions. The questions are split into 15 development and 35 test questions,
+and the three language versions of a question always belong to the same split.
+
+The questions, reference answers and translations were drafted with the help of a generative AI
+assistant.
+% TODO before submission: state who verified them (authors, clinician) and what was corrected.
