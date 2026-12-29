@@ -12,6 +12,7 @@ Usage:
         --questions data/samples/sample_questions.jsonl \
         --output results/leakage_report.json
 """
+
 from __future__ import annotations
 
 import argparse

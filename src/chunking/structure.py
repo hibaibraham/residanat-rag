@@ -8,6 +8,7 @@ Usage:
     python -m src.chunking.structure data/processed/wiki_docs.jsonl \
         --output data/processed/chunks_structure.jsonl --max-words 260 --overlap-words 40
 """
+
 from __future__ import annotations
 
 import argparse
@@ -156,7 +157,9 @@ def chunk_document_structure(
     if max_words <= 0:
         raise ValueError(f"max_words must be positive, got {max_words}")
     if overlap_words < 0 or overlap_words >= max_words:
-        raise ValueError(f"overlap_words must satisfy 0 <= overlap_words < max_words, got {overlap_words}")
+        raise ValueError(
+            f"overlap_words must satisfy 0 <= overlap_words < max_words, got {overlap_words}"
+        )
 
     segments: list[tuple[int | None, str]] = (
         [(page_no, page_text) for page_no, page_text in doc.pages if page_text.strip()]
@@ -214,7 +217,9 @@ def chunk_documents_structure(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Chunk documents using structure-aware boundaries.")
+    parser = argparse.ArgumentParser(
+        description="Chunk documents using structure-aware boundaries."
+    )
     parser.add_argument("input", type=Path, help="Input RawDocument JSONL file")
     parser.add_argument(
         "--output", "-o", type=Path, default=Path("data/processed/chunks_structure.jsonl")

@@ -1,4 +1,5 @@
 """Offline tests for retrieval evaluation metrics."""
+
 import math
 
 from src.common.schemas import Chunk, Question, RetrievedChunk

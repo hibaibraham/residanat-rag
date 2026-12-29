@@ -6,6 +6,7 @@ Usage:
         --questions data/samples/sample_questions.jsonl \
         --output results/b1_bm25.json
 """
+
 from __future__ import annotations
 
 import argparse

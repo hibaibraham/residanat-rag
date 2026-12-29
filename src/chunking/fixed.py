@@ -6,6 +6,7 @@ Usage:
     python -m src.chunking.fixed data/processed/wiki_docs.jsonl \
         --output data/processed/chunks_fixed.jsonl --chunk-size 200 --overlap 40
 """
+
 from __future__ import annotations
 
 import argparse
@@ -96,7 +97,9 @@ def chunk_documents_fixed(
 def main() -> None:
     parser = argparse.ArgumentParser(description="Chunk documents with fixed-size word windows.")
     parser.add_argument("input", type=Path, help="Input RawDocument JSONL file")
-    parser.add_argument("--output", "-o", type=Path, default=Path("data/processed/chunks_fixed.jsonl"))
+    parser.add_argument(
+        "--output", "-o", type=Path, default=Path("data/processed/chunks_fixed.jsonl")
+    )
     parser.add_argument("--chunk-size", type=int, default=200)
     parser.add_argument("--overlap", type=int, default=40)
     parser.add_argument("--min-words", type=int, default=10)

@@ -1,4 +1,5 @@
 """Offline tests for baselines B1 (BM25) and B2 (dense)."""
+
 import numpy as np
 
 from baselines.b1_bm25 import run_b1_bm25

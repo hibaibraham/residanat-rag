@@ -1,4 +1,5 @@
 """Offline tests for eval-to-corpus leakage detection."""
+
 from src.common.schemas import Chunk, Question
 from src.eval.leakage_check import check_leakage
 
@@ -45,7 +46,9 @@ def test_leakage_detects_exact_and_ngram_overlap_and_clears_clean_questions():
         ),
     ]
 
-    report = check_leakage(questions, chunks, ngram_size=6, ngram_threshold=0.4, tfidf_threshold=0.8)
+    report = check_leakage(
+        questions, chunks, ngram_size=6, ngram_threshold=0.4, tfidf_threshold=0.8
+    )
     assert report["total_questions"] == 3
     assert report["flagged_questions"] == 2
     assert report["leakage_rate"] == round(2 / 3, 6)

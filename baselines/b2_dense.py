@@ -7,6 +7,7 @@ Usage:
         --model intfloat/multilingual-e5-small \
         --output results/b2_dense.json
 """
+
 from __future__ import annotations
 
 import argparse

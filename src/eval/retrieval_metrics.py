@@ -3,6 +3,7 @@
 Reports overall metrics plus breakdowns by language (``fr``, ``en``, ``ar``,
 ``darija``) and by résidanat module.
 """
+
 from __future__ import annotations
 
 import csv
@@ -103,9 +104,7 @@ def _aggregate_rows(rows: Sequence[dict[str, float]], k_values: Sequence[int]) -
     summary: dict[str, float] = {"n_questions": float(n)}
     metric_keys = ["mrr"]
     for k in k_values:
-        metric_keys.extend(
-            [f"recall@{k}", f"hit@{k}", f"precision@{k}", f"ndcg@{k}"]
-        )
+        metric_keys.extend([f"recall@{k}", f"hit@{k}", f"precision@{k}", f"ndcg@{k}"])
     for key in metric_keys:
         summary[key] = round(sum(row[key] for row in rows) / n, 6)
     return summary
@@ -140,7 +139,11 @@ def evaluate_retriever(
 
         hits = retriever.search(q.text, k=max_k)
         retrieved = [_doc_id(h.chunk.id) for h in hits] if doc_level else [h.chunk.id for h in hits]
-        gold = list(dict.fromkeys(_doc_id(cid) for cid in q.gold_chunk_ids)) if doc_level else q.gold_chunk_ids
+        gold = (
+            list(dict.fromkeys(_doc_id(cid) for cid in q.gold_chunk_ids))
+            if doc_level
+            else q.gold_chunk_ids
+        )
 
         row: dict[str, float] = {"mrr": reciprocal_rank(retrieved, gold, k=max_k)}
         for k in sorted_k:
@@ -165,7 +168,9 @@ def evaluate_retriever(
 
     return {
         "overall": _aggregate_rows(overall_rows, sorted_k),
-        "by_lang": {lang: _aggregate_rows(rows, sorted_k) for lang, rows in sorted(by_lang.items())},
+        "by_lang": {
+            lang: _aggregate_rows(rows, sorted_k) for lang, rows in sorted(by_lang.items())
+        },
         "by_module": {
             mod: _aggregate_rows(rows, sorted_k) for mod, rows in sorted(by_module.items())
         },

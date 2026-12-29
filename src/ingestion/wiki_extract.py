@@ -8,6 +8,7 @@ Usage:
     python -m src.ingestion.wiki_extract data/raw/frwiki-latest-pages-articles.xml.bz2 \
         --output data/processed/wiki_docs.jsonl --version 2026-11
 """
+
 from __future__ import annotations
 
 import argparse
@@ -352,7 +353,7 @@ _ACCENT_RE = re.compile(r"[\u0300-\u036f]")
 class RawDocument(BaseModel):
     """Normalized document produced by ingestion before chunking."""
 
-    id: str                      # ex: "wiki:Diabète_de_type_2"
+    id: str  # ex: "wiki:Diabète_de_type_2"
     title: str
     text: str
     source: str = "wikipedia_fr"

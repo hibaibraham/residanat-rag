@@ -1,4 +1,5 @@
 """Document chunking strategies producing ``src.common.schemas.Chunk`` records."""
+
 from __future__ import annotations
 
 from collections.abc import Iterable

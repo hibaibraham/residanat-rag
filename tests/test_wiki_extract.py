@@ -1,4 +1,5 @@
 """Offline tests for Wikipedia XML dump extraction and wikitext cleaning."""
+
 from pathlib import Path
 
 from src.ingestion.wiki_extract import (
@@ -90,13 +91,15 @@ def test_clean_wikitext_preserves_headings_and_strips_markup():
 
 
 def test_clean_wikitext_self_closing_ref_before_paired_ref():
-    raw = "Phrase A<ref name=\"a\" /> et phrase B importante<ref>source B</ref>."
+    raw = 'Phrase A<ref name="a" /> et phrase B importante<ref>source B</ref>.'
     cleaned = clean_wikitext(raw)
     assert cleaned == "Phrase A et phrase B importante."
 
 
 def test_extract_categories_and_medical_filter():
-    cats = extract_categories("Texte [[Catégorie:Cardiologie|A]] [[Catégorie:Cardiologie]] [[Category:Heart]]")
+    cats = extract_categories(
+        "Texte [[Catégorie:Cardiologie|A]] [[Catégorie:Cardiologie]] [[Category:Heart]]"
+    )
     assert cats == ["Cardiologie", "Heart"]
     assert is_medical_article("HTA", ["Cardiologie"]) is True
     assert is_medical_article("Ligue 1", ["Football"]) is False

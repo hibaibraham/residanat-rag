@@ -1,4 +1,5 @@
 """Offline tests for fixed-size and structure-aware chunkers."""
+
 from pathlib import Path
 
 import pytest
@@ -17,11 +18,7 @@ def _sample_doc() -> RawDocument:
     return RawDocument(
         id="wiki:Exemple_Medical",
         title="Exemple médical",
-        text=(
-            f"## Définition\n{intro}\n\n"
-            f"## Diagnostic\n{diag}\n\n"
-            f"### Traitement\n{traitement}"
-        ),
+        text=(f"## Définition\n{intro}\n\n## Diagnostic\n{diag}\n\n### Traitement\n{traitement}"),
         source="wikipedia_fr",
         lang="fr",
         version="2026-12",
