@@ -11,7 +11,7 @@ PROCESSED_DIR = DATA_DIR / "processed"
 QUESTIONS_DIR = DATA_DIR / "questions"
 INDEX_DIR = ROOT / "indexes"
 
-LLM_MODEL = os.getenv("LLM_MODEL", "qwen2.5:7b-instruct")
+LLM_MODEL = os.getenv("LLM_MODEL", "llama3.1:8b")  # qwen2.5:7b degenerates with long contexts on our laptop
 OLLAMA_HOST = os.getenv("OLLAMA_HOST", "http://localhost:11434")
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
 SEED = 42
