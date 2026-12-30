@@ -31,7 +31,7 @@ class LLMClient:
         ollama_host: str = config.OLLAMA_HOST,
         groq_api_key: str = config.GROQ_API_KEY,
         groq_model: str = GROQ_DEFAULT_MODEL,
-        timeout_s: float = 120.0,
+        timeout_s: float = 300.0,  # long MCQ prompts take up to ~2.5 min on a 4 GB GPU
         use_fallback: bool = True,
         http: httpx.Client | None = None,
     ):
