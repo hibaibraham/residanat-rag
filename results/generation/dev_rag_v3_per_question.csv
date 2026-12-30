@@ -1,0 +1,16 @@
+question_id,lang,module,answerable,refused,refusal_correct,cited,f1,gold_recall,citation_hit,faithfulness,numbers_total,numbers_supported,lang_match,numeric_fidelity
+HEM01-fr,fr,hematologie,True,False,True,True,0.18181818181818182,1.0,True,1.0,0,0,True,
+HEM05-fr,fr,hematologie,True,False,True,True,1.0,1.0,False,1.0,0,0,True,
+HEM09-fr,fr,hematologie,True,False,True,True,0.21052631578947367,0.6666666666666666,True,0.7142857142857143,2,2,True,1.0
+HEM13-fr,fr,hematologie,False,False,False,True,,,,0.4375,0,0,True,
+PED05-fr,fr,pediatrie,True,False,True,True,0.8,1.0,True,1.0,0,0,True,
+PED07-fr,fr,pediatrie,True,False,True,True,0.3888888888888889,1.0,True,0.7692307692307693,3,3,True,1.0
+PED09-fr,fr,pediatrie,True,False,True,True,0.0,0.0,False,0.45454545454545453,0,0,True,
+PED12-fr,fr,pediatrie,False,True,True,False,,,,,0,0,,
+NEU01-fr,fr,neurologie,True,False,True,True,0.7058823529411764,0.8571428571428571,True,0.375,2,2,True,1.0
+NEU03-fr,fr,neurologie,True,False,True,True,0.3636363636363636,0.8,True,0.8823529411764706,0,0,True,
+NEU05-fr,fr,neurologie,True,False,True,True,0.0,0.0,False,1.0,0,0,True,
+URG06-fr,fr,urgences_reanimation,True,False,True,True,0.6956521739130436,1.0,True,0.9,5,5,True,1.0
+URG07-fr,fr,urgences_reanimation,True,False,True,True,0.18181818181818182,0.42857142857142855,True,0.8,1,1,True,1.0
+URG08-fr,fr,urgences_reanimation,True,False,True,True,1.0,1.0,True,1.0,1,1,True,1.0
+URG10-fr,fr,urgences_reanimation,False,True,True,False,,,,,0,0,,
