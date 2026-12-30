@@ -41,7 +41,8 @@ Rules:
 4. Write the justification in {lang_name}."""
 
 MCQ_MAY_REFUSE = (
-    'If the CONTEXT is not sufficient to decide, return {{"answer": [], "justification": "{refusal}"}}.'
+    "If the CONTEXT is not sufficient to decide, return "
+    '{{"answer": [], "justification": "{refusal}"}}.'
 )
 # An exam answer sheet is never left blank: this variant compares fairly with B0.
 MCQ_FORCED = (
