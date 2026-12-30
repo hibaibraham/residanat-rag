@@ -24,12 +24,17 @@ class NoRetrievalBaseline:
         resp = self.llm.generate(
             *no_context_prompt(question.text, question.lang), max_tokens=self.max_tokens
         )
-        refused = is_refusal(resp.text)
-        answer = Answer(
-            question_id=question.id,
-            text=REFUSAL_TEXT[question.lang] if refused else resp.text,
-            refused=refused,
-            model=resp.model,
-            latency_s=time.perf_counter() - t0,
-        )
-        return RAGResult(answer, [], resp.text, "model_refused" if refused else None)
+        result = postprocess_b0(question, resp.text, resp.model)
+        result.answer.latency_s = time.perf_counter() - t0
+        return result
+
+
+def postprocess_b0(question: Question, raw: str, model: str) -> RAGResult:
+    refused = is_refusal(raw)
+    answer = Answer(
+        question_id=question.id,
+        text=REFUSAL_TEXT[question.lang] if refused else raw,
+        refused=refused,
+        model=model,
+    )
+    return RAGResult(answer, [], raw, "model_refused" if refused else None)

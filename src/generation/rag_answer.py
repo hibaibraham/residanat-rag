@@ -100,9 +100,9 @@ class RAGPipeline:
         t0 = time.perf_counter()
         hits = self.retrieve(question)
         if not hits:
-            result = self._refuse(question, hits, "no_context", NO_LLM)
+            result = refuse(question, hits, "no_context", NO_LLM)
         elif self.min_score is not None and max(h.score for h in hits) < self.min_score:
-            result = self._refuse(question, hits, "low_score", NO_LLM)
+            result = refuse(question, hits, "low_score", NO_LLM)
         elif question.type == "mcq":
             result = self._answer_mcq(question, hits)
         else:
@@ -112,19 +112,7 @@ class RAGPipeline:
 
     def _answer_open(self, q: Question, hits: list[RetrievedChunk]) -> RAGResult:
         resp = self.llm.generate(*open_prompt(q.text, hits, q.lang), max_tokens=self.max_tokens)
-        if is_refusal(resp.text):
-            return self._refuse(q, hits, "model_refused", resp.model, resp.text)
-        allowed = {h.chunk.id for h in hits}
-        citations = extract_citations(resp.text, allowed)
-        if self.require_citation and not citations:
-            return self._refuse(q, hits, "no_valid_citation", resp.model, resp.text)
-        answer = Answer(
-            question_id=q.id,
-            text=drop_unknown_citations(resp.text, allowed),
-            citations=citations,
-            model=resp.model,
-        )
-        return RAGResult(answer, hits, resp.text)
+        return postprocess_open(q, hits, resp.text, resp.model, self.require_citation)
 
     def _answer_mcq(self, q: Question, hits: list[RetrievedChunk]) -> RAGResult:
         resp = self.llm.generate(
@@ -132,10 +120,10 @@ class RAGPipeline:
         )
         parsed = parse_mcq_output(resp.text, set(q.options))
         if parsed is None:
-            return self._refuse(q, hits, "unparsable", resp.model, resp.text)
+            return refuse(q, hits, "unparsable", resp.model, resp.text)
         selected, justification = parsed
         if not selected or is_refusal(justification):
-            return self._refuse(q, hits, "model_refused", resp.model, resp.text)
+            return refuse(q, hits, "model_refused", resp.model, resp.text)
         allowed = {h.chunk.id for h in hits}
         answer = Answer(
             question_id=q.id,
@@ -146,12 +134,32 @@ class RAGPipeline:
         )
         return RAGResult(answer, hits, resp.text)
 
-    @staticmethod
-    def _refuse(
-        q: Question, hits: list[RetrievedChunk], reason: RefusalReason, model: str, raw: str = ""
-    ) -> RAGResult:
-        answer = Answer(question_id=q.id, text=REFUSAL_TEXT[q.lang], refused=True, model=model)
-        return RAGResult(answer, hits, raw, reason)
+
+def refuse(
+    q: Question, hits: list[RetrievedChunk], reason: RefusalReason, model: str, raw: str = ""
+) -> RAGResult:
+    answer = Answer(question_id=q.id, text=REFUSAL_TEXT[q.lang], refused=True, model=model)
+    return RAGResult(answer, hits, raw, reason)
+
+
+def postprocess_open(
+    q: Question, hits: list[RetrievedChunk], raw: str, model: str, require_citation: bool = True
+) -> RAGResult:
+    """Model output -> Answer. Separate from the LLM call, so saved raw outputs can be
+    post-processed again when these rules change, without generating anew."""
+    if is_refusal(raw):
+        return refuse(q, hits, "model_refused", model, raw)
+    allowed = {h.chunk.id for h in hits}
+    citations = extract_citations(raw, allowed)
+    if require_citation and not citations:
+        return refuse(q, hits, "no_valid_citation", model, raw)
+    answer = Answer(
+        question_id=q.id,
+        text=drop_unknown_citations(raw, allowed),
+        citations=citations,
+        model=model,
+    )
+    return RAGResult(answer, hits, raw)
 
 
 def merge_hits(result_lists: list[list[RetrievedChunk]], k: int) -> list[RetrievedChunk]:
