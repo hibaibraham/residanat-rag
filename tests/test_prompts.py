@@ -71,3 +71,12 @@ def test_refusal_in_words(text):
 )
 def test_real_answers_are_not_refusals(text):
     assert not is_refusal(text)
+
+
+def test_language_reminder_comes_last():
+    _, user = open_prompt("Which test?", RC, "en")
+    assert user.rstrip().endswith("even if the CONTEXT is not.") and "in English" in user
+    _, user = mcq_prompt("Q", {"A": "a"}, RC, "ar")
+    assert (
+        user.rstrip().endswith("even if the CONTEXT is not.") and "justification in Arabic" in user
+    )

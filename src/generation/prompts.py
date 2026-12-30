@@ -50,9 +50,18 @@ def format_context(chunks: list[RetrievedChunk], max_chars: int = 1200) -> str:
     return "\n\n".join(blocks) if blocks else "(no passages)"
 
 
+def language_reminder(lang: Lang, what: str = "your answer") -> str:
+    """Repeated after the passages: the system prompt alone did not stop answers in French
+    to English questions once the CONTEXT was French (lang_match 69 % on the EN dev set)."""
+    name = _LANG_NAME[lang]
+    return f"Write {what} in {name}, the language of the QUESTION, even if the CONTEXT is not."
+
+
 def open_prompt(question: str, chunks: list[RetrievedChunk], lang: Lang) -> tuple[str, str]:
     system = SYSTEM_OPEN.format(refusal=REFUSAL_TOKEN, lang_name=_LANG_NAME[lang])
-    user = f"CONTEXT:\n{format_context(chunks)}\n\nQUESTION: {question}"
+    user = (
+        f"CONTEXT:\n{format_context(chunks)}\n\nQUESTION: {question}\n\n{language_reminder(lang)}"
+    )
     return system, user
 
 
@@ -61,7 +70,10 @@ def mcq_prompt(
 ) -> tuple[str, str]:
     system = SYSTEM_MCQ.format(refusal=REFUSAL_TOKEN, lang_name=_LANG_NAME[lang])
     opts = "\n".join(f"{k}. {v}" for k, v in sorted(options.items()))
-    user = f"CONTEXT:\n{format_context(chunks)}\n\nQUESTION: {question}\nOPTIONS:\n{opts}"
+    user = (
+        f"CONTEXT:\n{format_context(chunks)}\n\nQUESTION: {question}\nOPTIONS:\n{opts}"
+        f"\n\n{language_reminder(lang, 'the justification')}"
+    )
     return system, user
 
 
