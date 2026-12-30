@@ -15,6 +15,7 @@ Per answer:
   computed when answer and passages share a language; cross-lingual answers need a judge.
 - ``numeric_fidelity``: share of the answer's numbers found in its support passages.
   Numbers do not depend on the language, so this one is comparable across FR, EN and AR.
+- ``lang_match``: the answer is written in the language of the question.
 
 Command line:
     python -m src.eval.answer_metrics --answers results/generation/dev_rag.jsonl
@@ -35,6 +36,7 @@ from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
 from src.common.schemas import Chunk, Question
+from src.crosslingual.arabic_norm import detect_lang
 from src.generation.prompts import CITATION_RE
 
 # --- text normalisation -------------------------------------------------------------
@@ -115,6 +117,7 @@ class AnswerScore:
     faithfulness: float | None = None  # same-language answers only
     numbers_total: int = 0
     numbers_supported: int = 0
+    lang_match: bool | None = None  # answered in the language of the question
 
     @property
     def numeric_fidelity(self) -> float | None:
@@ -151,6 +154,9 @@ def score_answer(record: dict, question: Question, chunks: dict[str, Chunk]) -> 
         )
     if refused:
         return score
+    expected = "ar" if question.lang == "darija" else question.lang
+    detected = detect_lang(CITATION_RE.sub(" ", text), default=None)
+    score.lang_match = None if detected is None else detected == expected
 
     if question.answerable and question.gold_chunk_ids:
         score.citation_hit = bool(set(citations) & set(question.gold_chunk_ids))
@@ -193,6 +199,7 @@ def aggregate(scores: Sequence[AnswerScore], with_ci: bool = False) -> dict[str,
         "gold_recall": _mean(s.gold_recall for s in answerable),
         "gold_recall_answered": _mean(s.gold_recall for s in answerable if not s.refused),
         "cited_rate": _mean(s.cited for s in answered),
+        "lang_match": _mean(s.lang_match for s in answered),
         "citation_hit": _mean(s.citation_hit for s in answerable),
         "faithfulness": _mean(s.faithfulness for s in scores),
         "numeric_fidelity": (
