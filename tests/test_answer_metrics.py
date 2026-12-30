@@ -171,3 +171,17 @@ def test_evaluate_groups_and_rejects_unknown_ids():
     assert "refusal_accuracy_ci_low" in report["overall"]
     with pytest.raises(ValueError):
         evaluate([record("x", qid="nope")], qs, list(CHUNKS.values()))
+
+
+def test_lang_match():
+    q_en = question(lang="en", gold="Below 150 G/L.")
+    english = score_answer(
+        record("Below 150 G/L [wiki:Thrombopénie#0].", qid=q_en.id), q_en, CHUNKS
+    )
+    french = score_answer(
+        record("L'emicizumab est administré en injection sous-cutanée.", qid=q_en.id), q_en, CHUNKS
+    )
+    refused = score_answer(record("Refus", refused=True, qid=q_en.id), q_en, CHUNKS)
+    assert english.lang_match is True and french.lang_match is False
+    assert refused.lang_match is None
+    assert aggregate([english, french, refused])["lang_match"] == 0.5

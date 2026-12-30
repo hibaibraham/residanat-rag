@@ -1,5 +1,5 @@
-system,slice,n,n_answerable,n_unanswerable,refusal_accuracy,correct_refusal_rate,false_refusal_rate,f1,gold_recall,gold_recall_answered,cited_rate,citation_hit,faithfulness,numeric_fidelity,n_numbers,refusal_accuracy_ci_low,refusal_accuracy_ci_high,gold_recall_ci_low,gold_recall_ci_high
-dev_b0_rescored,overall,45,36,9,0.8,0.0,0.0,0.229,0.3766,0.3766,0.0,0.0,,,0,0.6889,0.9111,0.2817,0.4761
-dev_b0_rescored,lang:ar,15,12,3,0.8,0.0,0.0,0.1471,0.2484,0.2484,0.0,0.0,,,0,0.6,1.0,0.1322,0.403
-dev_b0_rescored,lang:en,15,12,3,0.8,0.0,0.0,0.2927,0.4866,0.4866,0.0,0.0,,,0,0.6,1.0,0.3283,0.6429
-dev_b0_rescored,lang:fr,15,12,3,0.8,0.0,0.0,0.2471,0.3948,0.3948,0.0,0.0,,,0,0.6,1.0,0.2405,0.5607
+system,slice,n,n_answerable,n_unanswerable,refusal_accuracy,correct_refusal_rate,false_refusal_rate,f1,gold_recall,gold_recall_answered,cited_rate,lang_match,citation_hit,faithfulness,numeric_fidelity,n_numbers,refusal_accuracy_ci_low,refusal_accuracy_ci_high,gold_recall_ci_low,gold_recall_ci_high
+dev_b0_rescored,overall,45,36,9,0.8,0.0,0.0,0.229,0.3766,0.3766,0.0,1.0,0.0,,,0,0.6889,0.9111,0.2817,0.4761
+dev_b0_rescored,lang:ar,15,12,3,0.8,0.0,0.0,0.1471,0.2484,0.2484,0.0,1.0,0.0,,,0,0.6,1.0,0.1322,0.403
+dev_b0_rescored,lang:en,15,12,3,0.8,0.0,0.0,0.2927,0.4866,0.4866,0.0,1.0,0.0,,,0,0.6,1.0,0.3283,0.6429
+dev_b0_rescored,lang:fr,15,12,3,0.8,0.0,0.0,0.2471,0.3948,0.3948,0.0,1.0,0.0,,,0,0.6,1.0,0.2405,0.5607

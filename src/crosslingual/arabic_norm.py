@@ -16,9 +16,13 @@ _DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹٫", "012345678
 
 _FR_HINTS = set(
     "le la les des du de un une est et en dans pour quel quelle quels quelles qui que "
-    "au aux sur par avec chez quoi comment".split()
+    "au aux sur par avec chez quoi comment sous moins plus entre après avant selon chaque "
+    "son sa ses leur cette ces ou".split()
 )
-_EN_HINTS = set("the of and is are what which who how in for with to a an does do by".split())
+_EN_HINTS = set(
+    "the of and is are what which who how in for with to a an does do by below above than "
+    "after before between under each its their this these or from at".split()
+)
 _WORD_RE = re.compile(r"[a-zàâçéèêëîïôûùüÿœ]+")
 
 
@@ -51,12 +55,18 @@ def normalize_arabic(
     return text
 
 
-def detect_lang(text: str) -> str:
-    """'ar', 'fr' or 'en' from the script and a few function words; ties go to French."""
+def detect_lang(text: str, default: str | None = "fr") -> str | None:
+    """'ar', 'fr' or 'en' from the script and a few function words.
+
+    Without evidence either way, returns ``default``: French for routing a query (the
+    corpus language), ``None`` when a metric should not guess.
+    """
     letters = [ch for ch in text if ch.isalpha()]
     if letters and sum(bool(ARABIC_CHAR_RE.match(ch)) for ch in letters) / len(letters) > 0.3:
         return "ar"
     words = _WORD_RE.findall(text.lower())
     fr = sum(w in _FR_HINTS for w in words) + 2 * bool(re.search(r"[àâçéèêëîïôûùœ]", text))
     en = sum(w in _EN_HINTS for w in words)
+    if en == fr:
+        return default
     return "en" if en > fr else "fr"
