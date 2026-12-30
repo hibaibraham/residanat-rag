@@ -1,0 +1,5 @@
+system,slice,n,n_answerable,n_unanswerable,refusal_accuracy,correct_refusal_rate,false_refusal_rate,f1,gold_recall,gold_recall_answered,cited_rate,citation_hit,faithfulness,numeric_fidelity,n_numbers,refusal_accuracy_ci_low,refusal_accuracy_ci_high,gold_recall_ci_low,gold_recall_ci_high
+dev_rag,overall,45,36,9,0.8889,0.6667,0.0556,0.2959,0.4935,0.5225,1.0,0.6765,0.8178,0.8444,45,0.8,0.9778,0.3721,0.615
+dev_rag,lang:ar,15,12,3,0.6667,0.0,0.1667,0.1295,0.209,0.2508,1.0,0.6,,1.0,10,0.4667,0.8667,0.059,0.3792
+dev_rag,lang:en,15,12,3,1.0,1.0,0.0,0.357,0.5699,0.5699,1.0,0.5833,,0.7368,19,1.0,1.0,0.4132,0.7153
+dev_rag,lang:fr,15,12,3,1.0,1.0,0.0,0.4012,0.7016,0.7016,1.0,0.8333,0.8178,0.875,16,1.0,1.0,0.496,0.8968

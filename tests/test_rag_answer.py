@@ -177,3 +177,17 @@ def test_merge_hits_keeps_best_score_per_chunk():
 
 def test_drop_unknown_citations():
     assert drop_unknown_citations("A [x#1] et B [y#2].", {"y#2"}) == "A et B [y#2]."
+
+
+# --- B0 -------------------------------------------------------------------------------
+def test_b0_answers_without_passages():
+    from src.generation.b0 import NoRetrievalBaseline
+
+    llm = FakeLLM("La metformine.")
+    r = NoRetrievalBaseline(llm).answer(open_q())
+    assert not r.answer.refused and r.hits == [] and r.to_record()["retrieved_ids"] == []
+    assert "CONTEXT" not in llm.calls[0][1]
+    refused = NoRetrievalBaseline(FakeLLM(REFUSAL_TOKEN)).answer(open_q("en"))
+    assert refused.answer.refused and refused.answer.text == REFUSAL_TEXT["en"]
+    with pytest.raises(ValueError):
+        NoRetrievalBaseline(llm).answer(mcq_q())

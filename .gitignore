@@ -51,6 +51,9 @@ results/retrieval/*
 !results/generation/
 results/generation/*
 !results/generation/*.csv
+!results/crosslingual/
+results/crosslingual/*
+!results/crosslingual/*.csv
 experiments/
 wandb/
 
