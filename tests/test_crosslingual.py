@@ -135,3 +135,64 @@ def test_translation_modes_need_a_translator():
 def test_rrf_fuse_ranks():
     fused = rrf_fuse([[hit("a#0"), hit("b#0", 2)], [hit("b#0")]], k=5)
     assert [(h.chunk.id, h.rank) for h in fused] == [("b#0", 1), ("a#0", 2)]
+
+
+class SeqLLM:
+    model = "fake"
+
+    def __init__(self, *texts):
+        self.texts = list(texts)
+        self.users = []
+
+    def generate(self, system, user, **kw):
+        self.users.append(user)
+        return LLMResponse(text=self.texts.pop(0), model="ollama:fake", latency_s=0.0)
+
+
+@pytest.mark.parametrize(
+    "source, translation, ok",
+    [
+        ("What is the SAMU number in Tunisia?", "Quel est le numéro du SAMU en Tunisie ?", True),
+        ("What is the SAMU number in Tunisia?", "Le numéro du SAMU en Tunisie est le 190.", False),
+        (
+            "ما العناصر الخمسة لمقياس أبغار؟",
+            "ما العناصر الخمسة التي يقيمها مقياس أبغار هي :",
+            False,
+        ),
+        ("Score d'Apgar", "Score d'Apgar", True),  # not a question: no "?" required
+        ("Which test?", "Which test is used?", False),  # still English
+        ("Which test?", "", False),
+    ],
+)
+def test_is_valid_translation(source, translation, ok):
+    assert QueryTranslator(FakeLLM(), cache_path=None).is_valid(source, translation) is ok
+
+
+def test_answer_instead_of_translation_is_retried():
+    llm = SeqLLM("Le numéro du SAMU en Tunisie est le 190.", "Quel est le numéro du SAMU ?")
+    t = QueryTranslator(llm, cache_path=None)
+    assert t.translate("What is the SAMU number?") == "Quel est le numéro du SAMU ?"
+    assert t.last_status == "retried" and "Do NOT answer" in llm.users[1]
+
+
+def test_two_bad_outputs_fall_back_to_the_original_query():
+    t = QueryTranslator(SeqLLM("C'est 190.", "190."), cache_path=None)
+    assert t.translate("What is the SAMU number?") == "What is the SAMU number?"
+    assert t.last_status == "fallback"
+
+
+def test_old_cache_entries_are_checked(tmp_path):
+    path = tmp_path / "t.json"
+    first = QueryTranslator(FakeLLM(), cache_path=path)
+    good, bad = "What is the treatment?", "What is the SAMU number?"
+    first._cache = {first._key(good): "Quel est le traitement ?", first._key(bad): "C'est 190."}
+    first._save()
+    llm = SeqLLM("Quel est le numéro du SAMU ?")
+    t = QueryTranslator(llm, cache_path=path)
+    assert t.translate(good) == "Quel est le traitement ?" and llm.users == []
+    assert t.translate(bad) == "Quel est le numéro du SAMU ?" and len(llm.users) == 1
+
+
+def test_detect_lang_can_abstain():
+    assert detect_lang("150 G/L", default=None) is None
+    assert detect_lang("150 G/L") == "fr"
