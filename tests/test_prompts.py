@@ -1,3 +1,5 @@
+import pytest
+
 from src.common.schemas import Chunk, RetrievedChunk
 from src.generation.prompts import (
     REFUSAL_TOKEN,
@@ -37,3 +39,35 @@ def test_extract_citations_filters_and_dedups():
 
 def test_refusal():
     assert is_refusal(REFUSAL_TOKEN) and is_refusal("  ") and not is_refusal("ok")
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "لا يوجد ذكر لجرعة التحميل لسترات الكافيين في انقطاع التنفس عند الخديج في النص.",
+        "[wiki:Tétanos#27] لا يوجد في هذا السياق أي معلومات عن التواء الحبل المنوي.",
+        "في تونس، لا يوجد رقم هاتف الإسعاف في هذا النص، ولكن في النص السابق يوجد 15.",
+        "[wiki:Déficit_en_glucose-6-phosphate_déshydrogénase#6]",
+        "Le contexte ne mentionne pas la dose de charge de l'émicizumab.",
+        "Aucune information sur ce point dans les passages fournis.",
+        "The provided context does not mention the loading dose.",
+        "There is no information about this in the passages.",
+    ],
+)
+def test_refusal_in_words(text):
+    assert is_refusal(text)
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "La metformine est le traitement de première intention [wiki:Diabète#3].",
+        "La drépanocytose n'est pas contagieuse ; elle se transmet sur le mode récessif [wiki:D#1].",
+        "Il n'y a pas de traitement curatif : la prise en charge est symptomatique [wiki:P#2].",
+        "Penicillin is not effective against viruses [wiki:A#1].",
+        "لا يُنصح بالأسبرين عند الأطفال بسبب متلازمة راي [wiki:Aspirine#4].",
+        "Le diagnostic repose sur le test de la sueur. Le texte ne précise pas le seuil [wiki:M#1].",
+    ],
+)
+def test_real_answers_are_not_refusals(text):
+    assert not is_refusal(text)

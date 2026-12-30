@@ -83,5 +83,37 @@ def extract_citations(text: str, allowed_ids: set[str] | None = None) -> list[st
     return seen
 
 
+# Models sometimes refuse in words instead of the token, mostly in Arabic
+# ("لا يوجد ذكر ... في النص"). A first sentence that holds a negation, a word about
+# information and a word about the passages counts as a refusal.
+_REFUSAL_CUES = [
+    (  # French
+        r"\b(?:ne|n'|aucun\w*|pas d\w*|absence)\b",
+        r"\b(?:mentionn\w*|contien\w*|précis\w*|fourni\w*|évoqu\w*|abord\w*|trouv\w*"
+        r"|information\w*|indication\w*|donnée\w*|mention\w*|parle\w*)",
+        r"\b(?:contextes?|passages?|textes?|sources?|documents?|extraits?)\b",
+    ),
+    (  # English
+        r"\b(?:no|not|none|n't|nothing)\b|n't\b",
+        r"\b(?:mention\w*|contain\w*|provide\w*|specif\w*|information|found|say\w*|state\w*)",
+        r"\b(?:context|passages?|texts?|sources?|documents?|excerpts?)\b",
+    ),
+    (  # Arabic
+        r"(?:^|\s)(?:لا|ليس|ليست|لم|عدم)(?:\s|$)",
+        r"(?:ذكر|معلوم|يوجد|توجد|يتوفر|تتوفر|إشارة|يشير|تشير|يتضمن|تتضمن)",
+        r"(?:النص|النصوص|السياق|المصادر|المقاطع|الفقرات|المقدمة)",
+    ),
+]
+_REFUSAL_RES = [tuple(re.compile(p, re.I) for p in cues) for cues in _REFUSAL_CUES]
+_FIRST_SENTENCE_RE = re.compile(r"[.!?؟]\s|\n")
+
+
 def is_refusal(text: str) -> bool:
-    return REFUSAL_TOKEN in text or not text.strip()
+    """The refusal token, an empty answer, citations alone, or a refusal in words."""
+    if REFUSAL_TOKEN in text:
+        return True
+    body = CITATION_RE.sub(" ", text).strip()
+    if not re.search(r"\w", body):
+        return True
+    first = _FIRST_SENTENCE_RE.split(body, maxsplit=1)[0]
+    return any(all(r.search(first) for r in cues) for cues in _REFUSAL_RES)
