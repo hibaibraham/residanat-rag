@@ -79,6 +79,7 @@ class RAGPipeline:
         min_score: float | None = None,
         require_citation: bool = True,
         max_tokens: int = 512,
+        mcq_allow_refusal: bool = True,
     ):
         self.retriever = retriever
         self.llm = llm
@@ -86,6 +87,8 @@ class RAGPipeline:
         self.min_score = min_score  # depends on the retriever's scale: tune on the dev split
         self.require_citation = require_citation
         self.max_tokens = max_tokens
+        # False: the model must still pick an option when the passages do not cover the MCQ
+        self.mcq_allow_refusal = mcq_allow_refusal
 
     def retrieve(self, question: Question) -> list[RetrievedChunk]:
         """MCQ: the stem and stem + each option are all used as queries."""
@@ -96,7 +99,8 @@ class RAGPipeline:
             return merge_hits([self.retriever.search(q, self.k) for q in queries], self.k)
         return self.retriever.search(question.text, self.k)
 
-    def answer(self, question: Question) -> RAGResult:
+    def answer(self, question: Question, single: bool | None = None) -> RAGResult:
+        """``single``: the MCQ states that exactly one option is correct."""
         t0 = time.perf_counter()
         hits = self.retrieve(question)
         if not hits:
@@ -104,7 +108,7 @@ class RAGPipeline:
         elif self.min_score is not None and max(h.score for h in hits) < self.min_score:
             result = refuse(question, hits, "low_score", NO_LLM)
         elif question.type == "mcq":
-            result = self._answer_mcq(question, hits)
+            result = self._answer_mcq(question, hits, single)
         else:
             result = self._answer_open(question, hits)
         result.answer.latency_s = time.perf_counter() - t0
@@ -114,15 +118,19 @@ class RAGPipeline:
         resp = self.llm.generate(*open_prompt(q.text, hits, q.lang), max_tokens=self.max_tokens)
         return postprocess_open(q, hits, resp.text, resp.model, self.require_citation)
 
-    def _answer_mcq(self, q: Question, hits: list[RetrievedChunk]) -> RAGResult:
-        resp = self.llm.generate(
-            *mcq_prompt(q.text, q.options, hits, q.lang), max_tokens=self.max_tokens, json_mode=True
+    def _answer_mcq(
+        self, q: Question, hits: list[RetrievedChunk], single: bool | None = None
+    ) -> RAGResult:
+        system, user = mcq_prompt(
+            q.text, q.options, hits, q.lang, single=single, allow_refusal=self.mcq_allow_refusal
         )
+        resp = self.llm.generate(system, user, max_tokens=self.max_tokens, json_mode=True)
         parsed = parse_mcq_output(resp.text, set(q.options))
         if parsed is None:
             return refuse(q, hits, "unparsable", resp.model, resp.text)
         selected, justification = parsed
-        if not selected or is_refusal(justification):
+        # In forced mode a justification saying "Not covered" still comes with a choice.
+        if not selected or (self.mcq_allow_refusal and is_refusal(justification)):
             return refuse(q, hits, "model_refused", resp.model, resp.text)
         allowed = {h.chunk.id for h in hits}
         answer = Answer(

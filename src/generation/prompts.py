@@ -37,8 +37,23 @@ You answer multiple-choice questions where ONE OR SEVERAL options may be correct
 Rules:
 1. Base your choice on the CONTEXT passages. Never invent facts.
 2. Return ONLY a JSON object: {{"answer": ["A", "C"], "justification": "short explanation with citations like [wiki:Asthme#2]"}}
-3. If the CONTEXT is not sufficient to decide, return {{"answer": [], "justification": "{refusal}"}}.
+3. {insufficient}
 4. Write the justification in {lang_name}."""
+
+MCQ_MAY_REFUSE = (
+    "If the CONTEXT is not sufficient to decide, return "
+    '{{"answer": [], "justification": "{refusal}"}}.'
+)
+# An exam answer sheet is never left blank: this variant compares fairly with B0.
+MCQ_FORCED = (
+    "If the CONTEXT is not sufficient, still choose the most likely option(s), and start the "
+    'justification with "Not covered by the CONTEXT:".'
+)
+
+SYSTEM_MCQ_NO_CONTEXT = """You are a study assistant for the Tunisian medical residency exam (résidanat).
+You answer multiple-choice questions where ONE OR SEVERAL options may be correct.
+Return ONLY a JSON object: {{"answer": ["A", "C"], "justification": "short explanation"}}
+Write the justification in {lang_name}."""
 
 
 def format_context(chunks: list[RetrievedChunk], max_chars: int = 1200) -> str:
@@ -65,16 +80,36 @@ def open_prompt(question: str, chunks: list[RetrievedChunk], lang: Lang) -> tupl
     return system, user
 
 
-def mcq_prompt(
-    question: str, options: dict[str, str], chunks: list[RetrievedChunk], lang: Lang
-) -> tuple[str, str]:
-    system = SYSTEM_MCQ.format(refusal=REFUSAL_TOKEN, lang_name=_LANG_NAME[lang])
+def _mcq_user(question: str, options: dict[str, str], single: bool | None) -> str:
     opts = "\n".join(f"{k}. {v}" for k, v in sorted(options.items()))
+    count = {True: "\nExactly one option is correct.", False: "", None: ""}[single]
+    return f"QUESTION: {question}\nOPTIONS:\n{opts}{count}"
+
+
+def mcq_prompt(
+    question: str,
+    options: dict[str, str],
+    chunks: list[RetrievedChunk],
+    lang: Lang,
+    single: bool | None = None,
+    allow_refusal: bool = True,
+) -> tuple[str, str]:
+    """``single``: the exam states that one option is correct (MediQAl mcqu)."""
+    rule = (MCQ_MAY_REFUSE if allow_refusal else MCQ_FORCED).format(refusal=REFUSAL_TOKEN)
+    system = SYSTEM_MCQ.format(insufficient=rule, lang_name=_LANG_NAME[lang])
     user = (
-        f"CONTEXT:\n{format_context(chunks)}\n\nQUESTION: {question}\nOPTIONS:\n{opts}"
+        f"CONTEXT:\n{format_context(chunks)}\n\n{_mcq_user(question, options, single)}"
         f"\n\n{language_reminder(lang, 'the justification')}"
     )
     return system, user
+
+
+def mcq_no_context_prompt(
+    question: str, options: dict[str, str], lang: Lang, single: bool | None = None
+) -> tuple[str, str]:
+    """Baseline B0 for MCQ."""
+    system = SYSTEM_MCQ_NO_CONTEXT.format(lang_name=_LANG_NAME[lang])
+    return system, _mcq_user(question, options, single)
 
 
 def no_context_prompt(question: str, lang: Lang) -> tuple[str, str]:
