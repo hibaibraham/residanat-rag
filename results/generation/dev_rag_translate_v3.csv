@@ -1,4 +1,4 @@
 system,slice,n,n_answerable,n_unanswerable,refusal_accuracy,correct_refusal_rate,false_refusal_rate,f1,gold_recall,gold_recall_answered,cited_rate,lang_match,citation_hit,faithfulness,numeric_fidelity,n_numbers,refusal_accuracy_ci_low,refusal_accuracy_ci_high,gold_recall_ci_low,gold_recall_ci_high
-dev_rag_translate_v3,overall,30,24,6,0.9,0.8333,0.0833,0.3131,0.4635,0.5056,1.0,0.9091,0.7273,,0.8571,28,0.8,1.0,0.3476,0.5735
-dev_rag_translate_v3,lang:ar,15,12,3,0.8667,1.0,0.1667,0.2116,0.2544,0.3053,1.0,1.0,0.5,,0.9091,11,0.6667,1.0,0.1343,0.3926
-dev_rag_translate_v3,lang:en,15,12,3,0.9333,0.6667,0.0,0.4145,0.6726,0.6726,1.0,0.8462,0.9167,,0.8235,17,0.8,1.0,0.5623,0.7798
+dev_rag_translate_v3,overall,60,46,14,0.9,0.7857,0.0652,0.3041,0.466,0.4985,1.0,0.9556,0.7209,,0.8929,56,0.8167,0.9667,0.3767,0.5652
+dev_rag_translate_v3,lang:ar,30,23,7,0.9,1.0,0.1304,0.1946,0.274,0.3151,1.0,1.0,0.65,,0.9545,22,0.7667,1.0,0.1845,0.3648
+dev_rag_translate_v3,lang:en,30,23,7,0.9,0.5714,0.0,0.4137,0.658,0.658,1.0,0.9231,0.7826,,0.8529,34,0.7667,1.0,0.5451,0.768
