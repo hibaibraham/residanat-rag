@@ -1,4 +1,19 @@
 question_id,lang,query,translation
+CAR01-en,en,What are the three signs of Beck's triad in cardiac tamponade?,Quels sont les trois signes du triad de Beck dans le tamponnement cardiaque ?
+CAR05-en,en,"What proportion of aortic dissections are type A, and which segment of the aorta do they involve?","Quelle proportion des dissections aortiques sont de type A, et quel segment de l'aorte sont-elles susceptibles de toucher ?"
+CAR08-en,en,Above which blood pressure values is hypertension diagnosed?,Quels sont les valeurs de tension artérielle au-dessus desquelles est diagnostiquée l'hypertension ?
+CAR12-en,en,"What is the intravenous loading dose of amiodarone, in mg/kg, to convert atrial fibrillation?","Quelle est la dose de charge intraveineuse d'amiodarone, en mg/kg, pour convertir une fibrillation auriculaire ?"
+NEP02-en,en,"What is the main sign of IgA nephropathy (Berger's disease), and when does it appear?",Quel est le principal signe de la néphropathie à IgA (maladie de Berger) et à quel moment il apparaît-il ?
+NEP06-en,en,"Which genes are mutated in autosomal dominant polycystic kidney disease, and in what proportions?","Quels gènes sont mutés dans la polycystose rénale dominante autosomique, et dans quelles proportions ?"
+NEP09-en,en,What is the normal value of the plasma anion gap?,Quel est la valeur normale du décalage anionique plasmatique ?
+NEP11-en,en,What is the daily dose of patiromer in chronic hyperkalaemia?,Quelle est la dose quotidienne de patiromer dans la hyperkaliémie chronique ?
+INF01-en,en,What is the main source of human brucellosis?,Quelle est la principale source de brucellose humaine ?
+INF05-en,en,Which insect transmits leishmaniasis?,Quel insecte transmet-il la leishmaniose ?
+INF07-en,en,Which Plasmodium species causes the vast majority of malaria deaths?,Quel Plasmodium espèce cause la majorité des décès dus à la malaria ?
+INF11-en,en,How many weeks does antibiotic treatment of brucellar spondylodiscitis last?,Combien de semaines dure le traitement antibiotique de la spondylodiscite brucellaire ?
+END02-en,en,"Which antibody is the best laboratory sign of Hashimoto's thyroiditis, and in what proportion of cases is it positive?","Quel anticorps est le signe laboratoire le plus fiable de la thyroïdite de Hashimoto, et dans quel pourcentage de cas il est positif ?"
+END07-en,en,How much urine can the polyuria of diabetes insipidus reach?,Combien d'urine peut atteindre la polyurie de la diabète insipide ?
+END12-en,en,"What initial intravenous insulin rate, in IU/kg/h, is recommended in diabetic ketoacidosis?","Quelle vitesse initiale d'insuline intraveineuse, en IU/kg/h, est recommandée dans la diabète acido-cétosique ?"
 HEM01-en,en,How is sickle cell disease inherited?,La drépanocytose est-elle héritée de manière autosomique récessive ?
 HEM05-en,en,Which atypical cells characterise Hodgkin's disease on histology?,Quels cellules atypiques caractérisent la maladie de Hodgkin sur l'histologie ?
 HEM09-en,en,Below what platelet count is thrombocytopenia defined?,À quel niveau de compte plaquettaire la thrombocytopénie est-elle définie ?
@@ -14,6 +29,21 @@ URG06-en,en,Which PaO2/FiO2 ratio defines severe ARDS in the Berlin criteria?,Qu
 URG07-en,en,What are the two most common causes of acute pancreatitis?,Quels sont les deux principaux facteurs de risque de la pancréatite aiguë ?
 URG08-en,en,How soon can torsion of the spermatic cord cause necrosis of the testis?,Quelle est la durée de temps nécessaire pour que la torsion du cordon spermatique provoque une nécrose du testicule ?
 URG10-en,en,What is the emergency medical service (SAMU) phone number in Tunisia?,Quel est le numéro de téléphone du service d'aide médicale d'urgence (SAMU) en Tunisie ?
+CAR01-ar,ar,ما هي العلامات الثلاث لثالوث بيك في السطام القلبي؟,Quels sont les trois signes de triade de Beck en cardiomyopathie ?
+CAR05-ar,ar,ما نسبة تسلخات الأبهر من النوع A، وأي جزء من الأبهر تصيب؟,Quelle est la proportion de dissections aortiques du type A et quel est le segment de l'aorte qui est affecté ?
+CAR08-ar,ar,ابتداءً من أي قيم لضغط الدم نتحدث عن ارتفاع ضغط الدم الشرياني؟,À partir de quelles valeurs de la pression artérielle on parle d'hypertension artérielle ?
+CAR12-ar,ar,ما جرعة التحميل الوريدية للأميودارون (ملغ/كغ) لإرجاع الرجفان الأذيني؟,Quelle est la dose de charge intraveineuse d'amiodarone (mg/kg) pour le retour du fibrillation auriculaire ?
+NEP02-ar,ar,ما العلامة الرئيسية لداء بيرجيه (اعتلال الكلية بالغلوبولين المناعي A)، ومتى تظهر؟,"Quelle est la principale marque de la maladie de Berger (insuffisance rénale par immunoglobuline A), et quand elle apparaît-elle ?"
+NEP06-ar,ar,ما الجينات الطافرة في داء الكلى متعدد الكيسات الجسمي السائد، وبأي نسب؟,Quelles sont les gènes dominants responsables de la maladie rénale polycystique familiale et à quelles fréquences ?
+NEP09-ar,ar,ما القيمة الطبيعية للفجوة الأنيونية في البلازما؟,Quelle est la valeur normale de la fente anionique dans la plasmie ?
+NEP11-ar,ar,ما الجرعة اليومية للباتيرومير في فرط البوتاسيوم المزمن؟,Quelle est la dose quotidienne de patiromère dans le traitement de l'hypokaliémie chronique ?
+INF01-ar,ar,ما المصدر الرئيسي لإصابة الإنسان بداء البروسيلات؟,Quel est le principal vecteur de transmission du brucellose humaine ?
+INF05-ar,ar,ما الحشرة التي تنقل داء الليشمانيات؟,Quelle est l'espèce d'acarien qui transmet la maladie de Leishmaniose ?
+INF07-ar,ar,ما نوع المتصورة المسؤول عن الغالبية العظمى من وفيات الملاريا؟,Quel type de Plasmodium est responsable de la majorité des décès dus à la malaria ?
+INF11-ar,ar,كم أسبوعاً يدوم العلاج بالمضادات الحيوية لالتهاب الفقرات والقرص البروسيلي؟,Combien de semaines dure le traitement par les antibiotiques pour l'arthrite séreuse et la spondylarthrite ankylosante ?
+END02-ar,ar,ما الجسم المضاد الذي يُعدّ أفضل علامة مخبرية لالتهاب الغدة الدرقية لهاشيموتو، وفي أي نسبة من الحالات يكون إيجابياً؟,"Quel est le corps anticorps considéré comme la meilleure marque de laboratoire pour l'hyperthyroïdie de Hashimoto, et à quelle proportion des cas est-il positif ?"
+END07-ar,ar,إلى أي حجم يمكن أن يصل البوال في السكري الكاذب (البيلة التفهة)؟,Quel est la taille maximale du bocal dans la bêta-lactamase ?
+END12-ar,ar,ما معدل الأنسولين الوريدي الأولي (وحدة/كغ/ساعة) الموصى به في الحماض الكيتوني السكري؟,Quel est le taux d'insuline récomandé pour le diabète sucré kétosurique (unités/kg/heure) ?
 HEM01-ar,ar,ما هو نمط وراثة فقر الدم المنجلي؟,Quel est le mode de transmission de la drépanocytose ?
 HEM05-ar,ar,ما الخلايا اللانموذجية المميزة لداء هودجكين في الفحص النسيجي؟,Quelles sont les cellules anaplasiques caractéristiques de la maladie de Hodgkin au examen histologique ?
 HEM09-ar,ar,ما عدد الصفيحات الذي يعرف دونه نقص الصفيحات؟,Quel est le nombre de plaquettes au-dessous duquel on parle de thrombopénie ?
