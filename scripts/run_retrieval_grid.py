@@ -12,6 +12,16 @@ from src.eval.retrieval_grid import load_grid, macro_mrr, run_grid, write_csv
 from src.retrieval.config import FINAL_CONFIG
 
 OUT = config.ROOT / "results" / "retrieval"
+# Below this MRR gap the two chunkings are tied (the 95% interval of their difference is about
+# +/- 0.1). Structure-aware chunks are then preferred: they give the section shown in citations.
+TIE_MARGIN = 0.02
+
+
+def select(ranking: dict[tuple[str, str], float]) -> tuple[str, str]:
+    """Best mean MRR, except that a tied structure-aware version of the same retriever wins."""
+    best = next(iter(ranking))
+    structured = ("structure", best[1])
+    return structured if ranking[best] - ranking.get(structured, 0.0) < TIE_MARGIN else best
 
 
 def main() -> None:
@@ -25,7 +35,7 @@ def main() -> None:
     for (chunking, retriever), score in ranking.items():
         print(f"  {score:.3f}  {chunking:<10} {retriever}")
 
-    chunking, retriever = next(iter(ranking))
+    chunking, retriever = select(ranking)
     final = {"chunking": chunking, "retriever": retriever, **grid.params.model_dump()}
     header = "# Written by scripts/run_retrieval_grid.py: best config on dev. Do not edit.\n"
     Path(FINAL_CONFIG).write_text(

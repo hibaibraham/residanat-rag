@@ -1,4 +1,15 @@
 chunking,retriever,question_id,lang,module,mrr,top1,gold
+fixed,bm25,CAR01-fr,fr,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+fixed,bm25,CAR05-fr,fr,cardiologie,0.5,wiki:Dissection_aortique#5,wiki:Dissection_aortique#1
+fixed,bm25,CAR08-fr,fr,cardiologie,0.1429,wiki:Hypertension_artérielle#3,wiki:Hypertension_artérielle#1
+fixed,bm25,NEP02-fr,fr,nephrologie,1.0,wiki:Maladie_de_Berger#2,wiki:Maladie_de_Berger#2 wiki:Maladie_de_Berger#3
+fixed,bm25,NEP06-fr,fr,nephrologie,1.0,wiki:Polykystose_rénale_autosomique_dominante#1,wiki:Polykystose_rénale_autosomique_dominante#1 wiki:Polykystose_rénale_autosomique_dominante#2
+fixed,bm25,NEP09-fr,fr,nephrologie,0.2,wiki:Acidose_métabolique#4,wiki:Acidose_métabolique#2 wiki:Acidose_métabolique#3
+fixed,bm25,INF01-fr,fr,infectiologie,0.1667,wiki:Brucellose#14,wiki:Brucellose#1
+fixed,bm25,INF05-fr,fr,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+fixed,bm25,INF07-fr,fr,infectiologie,1.0,wiki:Paludisme#2,wiki:Paludisme#2
+fixed,bm25,END02-fr,fr,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#6,wiki:Thyroïdite_de_Hashimoto#6
+fixed,bm25,END07-fr,fr,endocrinologie,0.25,wiki:Diabète_insipide#3,wiki:Diabète_insipide#2
 fixed,bm25,HEM01-fr,fr,hematologie,0.1111,wiki:Drépanocytose#53,wiki:Drépanocytose#1
 fixed,bm25,HEM05-fr,fr,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
 fixed,bm25,HEM09-fr,fr,hematologie,0.5,wiki:Thrombopénie#3,wiki:Thrombopénie#1
@@ -11,6 +22,17 @@ fixed,bm25,NEU05-fr,fr,neurologie,0.0,wiki:Croup#3,wiki:Syndrome_de_Guillain-Bar
 fixed,bm25,URG06-fr,fr,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 fixed,bm25,URG07-fr,fr,urgences_reanimation,0.2,wiki:Pancréatite_aiguë#6,wiki:Pancréatite_aiguë#2
 fixed,bm25,URG08-fr,fr,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+fixed,bm25,CAR01-en,en,cardiologie,0.125,wiki:Défibrillateur_automatisé_externe#37,wiki:Tamponnade_cardiaque#7
+fixed,bm25,CAR05-en,en,cardiologie,0.5,wiki:Dissection_aortique#5,wiki:Dissection_aortique#1
+fixed,bm25,CAR08-en,en,cardiologie,0.0,wiki:Accident_ischémique_transitoire#5,wiki:Hypertension_artérielle#1
+fixed,bm25,NEP02-en,en,nephrologie,0.25,wiki:Maladie_de_Berger#1,wiki:Maladie_de_Berger#2 wiki:Maladie_de_Berger#3
+fixed,bm25,NEP06-en,en,nephrologie,0.1667,wiki:Néphroangiosclérose#34,wiki:Polykystose_rénale_autosomique_dominante#1 wiki:Polykystose_rénale_autosomique_dominante#2
+fixed,bm25,NEP09-en,en,nephrologie,0.0,wiki:Acidose_métabolique#4,wiki:Acidose_métabolique#2 wiki:Acidose_métabolique#3
+fixed,bm25,INF01-en,en,infectiologie,0.0,wiki:Brûlure#9,wiki:Brucellose#1
+fixed,bm25,INF05-en,en,infectiologie,0.0,,wiki:Leishmaniose#1
+fixed,bm25,INF07-en,en,infectiologie,0.2,wiki:Paludisme#3,wiki:Paludisme#2
+fixed,bm25,END02-en,en,endocrinologie,0.0,wiki:Thyroïdite_de_Hashimoto#8,wiki:Thyroïdite_de_Hashimoto#6
+fixed,bm25,END07-en,en,endocrinologie,0.0,wiki:Diabète_de_type_1#1,wiki:Diabète_insipide#2
 fixed,bm25,HEM01-en,en,hematologie,0.0,wiki:Drépanocytose#62,wiki:Drépanocytose#1
 fixed,bm25,HEM05-en,en,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
 fixed,bm25,HEM09-en,en,hematologie,0.0,wiki:Néphroangiosclérose#34,wiki:Thrombopénie#1
@@ -23,6 +45,17 @@ fixed,bm25,NEU05-en,en,neurologie,0.0,wiki:Syndrome_de_Guillain-Barré#17,wiki:S
 fixed,bm25,URG06-en,en,urgences_reanimation,0.5,wiki:Syndrome_de_détresse_respiratoire_aigu#2,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 fixed,bm25,URG07-en,en,urgences_reanimation,0.0,wiki:Algie_vasculaire_de_la_face#7,wiki:Pancréatite_aiguë#2
 fixed,bm25,URG08-en,en,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+fixed,bm25,CAR01-ar,ar,cardiologie,0.0,,wiki:Tamponnade_cardiaque#7
+fixed,bm25,CAR05-ar,ar,cardiologie,0.0,,wiki:Dissection_aortique#1
+fixed,bm25,CAR08-ar,ar,cardiologie,0.0,,wiki:Hypertension_artérielle#1
+fixed,bm25,NEP02-ar,ar,nephrologie,0.0,,wiki:Maladie_de_Berger#2 wiki:Maladie_de_Berger#3
+fixed,bm25,NEP06-ar,ar,nephrologie,0.0,,wiki:Polykystose_rénale_autosomique_dominante#1 wiki:Polykystose_rénale_autosomique_dominante#2
+fixed,bm25,NEP09-ar,ar,nephrologie,0.0,,wiki:Acidose_métabolique#2 wiki:Acidose_métabolique#3
+fixed,bm25,INF01-ar,ar,infectiologie,0.0,,wiki:Brucellose#1
+fixed,bm25,INF05-ar,ar,infectiologie,0.0,,wiki:Leishmaniose#1
+fixed,bm25,INF07-ar,ar,infectiologie,0.0,,wiki:Paludisme#2
+fixed,bm25,END02-ar,ar,endocrinologie,0.0,,wiki:Thyroïdite_de_Hashimoto#6
+fixed,bm25,END07-ar,ar,endocrinologie,0.0,,wiki:Diabète_insipide#2
 fixed,bm25,HEM01-ar,ar,hematologie,0.0,,wiki:Drépanocytose#1
 fixed,bm25,HEM05-ar,ar,hematologie,0.0,,wiki:Lymphome_de_Hodgkin#1
 fixed,bm25,HEM09-ar,ar,hematologie,0.0,,wiki:Thrombopénie#1
@@ -35,6 +68,17 @@ fixed,bm25,NEU05-ar,ar,neurologie,0.0,,wiki:Syndrome_de_Guillain-Barré#5
 fixed,bm25,URG06-ar,ar,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 fixed,bm25,URG07-ar,ar,urgences_reanimation,0.0,,wiki:Pancréatite_aiguë#2
 fixed,bm25,URG08-ar,ar,urgences_reanimation,0.0,,wiki:Torsion_testiculaire#1
+fixed,dense,CAR01-fr,fr,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+fixed,dense,CAR05-fr,fr,cardiologie,1.0,wiki:Dissection_aortique#1,wiki:Dissection_aortique#1
+fixed,dense,CAR08-fr,fr,cardiologie,0.1667,wiki:Hypertension_artérielle#2,wiki:Hypertension_artérielle#1
+fixed,dense,NEP02-fr,fr,nephrologie,1.0,wiki:Maladie_de_Berger#2,wiki:Maladie_de_Berger#2 wiki:Maladie_de_Berger#3
+fixed,dense,NEP06-fr,fr,nephrologie,0.5,wiki:Polykystose_rénale_autosomique_dominante#3,wiki:Polykystose_rénale_autosomique_dominante#1 wiki:Polykystose_rénale_autosomique_dominante#2
+fixed,dense,NEP09-fr,fr,nephrologie,0.25,wiki:Acidose_métabolique#4,wiki:Acidose_métabolique#2 wiki:Acidose_métabolique#3
+fixed,dense,INF01-fr,fr,infectiologie,0.2,wiki:Brucellose#15,wiki:Brucellose#1
+fixed,dense,INF05-fr,fr,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+fixed,dense,INF07-fr,fr,infectiologie,0.25,wiki:Paludisme#41,wiki:Paludisme#2
+fixed,dense,END02-fr,fr,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#6,wiki:Thyroïdite_de_Hashimoto#6
+fixed,dense,END07-fr,fr,endocrinologie,0.3333,wiki:Diabète_insipide#1,wiki:Diabète_insipide#2
 fixed,dense,HEM01-fr,fr,hematologie,1.0,wiki:Drépanocytose#1,wiki:Drépanocytose#1
 fixed,dense,HEM05-fr,fr,hematologie,0.5,wiki:Lymphome_de_Hodgkin#5,wiki:Lymphome_de_Hodgkin#1
 fixed,dense,HEM09-fr,fr,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
@@ -47,6 +91,17 @@ fixed,dense,NEU05-fr,fr,neurologie,0.0,wiki:Pyélonéphrite_aiguë#5,wiki:Syndro
 fixed,dense,URG06-fr,fr,urgences_reanimation,0.3333,wiki:Syndrome_de_détresse_respiratoire_aigu#5,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 fixed,dense,URG07-fr,fr,urgences_reanimation,0.25,wiki:Pancréatite_aiguë#3,wiki:Pancréatite_aiguë#2
 fixed,dense,URG08-fr,fr,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+fixed,dense,CAR01-en,en,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+fixed,dense,CAR05-en,en,cardiologie,1.0,wiki:Dissection_aortique#1,wiki:Dissection_aortique#1
+fixed,dense,CAR08-en,en,cardiologie,0.3333,wiki:Hypertension_artérielle#2,wiki:Hypertension_artérielle#1
+fixed,dense,NEP02-en,en,nephrologie,0.5,wiki:Maladie_de_Berger#1,wiki:Maladie_de_Berger#2 wiki:Maladie_de_Berger#3
+fixed,dense,NEP06-en,en,nephrologie,0.5,wiki:Polykystose_rénale_autosomique_dominante#3,wiki:Polykystose_rénale_autosomique_dominante#1 wiki:Polykystose_rénale_autosomique_dominante#2
+fixed,dense,NEP09-en,en,nephrologie,0.125,wiki:Anémie_pernicieuse#15,wiki:Acidose_métabolique#2 wiki:Acidose_métabolique#3
+fixed,dense,INF01-en,en,infectiologie,0.3333,wiki:Brucellose#14,wiki:Brucellose#1
+fixed,dense,INF05-en,en,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+fixed,dense,INF07-en,en,infectiologie,1.0,wiki:Paludisme#2,wiki:Paludisme#2
+fixed,dense,END02-en,en,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#6,wiki:Thyroïdite_de_Hashimoto#6
+fixed,dense,END07-en,en,endocrinologie,1.0,wiki:Diabète_insipide#2,wiki:Diabète_insipide#2
 fixed,dense,HEM01-en,en,hematologie,0.3333,wiki:Sclérose_latérale_amyotrophique#6,wiki:Drépanocytose#1
 fixed,dense,HEM05-en,en,hematologie,0.5,wiki:Lymphome_de_Hodgkin#5,wiki:Lymphome_de_Hodgkin#1
 fixed,dense,HEM09-en,en,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
@@ -59,6 +114,17 @@ fixed,dense,NEU05-en,en,neurologie,0.0,wiki:Pyélonéphrite_aiguë#5,wiki:Syndro
 fixed,dense,URG06-en,en,urgences_reanimation,0.25,wiki:Syndrome_de_détresse_respiratoire_aigu#2,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 fixed,dense,URG07-en,en,urgences_reanimation,0.3333,wiki:Pancréatite_aiguë#4,wiki:Pancréatite_aiguë#2
 fixed,dense,URG08-en,en,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+fixed,dense,CAR01-ar,ar,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+fixed,dense,CAR05-ar,ar,cardiologie,1.0,wiki:Dissection_aortique#1,wiki:Dissection_aortique#1
+fixed,dense,CAR08-ar,ar,cardiologie,0.3333,wiki:Syndrome_métabolique#5,wiki:Hypertension_artérielle#1
+fixed,dense,NEP02-ar,ar,nephrologie,1.0,wiki:Maladie_de_Berger#2,wiki:Maladie_de_Berger#2 wiki:Maladie_de_Berger#3
+fixed,dense,NEP06-ar,ar,nephrologie,1.0,wiki:Polykystose_rénale_autosomique_dominante#2,wiki:Polykystose_rénale_autosomique_dominante#1 wiki:Polykystose_rénale_autosomique_dominante#2
+fixed,dense,NEP09-ar,ar,nephrologie,0.0,wiki:Acidose_métabolique#4,wiki:Acidose_métabolique#2 wiki:Acidose_métabolique#3
+fixed,dense,INF01-ar,ar,infectiologie,0.0,wiki:Brucellose#30,wiki:Brucellose#1
+fixed,dense,INF05-ar,ar,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+fixed,dense,INF07-ar,ar,infectiologie,1.0,wiki:Paludisme#2,wiki:Paludisme#2
+fixed,dense,END02-ar,ar,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#6,wiki:Thyroïdite_de_Hashimoto#6
+fixed,dense,END07-ar,ar,endocrinologie,0.0,wiki:Syndrome_métabolique#6,wiki:Diabète_insipide#2
 fixed,dense,HEM01-ar,ar,hematologie,0.0,wiki:Lymphome_non_hodgkinien#5,wiki:Drépanocytose#1
 fixed,dense,HEM05-ar,ar,hematologie,0.0,wiki:Lymphome_non_hodgkinien#4,wiki:Lymphome_de_Hodgkin#1
 fixed,dense,HEM09-ar,ar,hematologie,0.0,wiki:Insuffisance_rénale_chronique_chez_l'humain#5,wiki:Thrombopénie#1
@@ -71,6 +137,17 @@ fixed,dense,NEU05-ar,ar,neurologie,0.0,wiki:Sepsis#2,wiki:Syndrome_de_Guillain-B
 fixed,dense,URG06-ar,ar,urgences_reanimation,0.3333,wiki:Syndrome_de_détresse_respiratoire_aigu#5,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 fixed,dense,URG07-ar,ar,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#2,wiki:Pancréatite_aiguë#2
 fixed,dense,URG08-ar,ar,urgences_reanimation,0.0,wiki:Colique_néphrétique#3,wiki:Torsion_testiculaire#1
+fixed,hybrid,CAR01-fr,fr,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+fixed,hybrid,CAR05-fr,fr,cardiologie,1.0,wiki:Dissection_aortique#1,wiki:Dissection_aortique#1
+fixed,hybrid,CAR08-fr,fr,cardiologie,0.3333,wiki:Hypertension_artérielle#3,wiki:Hypertension_artérielle#1
+fixed,hybrid,NEP02-fr,fr,nephrologie,1.0,wiki:Maladie_de_Berger#2,wiki:Maladie_de_Berger#2 wiki:Maladie_de_Berger#3
+fixed,hybrid,NEP06-fr,fr,nephrologie,1.0,wiki:Polykystose_rénale_autosomique_dominante#1,wiki:Polykystose_rénale_autosomique_dominante#1 wiki:Polykystose_rénale_autosomique_dominante#2
+fixed,hybrid,NEP09-fr,fr,nephrologie,0.5,wiki:Acidose_métabolique#4,wiki:Acidose_métabolique#2 wiki:Acidose_métabolique#3
+fixed,hybrid,INF01-fr,fr,infectiologie,0.25,wiki:Brucellose#15,wiki:Brucellose#1
+fixed,hybrid,INF05-fr,fr,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+fixed,hybrid,INF07-fr,fr,infectiologie,0.5,wiki:Paludisme#41,wiki:Paludisme#2
+fixed,hybrid,END02-fr,fr,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#6,wiki:Thyroïdite_de_Hashimoto#6
+fixed,hybrid,END07-fr,fr,endocrinologie,0.25,wiki:Diabète_insipide#1,wiki:Diabète_insipide#2
 fixed,hybrid,HEM01-fr,fr,hematologie,0.5,wiki:Drépanocytose#53,wiki:Drépanocytose#1
 fixed,hybrid,HEM05-fr,fr,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
 fixed,hybrid,HEM09-fr,fr,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
@@ -83,6 +160,17 @@ fixed,hybrid,NEU05-fr,fr,neurologie,0.0,wiki:Poliomyélite#42,wiki:Syndrome_de_G
 fixed,hybrid,URG06-fr,fr,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 fixed,hybrid,URG07-fr,fr,urgences_reanimation,0.3333,wiki:Pancréatite_aiguë#6,wiki:Pancréatite_aiguë#2
 fixed,hybrid,URG08-fr,fr,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+fixed,hybrid,CAR01-en,en,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+fixed,hybrid,CAR05-en,en,cardiologie,1.0,wiki:Dissection_aortique#1,wiki:Dissection_aortique#1
+fixed,hybrid,CAR08-en,en,cardiologie,0.5,wiki:Hypertension_artérielle#40,wiki:Hypertension_artérielle#1
+fixed,hybrid,NEP02-en,en,nephrologie,0.5,wiki:Maladie_de_Berger#1,wiki:Maladie_de_Berger#2 wiki:Maladie_de_Berger#3
+fixed,hybrid,NEP06-en,en,nephrologie,1.0,wiki:Polykystose_rénale_autosomique_dominante#1,wiki:Polykystose_rénale_autosomique_dominante#1 wiki:Polykystose_rénale_autosomique_dominante#2
+fixed,hybrid,NEP09-en,en,nephrologie,0.3333,wiki:Acidose_métabolique#4,wiki:Acidose_métabolique#2 wiki:Acidose_métabolique#3
+fixed,hybrid,INF01-en,en,infectiologie,0.1667,wiki:Brûlure#9,wiki:Brucellose#1
+fixed,hybrid,INF05-en,en,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+fixed,hybrid,INF07-en,en,infectiologie,0.5,wiki:Paludisme#1,wiki:Paludisme#2
+fixed,hybrid,END02-en,en,endocrinologie,0.1667,wiki:Thyroïdite_de_Hashimoto#1,wiki:Thyroïdite_de_Hashimoto#6
+fixed,hybrid,END07-en,en,endocrinologie,0.1429,wiki:Diabète_de_type_1#1,wiki:Diabète_insipide#2
 fixed,hybrid,HEM01-en,en,hematologie,0.1667,wiki:Drépanocytose#62,wiki:Drépanocytose#1
 fixed,hybrid,HEM05-en,en,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
 fixed,hybrid,HEM09-en,en,hematologie,0.25,wiki:Hémolyse#9,wiki:Thrombopénie#1
@@ -95,6 +183,17 @@ fixed,hybrid,NEU05-en,en,neurologie,0.0,wiki:Infection_urinaire#8,wiki:Syndrome_
 fixed,hybrid,URG06-en,en,urgences_reanimation,0.5,wiki:Syndrome_de_détresse_respiratoire_aigu#2,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 fixed,hybrid,URG07-en,en,urgences_reanimation,0.5,wiki:Ictère#17,wiki:Pancréatite_aiguë#2
 fixed,hybrid,URG08-en,en,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+fixed,hybrid,CAR01-ar,ar,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+fixed,hybrid,CAR05-ar,ar,cardiologie,1.0,wiki:Dissection_aortique#1,wiki:Dissection_aortique#1
+fixed,hybrid,CAR08-ar,ar,cardiologie,0.3333,wiki:Syndrome_métabolique#5,wiki:Hypertension_artérielle#1
+fixed,hybrid,NEP02-ar,ar,nephrologie,1.0,wiki:Maladie_de_Berger#2,wiki:Maladie_de_Berger#2 wiki:Maladie_de_Berger#3
+fixed,hybrid,NEP06-ar,ar,nephrologie,1.0,wiki:Polykystose_rénale_autosomique_dominante#2,wiki:Polykystose_rénale_autosomique_dominante#1 wiki:Polykystose_rénale_autosomique_dominante#2
+fixed,hybrid,NEP09-ar,ar,nephrologie,0.0,wiki:Acidose_métabolique#4,wiki:Acidose_métabolique#2 wiki:Acidose_métabolique#3
+fixed,hybrid,INF01-ar,ar,infectiologie,0.0,wiki:Brucellose#30,wiki:Brucellose#1
+fixed,hybrid,INF05-ar,ar,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+fixed,hybrid,INF07-ar,ar,infectiologie,1.0,wiki:Paludisme#2,wiki:Paludisme#2
+fixed,hybrid,END02-ar,ar,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#6,wiki:Thyroïdite_de_Hashimoto#6
+fixed,hybrid,END07-ar,ar,endocrinologie,0.0,wiki:Syndrome_métabolique#6,wiki:Diabète_insipide#2
 fixed,hybrid,HEM01-ar,ar,hematologie,0.0,wiki:Lymphome_non_hodgkinien#5,wiki:Drépanocytose#1
 fixed,hybrid,HEM05-ar,ar,hematologie,0.0,wiki:Lymphome_non_hodgkinien#4,wiki:Lymphome_de_Hodgkin#1
 fixed,hybrid,HEM09-ar,ar,hematologie,0.0,wiki:Insuffisance_rénale_chronique_chez_l'humain#5,wiki:Thrombopénie#1
@@ -107,6 +206,17 @@ fixed,hybrid,NEU05-ar,ar,neurologie,0.0,wiki:Sepsis#2,wiki:Syndrome_de_Guillain-
 fixed,hybrid,URG06-ar,ar,urgences_reanimation,0.5,wiki:Syndrome_de_détresse_respiratoire_aigu#5,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 fixed,hybrid,URG07-ar,ar,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#2,wiki:Pancréatite_aiguë#2
 fixed,hybrid,URG08-ar,ar,urgences_reanimation,0.0,wiki:Colique_néphrétique#3,wiki:Torsion_testiculaire#1
+fixed,hybrid_rerank,CAR01-fr,fr,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+fixed,hybrid_rerank,CAR05-fr,fr,cardiologie,1.0,wiki:Dissection_aortique#1,wiki:Dissection_aortique#1
+fixed,hybrid_rerank,CAR08-fr,fr,cardiologie,0.3333,wiki:Hypertension_artérielle#2,wiki:Hypertension_artérielle#1
+fixed,hybrid_rerank,NEP02-fr,fr,nephrologie,1.0,wiki:Maladie_de_Berger#3,wiki:Maladie_de_Berger#2 wiki:Maladie_de_Berger#3
+fixed,hybrid_rerank,NEP06-fr,fr,nephrologie,1.0,wiki:Polykystose_rénale_autosomique_dominante#1,wiki:Polykystose_rénale_autosomique_dominante#1 wiki:Polykystose_rénale_autosomique_dominante#2
+fixed,hybrid_rerank,NEP09-fr,fr,nephrologie,0.2,wiki:Acidose_métabolique#4,wiki:Acidose_métabolique#2 wiki:Acidose_métabolique#3
+fixed,hybrid_rerank,INF01-fr,fr,infectiologie,0.1667,wiki:Brucellose#14,wiki:Brucellose#1
+fixed,hybrid_rerank,INF05-fr,fr,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+fixed,hybrid_rerank,INF07-fr,fr,infectiologie,1.0,wiki:Paludisme#2,wiki:Paludisme#2
+fixed,hybrid_rerank,END02-fr,fr,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#6,wiki:Thyroïdite_de_Hashimoto#6
+fixed,hybrid_rerank,END07-fr,fr,endocrinologie,1.0,wiki:Diabète_insipide#2,wiki:Diabète_insipide#2
 fixed,hybrid_rerank,HEM01-fr,fr,hematologie,0.5,wiki:Drépanocytose#53,wiki:Drépanocytose#1
 fixed,hybrid_rerank,HEM05-fr,fr,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
 fixed,hybrid_rerank,HEM09-fr,fr,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
@@ -119,6 +229,17 @@ fixed,hybrid_rerank,NEU05-fr,fr,neurologie,0.0,wiki:Bronchiolite#6,wiki:Syndrome
 fixed,hybrid_rerank,URG06-fr,fr,urgences_reanimation,0.5,wiki:Syndrome_de_détresse_respiratoire_aigu#2,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 fixed,hybrid_rerank,URG07-fr,fr,urgences_reanimation,0.2,wiki:Pancréatite_aiguë#8,wiki:Pancréatite_aiguë#2
 fixed,hybrid_rerank,URG08-fr,fr,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+fixed,hybrid_rerank,CAR01-en,en,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+fixed,hybrid_rerank,CAR05-en,en,cardiologie,1.0,wiki:Dissection_aortique#1,wiki:Dissection_aortique#1
+fixed,hybrid_rerank,CAR08-en,en,cardiologie,0.25,wiki:Hypertension_artérielle#2,wiki:Hypertension_artérielle#1
+fixed,hybrid_rerank,NEP02-en,en,nephrologie,1.0,wiki:Maladie_de_Berger#3,wiki:Maladie_de_Berger#2 wiki:Maladie_de_Berger#3
+fixed,hybrid_rerank,NEP06-en,en,nephrologie,0.3333,wiki:Polykystose_rénale_autosomique_dominante#3,wiki:Polykystose_rénale_autosomique_dominante#1 wiki:Polykystose_rénale_autosomique_dominante#2
+fixed,hybrid_rerank,NEP09-en,en,nephrologie,1.0,wiki:Acidose_métabolique#3,wiki:Acidose_métabolique#2 wiki:Acidose_métabolique#3
+fixed,hybrid_rerank,INF01-en,en,infectiologie,0.5,wiki:Brucellose#14,wiki:Brucellose#1
+fixed,hybrid_rerank,INF05-en,en,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+fixed,hybrid_rerank,INF07-en,en,infectiologie,1.0,wiki:Paludisme#2,wiki:Paludisme#2
+fixed,hybrid_rerank,END02-en,en,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#6,wiki:Thyroïdite_de_Hashimoto#6
+fixed,hybrid_rerank,END07-en,en,endocrinologie,1.0,wiki:Diabète_insipide#2,wiki:Diabète_insipide#2
 fixed,hybrid_rerank,HEM01-en,en,hematologie,1.0,wiki:Drépanocytose#1,wiki:Drépanocytose#1
 fixed,hybrid_rerank,HEM05-en,en,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
 fixed,hybrid_rerank,HEM09-en,en,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
@@ -131,6 +252,17 @@ fixed,hybrid_rerank,NEU05-en,en,neurologie,0.0,wiki:Bronchiolite#6,wiki:Syndrome
 fixed,hybrid_rerank,URG06-en,en,urgences_reanimation,0.3333,wiki:Syndrome_de_détresse_respiratoire_aigu#2,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 fixed,hybrid_rerank,URG07-en,en,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#2,wiki:Pancréatite_aiguë#2
 fixed,hybrid_rerank,URG08-en,en,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+fixed,hybrid_rerank,CAR01-ar,ar,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+fixed,hybrid_rerank,CAR05-ar,ar,cardiologie,1.0,wiki:Dissection_aortique#1,wiki:Dissection_aortique#1
+fixed,hybrid_rerank,CAR08-ar,ar,cardiologie,0.1667,wiki:Hypertension_artérielle#2,wiki:Hypertension_artérielle#1
+fixed,hybrid_rerank,NEP02-ar,ar,nephrologie,0.5,wiki:Maladie_de_Berger#1,wiki:Maladie_de_Berger#2 wiki:Maladie_de_Berger#3
+fixed,hybrid_rerank,NEP06-ar,ar,nephrologie,0.25,wiki:Cardiomyopathie_dilatée#5,wiki:Polykystose_rénale_autosomique_dominante#1 wiki:Polykystose_rénale_autosomique_dominante#2
+fixed,hybrid_rerank,NEP09-ar,ar,nephrologie,0.0,wiki:Acidose_métabolique#4,wiki:Acidose_métabolique#2 wiki:Acidose_métabolique#3
+fixed,hybrid_rerank,INF01-ar,ar,infectiologie,0.0,wiki:Gonorrhée#5,wiki:Brucellose#1
+fixed,hybrid_rerank,INF05-ar,ar,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+fixed,hybrid_rerank,INF07-ar,ar,infectiologie,1.0,wiki:Paludisme#2,wiki:Paludisme#2
+fixed,hybrid_rerank,END02-ar,ar,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#6,wiki:Thyroïdite_de_Hashimoto#6
+fixed,hybrid_rerank,END07-ar,ar,endocrinologie,0.0,wiki:Hypoglycémie#1,wiki:Diabète_insipide#2
 fixed,hybrid_rerank,HEM01-ar,ar,hematologie,0.5,wiki:Neutropénie#1,wiki:Drépanocytose#1
 fixed,hybrid_rerank,HEM05-ar,ar,hematologie,0.3333,wiki:Lymphome_de_Hodgkin#5,wiki:Lymphome_de_Hodgkin#1
 fixed,hybrid_rerank,HEM09-ar,ar,hematologie,0.0,wiki:Déficit_en_glucose-6-phosphate_déshydrogénase#8,wiki:Thrombopénie#1
@@ -143,6 +275,17 @@ fixed,hybrid_rerank,NEU05-ar,ar,neurologie,0.0,wiki:Hépatite_B#1,wiki:Syndrome_
 fixed,hybrid_rerank,URG06-ar,ar,urgences_reanimation,0.5,wiki:Syndrome_de_détresse_respiratoire_aigu#2,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 fixed,hybrid_rerank,URG07-ar,ar,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#2,wiki:Pancréatite_aiguë#2
 fixed,hybrid_rerank,URG08-ar,ar,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,bm25,CAR01-fr,fr,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+structure,bm25,CAR05-fr,fr,cardiologie,0.3333,wiki:Dissection_aortique#5,wiki:Dissection_aortique#2
+structure,bm25,CAR08-fr,fr,cardiologie,0.1429,wiki:Hypertension_artérielle#4,wiki:Hypertension_artérielle#1
+structure,bm25,NEP02-fr,fr,nephrologie,1.0,wiki:Maladie_de_Berger#4,wiki:Maladie_de_Berger#4
+structure,bm25,NEP06-fr,fr,nephrologie,1.0,wiki:Polykystose_rénale_autosomique_dominante#2,wiki:Polykystose_rénale_autosomique_dominante#2
+structure,bm25,NEP09-fr,fr,nephrologie,0.1429,wiki:Acidose_métabolique#6,wiki:Acidose_métabolique#3 wiki:Acidose_métabolique#4
+structure,bm25,INF01-fr,fr,infectiologie,0.2,wiki:Brucellose#13,wiki:Brucellose#1
+structure,bm25,INF05-fr,fr,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+structure,bm25,INF07-fr,fr,infectiologie,1.0,wiki:Paludisme#2,wiki:Paludisme#1 wiki:Paludisme#2
+structure,bm25,END02-fr,fr,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#10,wiki:Thyroïdite_de_Hashimoto#10
+structure,bm25,END07-fr,fr,endocrinologie,1.0,wiki:Diabète_insipide#2,wiki:Diabète_insipide#2
 structure,bm25,HEM01-fr,fr,hematologie,0.1667,wiki:Anémie#10,wiki:Drépanocytose#1
 structure,bm25,HEM05-fr,fr,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
 structure,bm25,HEM09-fr,fr,hematologie,0.5,wiki:Thrombopénie#4,wiki:Thrombopénie#1
@@ -155,6 +298,17 @@ structure,bm25,NEU05-fr,fr,neurologie,0.0,wiki:Otite_moyenne_aiguë#1,wiki:Syndr
 structure,bm25,URG06-fr,fr,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 structure,bm25,URG07-fr,fr,urgences_reanimation,0.1,wiki:Pancréatite_aiguë#10,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
 structure,bm25,URG08-fr,fr,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,bm25,CAR01-en,en,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+structure,bm25,CAR05-en,en,cardiologie,0.5,wiki:Dissection_aortique#5,wiki:Dissection_aortique#2
+structure,bm25,CAR08-en,en,cardiologie,0.0,wiki:Accident_ischémique_transitoire#7,wiki:Hypertension_artérielle#1
+structure,bm25,NEP02-en,en,nephrologie,0.1111,wiki:Maladie_de_Berger#1,wiki:Maladie_de_Berger#4
+structure,bm25,NEP06-en,en,nephrologie,0.0,wiki:Néphroangiosclérose#31,wiki:Polykystose_rénale_autosomique_dominante#2
+structure,bm25,NEP09-en,en,nephrologie,0.0,wiki:Acidose_métabolique#6,wiki:Acidose_métabolique#3 wiki:Acidose_métabolique#4
+structure,bm25,INF01-en,en,infectiologie,0.0,wiki:Électrisation_(santé)#12,wiki:Brucellose#1
+structure,bm25,INF05-en,en,infectiologie,0.0,,wiki:Leishmaniose#1
+structure,bm25,INF07-en,en,infectiologie,1.0,wiki:Paludisme#1,wiki:Paludisme#1 wiki:Paludisme#2
+structure,bm25,END02-en,en,endocrinologie,0.1429,wiki:Thyroïdite_de_Hashimoto#6,wiki:Thyroïdite_de_Hashimoto#10
+structure,bm25,END07-en,en,endocrinologie,0.0,wiki:Hypertension_artérielle#11,wiki:Diabète_insipide#2
 structure,bm25,HEM01-en,en,hematologie,0.0,wiki:Drépanocytose#59,wiki:Drépanocytose#1
 structure,bm25,HEM05-en,en,hematologie,0.5,wiki:Lymphome_de_Hodgkin#22,wiki:Lymphome_de_Hodgkin#1
 structure,bm25,HEM09-en,en,hematologie,0.0,wiki:Hémolyse#13,wiki:Thrombopénie#1
@@ -167,6 +321,17 @@ structure,bm25,NEU05-en,en,neurologie,0.0,wiki:Syndrome_de_Guillain-Barré#18,wi
 structure,bm25,URG06-en,en,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 structure,bm25,URG07-en,en,urgences_reanimation,0.0,wiki:Algie_vasculaire_de_la_face#6,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
 structure,bm25,URG08-en,en,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,bm25,CAR01-ar,ar,cardiologie,0.0,,wiki:Tamponnade_cardiaque#7
+structure,bm25,CAR05-ar,ar,cardiologie,0.0,,wiki:Dissection_aortique#2
+structure,bm25,CAR08-ar,ar,cardiologie,0.0,,wiki:Hypertension_artérielle#1
+structure,bm25,NEP02-ar,ar,nephrologie,0.0,,wiki:Maladie_de_Berger#4
+structure,bm25,NEP06-ar,ar,nephrologie,0.0,,wiki:Polykystose_rénale_autosomique_dominante#2
+structure,bm25,NEP09-ar,ar,nephrologie,0.0,,wiki:Acidose_métabolique#3 wiki:Acidose_métabolique#4
+structure,bm25,INF01-ar,ar,infectiologie,0.0,,wiki:Brucellose#1
+structure,bm25,INF05-ar,ar,infectiologie,0.0,,wiki:Leishmaniose#1
+structure,bm25,INF07-ar,ar,infectiologie,0.0,,wiki:Paludisme#1 wiki:Paludisme#2
+structure,bm25,END02-ar,ar,endocrinologie,0.0,,wiki:Thyroïdite_de_Hashimoto#10
+structure,bm25,END07-ar,ar,endocrinologie,0.0,,wiki:Diabète_insipide#2
 structure,bm25,HEM01-ar,ar,hematologie,0.0,,wiki:Drépanocytose#1
 structure,bm25,HEM05-ar,ar,hematologie,0.0,,wiki:Lymphome_de_Hodgkin#1
 structure,bm25,HEM09-ar,ar,hematologie,0.0,,wiki:Thrombopénie#1
@@ -179,6 +344,17 @@ structure,bm25,NEU05-ar,ar,neurologie,0.0,,wiki:Syndrome_de_Guillain-Barré#5
 structure,bm25,URG06-ar,ar,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 structure,bm25,URG07-ar,ar,urgences_reanimation,0.0,,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
 structure,bm25,URG08-ar,ar,urgences_reanimation,0.0,,wiki:Torsion_testiculaire#1
+structure,dense,CAR01-fr,fr,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+structure,dense,CAR05-fr,fr,cardiologie,0.5,wiki:Dissection_aortique#1,wiki:Dissection_aortique#2
+structure,dense,CAR08-fr,fr,cardiologie,0.2,wiki:Hypertension_artérielle#3,wiki:Hypertension_artérielle#1
+structure,dense,NEP02-fr,fr,nephrologie,1.0,wiki:Maladie_de_Berger#4,wiki:Maladie_de_Berger#4
+structure,dense,NEP06-fr,fr,nephrologie,1.0,wiki:Polykystose_rénale_autosomique_dominante#2,wiki:Polykystose_rénale_autosomique_dominante#2
+structure,dense,NEP09-fr,fr,nephrologie,0.5,wiki:Acidose_métabolique#6,wiki:Acidose_métabolique#3 wiki:Acidose_métabolique#4
+structure,dense,INF01-fr,fr,infectiologie,0.3333,wiki:Brucellose#17,wiki:Brucellose#1
+structure,dense,INF05-fr,fr,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+structure,dense,INF07-fr,fr,infectiologie,1.0,wiki:Paludisme#1,wiki:Paludisme#1 wiki:Paludisme#2
+structure,dense,END02-fr,fr,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#10,wiki:Thyroïdite_de_Hashimoto#10
+structure,dense,END07-fr,fr,endocrinologie,1.0,wiki:Diabète_insipide#2,wiki:Diabète_insipide#2
 structure,dense,HEM01-fr,fr,hematologie,0.5,wiki:Drépanocytose#50,wiki:Drépanocytose#1
 structure,dense,HEM05-fr,fr,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
 structure,dense,HEM09-fr,fr,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
@@ -191,6 +367,17 @@ structure,dense,NEU05-fr,fr,neurologie,0.0,wiki:Choléra#5,wiki:Syndrome_de_Guil
 structure,dense,URG06-fr,fr,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 structure,dense,URG07-fr,fr,urgences_reanimation,0.5,wiki:Pancréatite_aiguë#1,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
 structure,dense,URG08-fr,fr,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,dense,CAR01-en,en,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+structure,dense,CAR05-en,en,cardiologie,0.3333,wiki:Dissection_aortique#1,wiki:Dissection_aortique#2
+structure,dense,CAR08-en,en,cardiologie,0.5,wiki:Hypertension_artérielle#3,wiki:Hypertension_artérielle#1
+structure,dense,NEP02-en,en,nephrologie,0.5,wiki:Maladie_de_Berger#1,wiki:Maladie_de_Berger#4
+structure,dense,NEP06-en,en,nephrologie,0.5,wiki:Polykystose_rénale_autosomique_dominante#3,wiki:Polykystose_rénale_autosomique_dominante#2
+structure,dense,NEP09-en,en,nephrologie,0.2,wiki:Acidose_métabolique#6,wiki:Acidose_métabolique#3 wiki:Acidose_métabolique#4
+structure,dense,INF01-en,en,infectiologie,0.5,wiki:Brucellose#13,wiki:Brucellose#1
+structure,dense,INF05-en,en,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+structure,dense,INF07-en,en,infectiologie,1.0,wiki:Paludisme#1,wiki:Paludisme#1 wiki:Paludisme#2
+structure,dense,END02-en,en,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#10,wiki:Thyroïdite_de_Hashimoto#10
+structure,dense,END07-en,en,endocrinologie,1.0,wiki:Diabète_insipide#2,wiki:Diabète_insipide#2
 structure,dense,HEM01-en,en,hematologie,0.1429,wiki:Drépanocytose#13,wiki:Drépanocytose#1
 structure,dense,HEM05-en,en,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
 structure,dense,HEM09-en,en,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
@@ -203,6 +390,17 @@ structure,dense,NEU05-en,en,neurologie,0.1667,wiki:Poliomyélite#42,wiki:Syndrom
 structure,dense,URG06-en,en,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 structure,dense,URG07-en,en,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#4,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
 structure,dense,URG08-en,en,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,dense,CAR01-ar,ar,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+structure,dense,CAR05-ar,ar,cardiologie,0.0,wiki:Aplasie_médullaire#7,wiki:Dissection_aortique#2
+structure,dense,CAR08-ar,ar,cardiologie,0.25,wiki:Hypertension_artérielle#6,wiki:Hypertension_artérielle#1
+structure,dense,NEP02-ar,ar,nephrologie,1.0,wiki:Maladie_de_Berger#4,wiki:Maladie_de_Berger#4
+structure,dense,NEP06-ar,ar,nephrologie,0.3333,wiki:Polykystose_rénale_autosomique_dominante#17,wiki:Polykystose_rénale_autosomique_dominante#2
+structure,dense,NEP09-ar,ar,nephrologie,0.125,wiki:Anémie_inflammatoire#5,wiki:Acidose_métabolique#3 wiki:Acidose_métabolique#4
+structure,dense,INF01-ar,ar,infectiologie,0.0,wiki:Brucellose#25,wiki:Brucellose#1
+structure,dense,INF05-ar,ar,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+structure,dense,INF07-ar,ar,infectiologie,1.0,wiki:Paludisme#1,wiki:Paludisme#1 wiki:Paludisme#2
+structure,dense,END02-ar,ar,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#10,wiki:Thyroïdite_de_Hashimoto#10
+structure,dense,END07-ar,ar,endocrinologie,0.0,wiki:Ictère#8,wiki:Diabète_insipide#2
 structure,dense,HEM01-ar,ar,hematologie,0.0,wiki:Hémoglobine_glyquée#2,wiki:Drépanocytose#1
 structure,dense,HEM05-ar,ar,hematologie,0.25,wiki:Lymphome_non_hodgkinien#8,wiki:Lymphome_de_Hodgkin#1
 structure,dense,HEM09-ar,ar,hematologie,0.0,wiki:Aplasie_médullaire#5,wiki:Thrombopénie#1
@@ -215,6 +413,17 @@ structure,dense,NEU05-ar,ar,neurologie,0.0,wiki:Hépatite_B#17,wiki:Syndrome_de_
 structure,dense,URG06-ar,ar,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 structure,dense,URG07-ar,ar,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#4,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
 structure,dense,URG08-ar,ar,urgences_reanimation,0.0,wiki:Insuffisance_rénale_aiguë#5,wiki:Torsion_testiculaire#1
+structure,hybrid,CAR01-fr,fr,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+structure,hybrid,CAR05-fr,fr,cardiologie,0.5,wiki:Dissection_aortique#5,wiki:Dissection_aortique#2
+structure,hybrid,CAR08-fr,fr,cardiologie,0.2,wiki:Hypertension_artérielle#4,wiki:Hypertension_artérielle#1
+structure,hybrid,NEP02-fr,fr,nephrologie,1.0,wiki:Maladie_de_Berger#4,wiki:Maladie_de_Berger#4
+structure,hybrid,NEP06-fr,fr,nephrologie,1.0,wiki:Polykystose_rénale_autosomique_dominante#2,wiki:Polykystose_rénale_autosomique_dominante#2
+structure,hybrid,NEP09-fr,fr,nephrologie,0.3333,wiki:Acidose_métabolique#6,wiki:Acidose_métabolique#3 wiki:Acidose_métabolique#4
+structure,hybrid,INF01-fr,fr,infectiologie,0.25,wiki:Brucellose#13,wiki:Brucellose#1
+structure,hybrid,INF05-fr,fr,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+structure,hybrid,INF07-fr,fr,infectiologie,1.0,wiki:Paludisme#1,wiki:Paludisme#1 wiki:Paludisme#2
+structure,hybrid,END02-fr,fr,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#10,wiki:Thyroïdite_de_Hashimoto#10
+structure,hybrid,END07-fr,fr,endocrinologie,1.0,wiki:Diabète_insipide#2,wiki:Diabète_insipide#2
 structure,hybrid,HEM01-fr,fr,hematologie,1.0,wiki:Drépanocytose#1,wiki:Drépanocytose#1
 structure,hybrid,HEM05-fr,fr,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
 structure,hybrid,HEM09-fr,fr,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
@@ -227,6 +436,17 @@ structure,hybrid,NEU05-fr,fr,neurologie,0.0,wiki:Poliomyélite#55,wiki:Syndrome_
 structure,hybrid,URG06-fr,fr,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 structure,hybrid,URG07-fr,fr,urgences_reanimation,0.25,wiki:Pancréatite_aiguë#1,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
 structure,hybrid,URG08-fr,fr,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,hybrid,CAR01-en,en,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+structure,hybrid,CAR05-en,en,cardiologie,0.5,wiki:Dissection_aortique#5,wiki:Dissection_aortique#2
+structure,hybrid,CAR08-en,en,cardiologie,1.0,wiki:Hypertension_artérielle#1,wiki:Hypertension_artérielle#1
+structure,hybrid,NEP02-en,en,nephrologie,0.25,wiki:Maladie_de_Berger#1,wiki:Maladie_de_Berger#4
+structure,hybrid,NEP06-en,en,nephrologie,0.1111,wiki:Néphroangiosclérose#31,wiki:Polykystose_rénale_autosomique_dominante#2
+structure,hybrid,NEP09-en,en,nephrologie,0.0,wiki:Acidose_métabolique#6,wiki:Acidose_métabolique#3 wiki:Acidose_métabolique#4
+structure,hybrid,INF01-en,en,infectiologie,0.25,wiki:Électrisation_(santé)#12,wiki:Brucellose#1
+structure,hybrid,INF05-en,en,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+structure,hybrid,INF07-en,en,infectiologie,1.0,wiki:Paludisme#1,wiki:Paludisme#1 wiki:Paludisme#2
+structure,hybrid,END02-en,en,endocrinologie,0.3333,wiki:Thyroïdite_de_Hashimoto#12,wiki:Thyroïdite_de_Hashimoto#10
+structure,hybrid,END07-en,en,endocrinologie,0.1,wiki:Diabète_de_type_1#1,wiki:Diabète_insipide#2
 structure,hybrid,HEM01-en,en,hematologie,0.0,wiki:Drépanocytose#50,wiki:Drépanocytose#1
 structure,hybrid,HEM05-en,en,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
 structure,hybrid,HEM09-en,en,hematologie,0.5,wiki:Hémolyse#13,wiki:Thrombopénie#1
@@ -239,6 +459,17 @@ structure,hybrid,NEU05-en,en,neurologie,0.0,wiki:Syndrome_de_Guillain-Barré#18,
 structure,hybrid,URG06-en,en,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 structure,hybrid,URG07-en,en,urgences_reanimation,0.25,wiki:Ictère#17,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
 structure,hybrid,URG08-en,en,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,hybrid,CAR01-ar,ar,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+structure,hybrid,CAR05-ar,ar,cardiologie,0.0,wiki:Aplasie_médullaire#7,wiki:Dissection_aortique#2
+structure,hybrid,CAR08-ar,ar,cardiologie,0.25,wiki:Hypertension_artérielle#6,wiki:Hypertension_artérielle#1
+structure,hybrid,NEP02-ar,ar,nephrologie,1.0,wiki:Maladie_de_Berger#4,wiki:Maladie_de_Berger#4
+structure,hybrid,NEP06-ar,ar,nephrologie,0.3333,wiki:Polykystose_rénale_autosomique_dominante#17,wiki:Polykystose_rénale_autosomique_dominante#2
+structure,hybrid,NEP09-ar,ar,nephrologie,0.125,wiki:Anémie_inflammatoire#5,wiki:Acidose_métabolique#3 wiki:Acidose_métabolique#4
+structure,hybrid,INF01-ar,ar,infectiologie,0.0,wiki:Brucellose#25,wiki:Brucellose#1
+structure,hybrid,INF05-ar,ar,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+structure,hybrid,INF07-ar,ar,infectiologie,1.0,wiki:Paludisme#1,wiki:Paludisme#1 wiki:Paludisme#2
+structure,hybrid,END02-ar,ar,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#10,wiki:Thyroïdite_de_Hashimoto#10
+structure,hybrid,END07-ar,ar,endocrinologie,0.0,wiki:Ictère#8,wiki:Diabète_insipide#2
 structure,hybrid,HEM01-ar,ar,hematologie,0.0,wiki:Hémoglobine_glyquée#2,wiki:Drépanocytose#1
 structure,hybrid,HEM05-ar,ar,hematologie,0.25,wiki:Lymphome_non_hodgkinien#8,wiki:Lymphome_de_Hodgkin#1
 structure,hybrid,HEM09-ar,ar,hematologie,0.0,wiki:Aplasie_médullaire#5,wiki:Thrombopénie#1
@@ -251,6 +482,17 @@ structure,hybrid,NEU05-ar,ar,neurologie,0.0,wiki:Hépatite_B#17,wiki:Syndrome_de
 structure,hybrid,URG06-ar,ar,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 structure,hybrid,URG07-ar,ar,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#4,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
 structure,hybrid,URG08-ar,ar,urgences_reanimation,0.0,wiki:Insuffisance_rénale_aiguë#5,wiki:Torsion_testiculaire#1
+structure,hybrid_rerank,CAR01-fr,fr,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+structure,hybrid_rerank,CAR05-fr,fr,cardiologie,1.0,wiki:Dissection_aortique#2,wiki:Dissection_aortique#2
+structure,hybrid_rerank,CAR08-fr,fr,cardiologie,0.2,wiki:Hypertension_artérielle#4,wiki:Hypertension_artérielle#1
+structure,hybrid_rerank,NEP02-fr,fr,nephrologie,1.0,wiki:Maladie_de_Berger#4,wiki:Maladie_de_Berger#4
+structure,hybrid_rerank,NEP06-fr,fr,nephrologie,0.5,wiki:Polykystose_rénale_autosomique_dominante#14,wiki:Polykystose_rénale_autosomique_dominante#2
+structure,hybrid_rerank,NEP09-fr,fr,nephrologie,0.25,wiki:Alcalose_métabolique#3,wiki:Acidose_métabolique#3 wiki:Acidose_métabolique#4
+structure,hybrid_rerank,INF01-fr,fr,infectiologie,0.25,wiki:Brucellose#16,wiki:Brucellose#1
+structure,hybrid_rerank,INF05-fr,fr,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+structure,hybrid_rerank,INF07-fr,fr,infectiologie,1.0,wiki:Paludisme#2,wiki:Paludisme#1 wiki:Paludisme#2
+structure,hybrid_rerank,END02-fr,fr,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#10,wiki:Thyroïdite_de_Hashimoto#10
+structure,hybrid_rerank,END07-fr,fr,endocrinologie,1.0,wiki:Diabète_insipide#2,wiki:Diabète_insipide#2
 structure,hybrid_rerank,HEM01-fr,fr,hematologie,0.5,wiki:Drépanocytose#50,wiki:Drépanocytose#1
 structure,hybrid_rerank,HEM05-fr,fr,hematologie,1.0,wiki:Lymphome_de_Hodgkin#1,wiki:Lymphome_de_Hodgkin#1
 structure,hybrid_rerank,HEM09-fr,fr,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
@@ -263,6 +505,17 @@ structure,hybrid_rerank,NEU05-fr,fr,neurologie,0.0,wiki:Pyélonéphrite_aiguë#1
 structure,hybrid_rerank,URG06-fr,fr,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 structure,hybrid_rerank,URG07-fr,fr,urgences_reanimation,0.2,wiki:Pancréatite_aiguë#10,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
 structure,hybrid_rerank,URG08-fr,fr,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,hybrid_rerank,CAR01-en,en,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+structure,hybrid_rerank,CAR05-en,en,cardiologie,1.0,wiki:Dissection_aortique#2,wiki:Dissection_aortique#2
+structure,hybrid_rerank,CAR08-en,en,cardiologie,1.0,wiki:Hypertension_artérielle#1,wiki:Hypertension_artérielle#1
+structure,hybrid_rerank,NEP02-en,en,nephrologie,1.0,wiki:Maladie_de_Berger#4,wiki:Maladie_de_Berger#4
+structure,hybrid_rerank,NEP06-en,en,nephrologie,0.5,wiki:Polykystose_rénale_autosomique_dominante#14,wiki:Polykystose_rénale_autosomique_dominante#2
+structure,hybrid_rerank,NEP09-en,en,nephrologie,0.3333,wiki:Acidose_métabolique#10,wiki:Acidose_métabolique#3 wiki:Acidose_métabolique#4
+structure,hybrid_rerank,INF01-en,en,infectiologie,0.5,wiki:Brucellose#16,wiki:Brucellose#1
+structure,hybrid_rerank,INF05-en,en,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+structure,hybrid_rerank,INF07-en,en,infectiologie,1.0,wiki:Paludisme#2,wiki:Paludisme#1 wiki:Paludisme#2
+structure,hybrid_rerank,END02-en,en,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#10,wiki:Thyroïdite_de_Hashimoto#10
+structure,hybrid_rerank,END07-en,en,endocrinologie,1.0,wiki:Diabète_insipide#2,wiki:Diabète_insipide#2
 structure,hybrid_rerank,HEM01-en,en,hematologie,0.3333,wiki:Syphilis#31,wiki:Drépanocytose#1
 structure,hybrid_rerank,HEM05-en,en,hematologie,0.5,wiki:Lymphome_de_Hodgkin#2,wiki:Lymphome_de_Hodgkin#1
 structure,hybrid_rerank,HEM09-en,en,hematologie,1.0,wiki:Thrombopénie#1,wiki:Thrombopénie#1
@@ -275,6 +528,17 @@ structure,hybrid_rerank,NEU05-en,en,neurologie,1.0,wiki:Syndrome_de_Guillain-Bar
 structure,hybrid_rerank,URG06-en,en,urgences_reanimation,1.0,wiki:Syndrome_de_détresse_respiratoire_aigu#3,wiki:Syndrome_de_détresse_respiratoire_aigu#3
 structure,hybrid_rerank,URG07-en,en,urgences_reanimation,1.0,wiki:Pancréatite_aiguë#4,wiki:Pancréatite_aiguë#4 wiki:Pancréatite_aiguë#5
 structure,hybrid_rerank,URG08-en,en,urgences_reanimation,1.0,wiki:Torsion_testiculaire#1,wiki:Torsion_testiculaire#1
+structure,hybrid_rerank,CAR01-ar,ar,cardiologie,1.0,wiki:Tamponnade_cardiaque#7,wiki:Tamponnade_cardiaque#7
+structure,hybrid_rerank,CAR05-ar,ar,cardiologie,0.0,wiki:Virus_de_l'immunodéficience_humaine#35,wiki:Dissection_aortique#2
+structure,hybrid_rerank,CAR08-ar,ar,cardiologie,0.0,wiki:Hypertension_artérielle#4,wiki:Hypertension_artérielle#1
+structure,hybrid_rerank,NEP02-ar,ar,nephrologie,1.0,wiki:Maladie_de_Berger#4,wiki:Maladie_de_Berger#4
+structure,hybrid_rerank,NEP06-ar,ar,nephrologie,0.3333,wiki:Cardiomyopathie_dilatée#7,wiki:Polykystose_rénale_autosomique_dominante#2
+structure,hybrid_rerank,NEP09-ar,ar,nephrologie,0.3333,wiki:Acidose_métabolique#10,wiki:Acidose_métabolique#3 wiki:Acidose_métabolique#4
+structure,hybrid_rerank,INF01-ar,ar,infectiologie,0.0,wiki:Bronchiolite#2,wiki:Brucellose#1
+structure,hybrid_rerank,INF05-ar,ar,infectiologie,1.0,wiki:Leishmaniose#1,wiki:Leishmaniose#1
+structure,hybrid_rerank,INF07-ar,ar,infectiologie,1.0,wiki:Paludisme#2,wiki:Paludisme#1 wiki:Paludisme#2
+structure,hybrid_rerank,END02-ar,ar,endocrinologie,1.0,wiki:Thyroïdite_de_Hashimoto#10,wiki:Thyroïdite_de_Hashimoto#10
+structure,hybrid_rerank,END07-ar,ar,endocrinologie,0.0,wiki:Diabète_de_type_1#13,wiki:Diabète_insipide#2
 structure,hybrid_rerank,HEM01-ar,ar,hematologie,0.0,wiki:Agranulocytose#1,wiki:Drépanocytose#1
 structure,hybrid_rerank,HEM05-ar,ar,hematologie,0.5,wiki:Lymphome_de_Hodgkin#5,wiki:Lymphome_de_Hodgkin#1
 structure,hybrid_rerank,HEM09-ar,ar,hematologie,0.0,wiki:Trisomie_21#1,wiki:Thrombopénie#1
