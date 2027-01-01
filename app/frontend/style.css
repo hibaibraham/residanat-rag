@@ -70,7 +70,11 @@ button { cursor: pointer; }
 main { display: grid; column-gap: 48px; }
 main > * { min-width: 0; }
 #intro { margin: 24px 0 20px; color: var(--muted); }
+/* On a narrow screen the answers come right after the form. */
+.examples { order: 2; }
+#thread { order: 1; }
 @media (min-width: 860px) {
+  .examples, #thread { order: 0; }
   main { grid-template-columns: minmax(0, 1fr) 270px; }
   #intro, #thread { grid-column: 1 / -1; }
 }
@@ -121,7 +125,7 @@ legend { padding: 0; margin-bottom: 6px; }
 @media (min-width: 860px) { .examples { margin-top: 0; } }
 
 /* Answers */
-#thread { margin-top: 36px; }
+#thread:not(:empty) { margin-top: 36px; }
 .entry { max-width: 780px; padding: 24px 0 28px; border-top: 3px solid var(--band); }
 .entry .asked { margin: 0 0 12px; font-size: 1.1rem; font-weight: 600; overflow-wrap: anywhere; }
 .answer { white-space: pre-line; overflow-wrap: anywhere; margin: 0; }
