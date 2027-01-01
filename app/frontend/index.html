@@ -8,21 +8,23 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="top">
-    <div class="wrap top-row">
-      <h1>Résidanat RAG Assistant</h1>
-      <div class="langs" role="group" aria-label="Langue / Language / اللغة">
-        <button type="button" data-lang="fr" lang="fr">Français</button>
-        <button type="button" data-lang="en" lang="en">English</button>
-        <button type="button" data-lang="ar" lang="ar">العربية</button>
+  <header class="band">
+    <div class="wrap">
+      <div class="top-row">
+        <p class="brand">Résidanat RAG Assistant</p>
+        <div class="langs" role="group" aria-label="Langue / Language / اللغة">
+          <button type="button" data-lang="fr" lang="fr">Français</button>
+          <button type="button" data-lang="en" lang="en">English</button>
+          <button type="button" data-lang="ar" lang="ar">العربية</button>
+        </div>
       </div>
+      <h1 data-t="title"></h1>
+      <p id="intro" data-t="intro"></p>
     </div>
   </header>
 
   <main class="wrap">
-    <p id="intro" data-t="intro"></p>
-
-    <section class="composer" aria-labelledby="intro">
+    <section class="card composer" aria-labelledby="intro">
       <div class="modes" role="group" aria-labelledby="intro">
         <button type="button" data-mode="ask" data-t="modeAsk"></button>
         <button type="button" data-mode="mcq" data-t="modeMcq"></button>
@@ -31,7 +33,6 @@
       <form id="form" novalidate>
         <label for="question" data-t="question"></label>
         <textarea id="question" rows="3" maxlength="4000" dir="auto"></textarea>
-        <p id="paste-hint" class="hint" data-t="pasteHint" hidden></p>
 
         <fieldset id="options" hidden>
           <legend data-t="options"></legend>
@@ -50,13 +51,13 @@
       </form>
     </section>
 
-    <aside class="examples">
-      <h2 data-t="examples"></h2>
-      <div id="examples"></div>
-    </aside>
-
     <p id="status" class="sr-only" role="status"></p>
     <section id="thread" aria-label="Réponses"></section>
+
+    <section class="examples">
+      <h2 data-t="examples"></h2>
+      <div id="examples"></div>
+    </section>
   </main>
 
   <footer class="wrap">

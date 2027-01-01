@@ -3,15 +3,17 @@
 // Served by the backend itself, so the API is on the same origin. Contract: docs/api.md.
 const TEXT = {
   fr: {
-    intro: "Posez une question de révision. La réponse cite ses sources, ou l’assistant indique qu’il ne peut pas répondre.",
+    title: "Posez votre question, vérifiez la réponse à la source",
+    intro: "Chaque réponse renvoie aux passages utilisés. Si les sources ne suffisent pas, l’assistant vous le dit.",
     modeAsk: "Question libre",
     modeMcq: "QCM",
     question: "Votre question",
     options: "Propositions (au moins deux)",
-    pasteHint: "Collez ici le QCM entier : les propositions A à E se remplissent toutes seules.",
+    askHint: "Écrivez votre question ici",
+    pasteHint: "Collez ici le QCM entier : les propositions se remplissent toutes seules",
     submit: "Obtenir la réponse",
     clear: "Effacer",
-    examples: "Essayer un exemple",
+    examples: "Ou essayez un exemple",
     disclaimer: "Prototype de recherche pour la révision. Ne constitue pas un avis médical.",
     sourceNote: "Sources : articles médicaux de Wikipédia en français (CC BY-SA 4.0).",
     needQuestion: "Écrivez d’abord une question.",
@@ -43,21 +45,23 @@ const TEXT = {
     errorOther: "Une erreur s’est produite sur le serveur.",
     retry: "Réessayer",
     ask: [
-      "En dessous de quel taux de plaquettes parle-t-on de thrombopénie ?",
-      "Quels sont les cinq paramètres évalués par le score d’Apgar ?",
-      "Quelle est la dose de charge du citrate de caféine dans les apnées du prématuré ?",
+      { topic: "Hématologie", question: "En dessous de quel taux de plaquettes parle-t-on de thrombopénie ?" },
+      { topic: "Cardiologie", question: "Quels sont les trois signes de la triade de Beck dans la tamponnade cardiaque ?" },
+      { topic: "Pédiatrie", question: "Quelle est la dose de charge du citrate de caféine dans les apnées du prématuré ?" },
     ],
   },
   en: {
-    intro: "Ask a revision question. The answer cites its sources, or the assistant says that it cannot answer.",
+    title: "Ask your question, check the answer at its source",
+    intro: "Every answer links to the passages it uses. If the sources are not enough, the assistant tells you.",
     modeAsk: "Open question",
     modeMcq: "Multiple choice",
     question: "Your question",
     options: "Options (at least two)",
-    pasteHint: "Paste the whole question here: options A to E fill in by themselves.",
+    askHint: "Write your question here",
+    pasteHint: "Paste the whole question here: the options fill in by themselves",
     submit: "Get the answer",
     clear: "Clear",
-    examples: "Try an example",
+    examples: "Or try an example",
     disclaimer: "Research prototype for exam revision. Not medical advice.",
     sourceNote: "Sources: medical articles from French Wikipedia (CC BY-SA 4.0).",
     needQuestion: "Write a question first.",
@@ -89,21 +93,23 @@ const TEXT = {
     errorOther: "An error occurred on the server.",
     retry: "Try again",
     ask: [
-      "Below what platelet count is thrombocytopenia defined?",
-      "What are the five parameters assessed by the Apgar score?",
-      "What is the loading dose of caffeine citrate for apnoea of prematurity?",
+      { topic: "Haematology", question: "Below what platelet count is thrombocytopenia defined?" },
+      { topic: "Cardiology", question: "What are the three signs of Beck's triad in cardiac tamponade?" },
+      { topic: "Paediatrics", question: "What is the loading dose of caffeine citrate for apnoea of prematurity?" },
     ],
   },
   ar: {
-    intro: "اطرح سؤال مراجعة. تذكر الإجابة مصادرها، أو يوضح المساعد أنه لا يستطيع الإجابة.",
+    title: "اطرح سؤالك وتحقق من الإجابة في مصدرها",
+    intro: "تحيل كل إجابة إلى المقاطع المستعملة. وإذا لم تكفِ المصادر، يخبرك المساعد بذلك.",
     modeAsk: "سؤال مفتوح",
     modeMcq: "اختيار من متعدد",
     question: "سؤالك",
     options: "الاقتراحات (اثنان على الأقل)",
-    pasteHint: "ألصق السؤال كاملًا هنا: تُملأ الاقتراحات من A إلى E تلقائيًا.",
+    askHint: "اكتب سؤالك هنا",
+    pasteHint: "ألصق السؤال كاملًا هنا: تُملأ الاقتراحات تلقائيًا",
     submit: "الحصول على الإجابة",
     clear: "مسح",
-    examples: "جرّب مثالًا",
+    examples: "أو جرّب مثالًا",
     disclaimer: "نموذج بحثي للمراجعة، ولا يُعدّ استشارة طبية.",
     sourceNote: "المصادر: مقالات طبية من ويكيبيديا بالفرنسية (CC BY-SA 4.0).",
     needQuestion: "اكتب سؤالًا أولًا.",
@@ -135,23 +141,43 @@ const TEXT = {
     errorOther: "حدث خطأ في الخادم.",
     retry: "إعادة المحاولة",
     ask: [
-      "ما عدد الصفيحات الذي يعرف دونه نقص الصفيحات؟",
-      "ما جرعة التحميل لسترات الكافيين في انقطاع التنفس عند الخديج؟",
+      { topic: "أمراض الدم", question: "ما عدد الصفيحات الذي يعرف دونه نقص الصفيحات؟" },
+      { topic: "طب الأعصاب", question: "ما نسبة السكتات الدماغية الإقفارية مقارنة بالنزفية؟" },
+      { topic: "طب الأطفال", question: "ما جرعة التحميل لسترات الكافيين في انقطاع التنفس عند الخديج؟" },
     ],
   },
 };
 
-// MediQAl, development sample (CC BY 4.0). The exam is in French, so there is one example.
-const MCQ_EXAMPLE = {
-  question: "Les neuroblastomes sont des tumeurs issues :",
-  options: {
-    A: "Du squelette vertébral",
-    B: "De la médullo-surrénale",
-    C: "Du système sympathique pré-vertébral",
-    D: "Du parenchyme rénal",
-    E: "Des ganglions lymphatiques",
+// MediQAl, development sample (CC BY 4.0). The exam is in French, and so are its topics.
+const MCQ_EXAMPLES = [
+  {
+    topic: "Infectiologie",
+    question: "Parmi les vecteurs suivants, lequel est responsable de la transmission du paludisme ?",
+    options: { A: "Phlébotome", B: "Glossine", C: "Anophèle", D: "Chrysops", E: "Cyclops" },
   },
-};
+  {
+    topic: "Hématologie",
+    question: "L'observation de cellules de Sternberg est indispensable au diagnostic de :",
+    options: {
+      A: "La maladie de Kahler",
+      B: "La maladie de Hodgkin",
+      C: "Le lymphome de Burkitt",
+      D: "La leucémie à tricholeucocytes",
+      E: "La leucémie myéloblastique",
+    },
+  },
+  {
+    topic: "Pédiatrie",
+    question: "Les neuroblastomes sont des tumeurs issues :",
+    options: {
+      A: "Du squelette vertébral",
+      B: "De la médullo-surrénale",
+      C: "Du système sympathique pré-vertébral",
+      D: "Du parenchyme rénal",
+      E: "Des ganglions lymphatiques",
+    },
+  },
+];
 
 const KEYS = ["A", "B", "C", "D", "E"];
 const CITATION = /\[([^\[\]\s]+#\d+)\]/g;
@@ -181,7 +207,6 @@ function setLang(lang) {
 function setMode(mode) {
   state.mode = mode;
   $("options").hidden = mode !== "mcq";
-  $("paste-hint").hidden = mode !== "mcq";
   document.querySelectorAll("[data-mode]").forEach((b) => {
     b.setAttribute("aria-pressed", String(b.dataset.mode === mode));
   });
@@ -189,20 +214,21 @@ function setMode(mode) {
   renderExamples();
 }
 
+/** Examples of the current mode. One click fills the form and sends the question. */
 function renderExamples() {
-  const examples = state.mode === "mcq"
-    ? [MCQ_EXAMPLE]
-    : TEXT[state.lang].ask.map((question) => ({ question }));
-  $("examples").replaceChildren(...examples.map((ex) => el("button", {
+  const mcq = state.mode === "mcq";
+  const t = TEXT[state.lang];
+  $("question").placeholder = mcq ? t.pasteHint : t.askHint;
+  $("examples").replaceChildren(...(mcq ? MCQ_EXAMPLES : t.ask).map((ex) => el("button", {
     type: "button",
-    textContent: ex.question,
-    dir: "auto",
     onclick: () => {
       $("question").value = ex.question;
       fillOptions(ex.options);
-      $("question").focus();
+      $("form").requestSubmit();
     },
-  })));
+  },
+  el("span", { className: "topic", textContent: ex.topic, dir: "auto" }),
+  el("span", { textContent: ex.question, dir: "auto" }))));
 }
 
 function fillOptions(options = {}) {
@@ -259,9 +285,9 @@ async function send(request) {
   $("submit").disabled = true;
   const t = TEXT[request.body.lang];
   const waiting = el("p", { className: "waiting", textContent: t.waiting(0) });
-  const content = el("div", {}, waiting);
+  const content = el("div", {}, waiting, el("div", { className: "progress" }));
   const entry = el("article", {
-    className: "entry",
+    className: "entry card",
     lang: request.body.lang,
     dir: request.body.lang === "ar" ? "rtl" : "ltr",
   }, el("p", { className: "asked", dir: "auto", textContent: request.body.question }), content);
@@ -282,6 +308,7 @@ async function send(request) {
     if (!response.ok) throw Object.assign(new Error("http"), { status: response.status });
     content.replaceChildren(...renderAnswer(await response.json(), request, t));
     $("status").textContent = t.ready;
+    entry.scrollIntoView({ block: "start" });
   } catch (error) {
     const reason = { 503: t.errorModel, 422: t.errorInput }[error.status]
       ?? (error.status ? t.errorOther : t.errorNetwork);
@@ -320,7 +347,6 @@ function renderAnswer(data, request, t) {
         ...Object.entries(request.body.options).map(([key, text]) => {
           const picked = data.selected_options.includes(key);
           return el("li", { className: picked ? "picked" : "" },
-            el("span", { className: "box", ariaHidden: "true" }),
             el("span", { className: "letter", textContent: key }),
             el("span", { textContent: text, dir: "auto" }),
             picked ? el("span", { className: "tag", textContent: t.picked }) : null);
@@ -380,9 +406,11 @@ function renderSource(s, number, prefix, t) {
   const facts = [s.page && `${t.page} ${s.page}`, s.version && `${t.version} ${s.version}`].filter(Boolean);
   if (facts.length) meta.append(`${meta.childNodes.length ? " · " : ""}${facts.join(" · ")}`);
   const summary = el("summary", {},
-    number ? el("span", { className: "num", textContent: number }) : null,
-    el("span", { textContent: s.title, dir: "auto" }),
-    s.section ? el("span", { className: "section", textContent: ` · ${s.section}`, dir: "auto" }) : null);
+    el("span", { className: "head" },
+      number ? el("span", { className: "num", textContent: number }) : null,
+      el("span", { textContent: s.title, dir: "auto" })),
+    s.section ? el("span", { className: "section", textContent: s.section, dir: "auto" }) : null,
+    el("span", { className: "excerpt", lang: "fr", dir: "auto", textContent: s.text }));
   const details = el("details", { className: "source" }, summary,
     // The passages are in French whatever the language of the interface.
     el("p", { className: "passage", lang: "fr", dir: "auto", textContent: s.text }), meta);
@@ -398,7 +426,12 @@ $("form").addEventListener("submit", (event) => {
   if (request) send(request);
 });
 $("question").addEventListener("keydown", (event) => {
-  if (event.key === "Enter" && (event.ctrlKey || event.metaKey)) $("form").requestSubmit();
+  if (event.key !== "Enter" || event.isComposing) return;
+  // Enter sends an open question, Shift+Enter starts a new line. A QCM often has several lines.
+  if (event.ctrlKey || event.metaKey || (state.mode === "ask" && !event.shiftKey)) {
+    event.preventDefault();
+    $("form").requestSubmit();
+  }
 });
 
 $("question").addEventListener("paste", (event) => {
