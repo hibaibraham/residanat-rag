@@ -21,9 +21,14 @@ FRONTEND_DIR = config.ROOT / "app" / "frontend"
 
 
 def default_pipeline() -> RAGPipeline:
+    """Retriever selected on dev. English and Arabic questions are translated into French
+    before the search, the best cross-lingual strategy for Arabic on dev."""
+    from src.crosslingual.retriever import CrossLingualRetriever
+    from src.crosslingual.translate import QueryTranslator
     from src.retrieval.config import load_retriever
 
-    return RAGPipeline(load_retriever(), LLMClient())
+    llm = LLMClient()
+    return RAGPipeline(CrossLingualRetriever(load_retriever(), QueryTranslator(llm)), llm)
 
 
 def create_app(pipeline_factory: Callable[[], RAGPipeline] = default_pipeline) -> FastAPI:
@@ -41,8 +46,7 @@ def create_app(pipeline_factory: Callable[[], RAGPipeline] = default_pipeline) -
         allow_headers=["Content-Type"],
     )
     app.include_router(router)
-    if (FRONTEND_DIR / "index.html").exists():  # delivered by H20
-        app.mount("/", StaticFiles(directory=FRONTEND_DIR, html=True))
+    app.mount("/", StaticFiles(directory=FRONTEND_DIR, html=True))
     return app
 
 

@@ -94,5 +94,12 @@ def test_llm_failure_gives_503_without_internal_details(client_for):
     assert "secret" not in response.text
 
 
+def test_frontend_is_served_with_its_assets(client_for):
+    client = client_for(FakeLLM())
+    assert 'id="question"' in client.get("/").text
+    for asset in ("app.js", "style.css"):
+        assert client.get(f"/{asset}").status_code == 200
+
+
 def test_health(client_for):
     assert client_for(FakeLLM()).get("/health").json() == {"status": "ok", "model": "fake"}

@@ -65,3 +65,12 @@ def test_run_grid_scores_only_the_requested_split(tmp_path, monkeypatch):
 def test_committed_grid_config_is_valid():
     grid = retrieval_grid.load_grid(config.ROOT / "configs" / "retrieval" / "grid.yaml")
     assert len(grid.retrievers) == 4
+
+
+def test_selection_prefers_structure_only_when_tied():
+    from scripts.run_retrieval_grid import select
+
+    tied = {("fixed", "hybrid_rerank"): 0.668, ("structure", "hybrid_rerank"): 0.663}
+    assert select(tied) == ("structure", "hybrid_rerank")
+    clear = {("fixed", "hybrid_rerank"): 0.70, ("structure", "hybrid_rerank"): 0.60}
+    assert select(clear) == ("fixed", "hybrid_rerank")

@@ -8,7 +8,8 @@ uvicorn app.backend.main:app --port 8000
 
 - Base locale : `http://localhost:8000`. Documentation interactive : `/docs`.
 - CORS ouvert pour `localhost` et `127.0.0.1`, quel que soit le port.
-- Dès que `app/frontend/index.html` existe, le backend le sert sur `/`.
+- Le backend sert l'interface web (`app/frontend/`) sur `/`.
+- Une question en anglais ou en arabe est traduite en français par le modèle local avant la recherche.
 
 ## `POST /ask` : question libre
 
