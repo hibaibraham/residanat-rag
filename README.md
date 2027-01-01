@@ -40,7 +40,7 @@ The test split is used once, after the `v0.9-eval` tag: `python -m scripts.run_r
 python -m uvicorn app.backend.main:app --port 8000
 ```
 
-Interactive documentation: <http://localhost:8000/docs>. Contract: [docs/api.md](docs/api.md).
+Web interface: <http://localhost:8000>. API documentation: <http://localhost:8000/docs>. Contract: [docs/api.md](docs/api.md).
 
 ## Layout
 
@@ -50,7 +50,9 @@ Interactive documentation: <http://localhost:8000/docs>. Contract: [docs/api.md]
 | `src/retrieval/` | BM25, dense, hybrid (RRF), cross-encoder reranker |
 | `src/generation/` | LLM client, grounded prompts, RAG pipeline, MCQ mode |
 | `src/eval/` | retrieval metrics, grid, gold passages, leakage check |
-| `app/backend/` | FastAPI backend |
+| `src/crosslingual/` | Arabic normalisation, query translation |
+| `src/mcq/` | MediQAl loader, multiple-choice systems |
+| `app/backend/`, `app/frontend/` | FastAPI backend and web interface |
 | `configs/retrieval/` | corpus manifest, grid, selected configuration |
 | `data/eval/open_questions/` | evaluation questions ([format](data/eval/README.md)) |
 

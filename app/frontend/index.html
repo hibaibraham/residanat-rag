@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Résidanat RAG Assistant</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-row">
+      <h1>Résidanat RAG Assistant</h1>
+      <div class="langs" role="group" aria-label="Langue / Language / اللغة">
+        <button type="button" data-lang="fr" lang="fr">Français</button>
+        <button type="button" data-lang="en" lang="en">English</button>
+        <button type="button" data-lang="ar" lang="ar">العربية</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="composer" aria-labelledby="intro">
+      <p id="intro" data-t="intro"></p>
+
+      <div class="modes" role="group" aria-labelledby="intro">
+        <button type="button" data-mode="ask" data-t="modeAsk"></button>
+        <button type="button" data-mode="mcq" data-t="modeMcq"></button>
+      </div>
+
+      <form id="form" novalidate>
+        <label for="question" data-t="question"></label>
+        <textarea id="question" rows="3" maxlength="4000" dir="auto"></textarea>
+
+        <fieldset id="options" hidden>
+          <legend data-t="options"></legend>
+          <div class="option"><label for="opt-A">A</label><input id="opt-A" maxlength="4000" dir="auto" autocomplete="off"></div>
+          <div class="option"><label for="opt-B">B</label><input id="opt-B" maxlength="4000" dir="auto" autocomplete="off"></div>
+          <div class="option"><label for="opt-C">C</label><input id="opt-C" maxlength="4000" dir="auto" autocomplete="off"></div>
+          <div class="option"><label for="opt-D">D</label><input id="opt-D" maxlength="4000" dir="auto" autocomplete="off"></div>
+          <div class="option"><label for="opt-E">E</label><input id="opt-E" maxlength="4000" dir="auto" autocomplete="off"></div>
+        </fieldset>
+
+        <p id="form-error" class="form-error" role="alert"></p>
+        <button id="submit" class="primary" type="submit" data-t="submit"></button>
+      </form>
+
+      <div class="examples">
+        <h2 data-t="examples"></h2>
+        <div id="examples"></div>
+      </div>
+    </section>
+
+    <p id="status" class="sr-only" role="status"></p>
+    <section id="thread" aria-label="Réponses"></section>
+  </main>
+
+  <footer class="wrap">
+    <p id="disclaimer" class="disclaimer" data-t="disclaimer"></p>
+    <p data-t="sourceNote"></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
