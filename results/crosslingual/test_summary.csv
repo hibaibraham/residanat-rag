@@ -1,0 +1,17 @@
+split,retriever,lang,strategy,n,hit@1,hit@5,hit@10,mrr@10,mrr_ci_low,mrr_ci_high
+test,bm25,en,direct,60,0.1167,0.3333,0.3833,0.1951,0.1164,0.28
+test,bm25,en,translate,60,0.4167,0.65,0.75,0.5153,0.4065,0.6208
+test,bm25,en,both,60,0.1833,0.5667,0.7167,0.3663,0.2817,0.4557
+test,bm25,ar,direct,60,0.0,0.05,0.0667,0.0169,0.0019,0.0385
+test,bm25,ar,direct+norm,60,0.0,0.05,0.0667,0.0169,0.0019,0.0385
+test,bm25,ar,translate,60,0.2333,0.5167,0.6,0.3461,0.2499,0.4465
+test,bm25,ar,translate+norm,60,0.2167,0.4667,0.55,0.319,0.2229,0.4202
+test,bm25,ar,both,60,0.2333,0.5167,0.6,0.3489,0.2525,0.451
+test,hybrid_rerank,en,direct,60,0.5,0.7667,0.8,0.6149,0.5056,0.7177
+test,hybrid_rerank,en,translate,60,0.5,0.8667,0.95,0.6738,0.5818,0.7624
+test,hybrid_rerank,en,both,60,0.5167,0.7833,0.9,0.6411,0.5385,0.7415
+test,hybrid_rerank,ar,direct,60,0.3,0.4333,0.4667,0.3635,0.2579,0.4783
+test,hybrid_rerank,ar,direct+norm,60,0.2833,0.4167,0.45,0.3447,0.2368,0.4583
+test,hybrid_rerank,ar,translate,60,0.45,0.7333,0.8,0.5606,0.4557,0.6621
+test,hybrid_rerank,ar,translate+norm,60,0.3833,0.6333,0.7,0.4788,0.3696,0.5869
+test,hybrid_rerank,ar,both,60,0.3167,0.7,0.7833,0.479,0.3788,0.5766

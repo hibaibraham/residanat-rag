@@ -1,0 +1,141 @@
+question_id,lang,query,translation
+CAR02-en,en,How is pulsus paradoxus defined in cardiac tamponade?,Comment le pulsus paradoxus est-il défini dans la tamponade cardiaque ?
+CAR03-en,en,Which abnormal conduction pathway causes Wolff-Parkinson-White syndrome?,Quel chemin de conduction anormal cause la syndrome de Wolff-Parkinson-White ?
+CAR04-en,en,What ECG pattern does acute pericarditis show in the first 24 hours?,Quel modèle d'ECG montre la pericardite aiguë dans les 24 premières heures ?
+CAR06-en,en,What is the main cause of mitral stenosis?,Quelle est la cause principale de la sténose mitrale ?
+CAR07-en,en,Which murmur is typically heard on auscultation in mitral stenosis?,Quel murmure est généralement entendu à l'auscultation dans la sténose mitrale ?
+CAR09-en,en,Which exertional symptoms reveal aortic stenosis?,Quels symptômes d'effort révèlent une sténose aortique ?
+CAR10-en,en,Which chest X-ray sign reflects lymphatic congestion in left ventricular failure?,Quel signe de radiographie thoracique reflète la congestion lymphatique dans l'échec de la fonction ventriculaire gauche ?
+CAR11-en,en,"In hypertrophic cardiomyopathy, which age at diagnosis is a risk factor for sudden death?",À quelle âge le diagnostic de cardiomyopathie hypertrophique est-il un facteur de risque de décès subit ?
+CAR13-en,en,What is the maximum recommended delay between first medical contact and primary angioplasty in ST-elevation myocardial infarction?,Quel est le délai maximum recommandé entre le premier contact médical et l'angioplastie primaire dans l'infarctus myocardique à élévation de ST ?
+NEP01-en,en,Which proteinuria threshold defines nephrotic syndrome in adults?,Quel seuil de protéinurie définit la néphropathie néphrotique chez les adultes ?
+NEP03-en,en,Against which target are the circulating antibodies of membranous nephropathy directed?,Les anticorps circulants de la néphropathie membranaire sont-ils dirigés contre quel cible ?
+NEP04-en,en,Above which serum potassium level is hyperkalaemia considered severe?,À quel niveau de potassium sérique est-on considéré comme ayant une hyperkaliémie sévère ?
+NEP05-en,en,Which neurological complication is feared when chronic hyponatraemia is corrected too fast?,Quelle complication neurologique est redoutée lorsque l'hyponatrémie chronique est corrigée trop rapidement ?
+NEP07-en,en,Which muscle enzyme measured in the blood confirms rhabdomyolysis?,Quel muscle-enzyme mesuré dans le sang confirme la rhabdomyolyse ?
+NEP08-en,en,"From which level is microalbuminuria pathological in diabetes, and above which level is it called proteinuria?","À quel niveau de microalbuminurie est-elle pathologique dans le diabète, et à quel niveau est-elle appelée protéinurie ?"
+NEP10-en,en,Which clearance defines stage 5 (end-stage) chronic kidney disease?,Quelle clarté définit la stade 5 (insuffisance rénale chronique en phase terminale) de la maladie rénale chronique ?
+NEP12-en,en,By how many mmol/L at most may serum sodium be raised in 24 hours when correcting chronic hyponatraemia?,La concentration de sodium sanguin peut-elle être augmentée de plus de mmol/L en 24 heures lors de la correction d'une hyponatrémie chronique ?
+INF02-en,en,"Which animal is the usual definitive host of Echinococcus granulosus, the agent of hydatid cyst?","Quel animal est l'hôte définitif habituel d'Echinococcus granulosus, l'agent de la kyste hydatique ?"
+INF03-en,en,"Which bacterium causes Mediterranean spotted fever, and which vector transmits it?","Quel bactérium cause la fièvre boutonnosaire méditerranéenne, et quel vecteur la transmet ?"
+INF04-en,en,Which skin lesion is characteristic of Mediterranean spotted fever?,Quelle lésion cutanée est caractéristique de la fièvre boutonnée méditerranéenne ?
+INF06-en,en,Which neurotoxin produced by Clostridium tetani causes tetanus?,Quel neurotoxine produit par Clostridium tetani est responsable de la tetanie ?
+INF08-en,en,"How many injections does the Essen rabies vaccination schedule include, and on which days?","Combien de injections comprend le calendrier de vaccination contre la rage d'Essen, et sur quelles journées ?"
+INF09-en,en,"What is the recommended treatment of early syphilis, and at what dose?","Quel est le traitement recommandé de la syphilis précoce, et à quelle dose ?"
+INF10-en,en,"In an HIV-infected patient seropositive for toxoplasmosis, below which CD4 count is prophylaxis recommended?",À quel niveau de compte CD4 est recommandée la prophylaxie chez un patient infecté par le VIH et séropositif pour la toxoplasmose ?
+INF12-en,en,"What is the dose of intravenous artesunate, in mg/kg, in severe malaria?","Quelle est la dose d'artésunate intraveineuse, en mg/kg, dans la malaria grave ?"
+INF13-en,en,"In the PAIR technique for hydatid cyst, at what dose is albendazole given alongside?",Quelle dose d'albendazole est administrée en association ?
+END01-en,en,What is the autoimmune mechanism of hyperthyroidism in Graves' disease?,Quel est le mécanisme auto-immun de l'hypothyroïdie dans la maladie de Graves ?
+END03-en,en,Which electrolyte disorder and which blood pressure abnormality does Conn's syndrome cause?,Quelle maladie électrolytique et quelle anomalie de la pression artérielle est-elle due à la maladie de Conn ?
+END04-en,en,Which urinary metabolites are measured to diagnose a phaeochromocytoma?,Quels métabolites urinaires sont mesurés pour diagnostiquer une phéochromocytome ?
+END05-en,en,Over what period does glycated haemoglobin (HbA1c) reflect blood glucose?,Sur quelle période le glycosyl-hémoglobine (HbA1c) reflète-t-il le glucose sanguin ?
+END06-en,en,Which rare but serious adverse effect is feared with metformin?,Quel rare mais grave effet secondaire est redouté avec la méformine ?
+END08-en,en,Which blood glucose threshold defines hypoglycaemia in a non-diabetic person?,Quel seuil de glycémie sanguine définit une hypoglycémie chez une personne non diabétique ?
+END09-en,en,Which fasting blood glucose defines diabetes mellitus?,Quel taux de glucose sanguin en jeûne définit la diabète sucré ?
+END10-en,en,What is the almost constant cause of acromegaly?,Quel est la cause presque constante de l'acromégalie ?
+END11-en,en,What intravenous bolus dose of hydrocortisone is given in acute adrenal insufficiency?,Quelle dose de bolus intraveineuse de hydrocortisone est administrée dans l'insuffisance adrénale aiguë ?
+HEM02-en,en,"Which vitamin deficiency causes Biermer's disease, and through what mechanism?","Quelle déficience en vitamine provoque-t-elle la maladie de Biermer, et par quel mécanisme ?"
+HEM03-en,en,Which clotting factor is deficient in haemophilia B?,Quel facteur de coagulation est déficient dans la hémophilie B ?
+HEM04-en,en,Which cytogenetic abnormality confirms the diagnosis of chronic myeloid leukaemia?,Quelle anomalie cytogénétique confirme le diagnostic de la leucémie myéloïde chronique ?
+HEM06-en,en,What is the mainstay of treatment for thrombotic thrombocytopenic purpura?,Quel est le principal traitement de la thrombotique thrombocytopenique purpura ?
+HEM07-en,en,Which gene mutation is most often found in hereditary haemochromatosis?,Quelle mutation génétique est la plus souvent trouvée dans la hémochromatose héréditaire ?
+HEM08-en,en,Which antidote reverses unfractionated heparin?,Quel antidote révère le héparine non fractionnée ?
+HEM10-en,en,Which mutation is almost always present in polycythaemia vera?,Quelle mutation est presque toujours présente dans la polycythémie vera ?
+HEM11-en,en,What triggers a haemolytic crisis in a patient with G6PD deficiency?,Quel facteur déclenche une crise hémolytique chez un patient atteint de déficience en G6PD ?
+HEM12-en,en,"What is the starting dose of deferasirox, in mg/kg/day, in beta-thalassaemia major?","Quelle est la dose initiale de deferasirox, en mg/kg/jour, dans la drépanocytose majeure en bêta ?"
+PED01-en,en,What is the main cause of bronchiolitis in infants?,Quel est la principale cause de la bronchiolite chez les nourrissons ?
+PED02-en,en,Which early sign is characteristic of measles?,Quel signe précoce est caractéristique de la rougeole ?
+PED03-en,en,"Which treatment lowers the risk of cardiac damage in Kawasaki disease, and by how much?","Quel traitement réduit le risque de lésions cardiaques dans la maladie de Kawasaki, et de combien ?"
+PED04-en,en,Which imaging test comes first when intussusception is suspected?,Quel examen d'imagerie doit être réalisé en premier lieu lorsqu'une intussusception est suspectée ?
+PED06-en,en,Which enzyme is deficient in phenylketonuria?,Quel enzyme est déficient dans la phénylpyruvéturie ?
+PED08-en,en,What is the most common kidney tumour in children?,Quel est le plus commun des tumeurs du rein chez l'enfant ?
+PED10-en,en,What makes a febrile seizure complex?,Qu'est-ce qui caractérise une crise fébrile complexe ?
+PED11-en,en,Which virus causes roseola infantum?,Quel virus provoque la roseola infantum ?
+PED13-en,en,"What is the monthly dose of palivizumab, in mg/kg, for infants born preterm?","Quelle est la dose mensuelle de palivizumab, en mg/kg, pour les nourrissons nés avant terme ?"
+NEU02-en,en,After how long is a generalised convulsive seizure considered status epilepticus?,Quelle est la durée après laquelle une crise convulsive généralisée est considérée comme un état d'épilepsie ?
+NEU04-en,en,How is an acute cluster headache attack treated?,Comment est traité un attaque de céphalée cluster aiguë ?
+NEU06-en,en,What do the autoantibodies mainly target in myasthenia gravis?,Quels sont les principaux antigènes visés par les autoanticorps dans la myasthénie gravis ?
+NEU07-en,en,Which artery is typically torn in an intracranial epidural haematoma?,Quelle artère est généralement déchirée dans un hématome épidural intracranien ?
+NEU08-en,en,What is the leading cause of subarachnoid haemorrhage?,Quel est la cause principale de l'hémorragie sous-arachnoïdienne ?
+NEU09-en,en,Which clinical triad suggests acute vitamin B1 deficiency in a patient with alcoholism?,Quel triad clinique suggère une déficience aiguë en vitamine B1 chez un patient alcoolique ?
+NEU10-en,en,Which nerve is compressed in carpal tunnel syndrome?,Quel nerf est comprimé dans la maladie du canal carpien ?
+NEU11-en,en,"What is the dose of alteplase, in mg/kg, for ischaemic stroke?","Quelle est la dose d'altéplase, en mg/kg, pour l'infarctus cérébral ischémique ?"
+NEU12-en,en,"What total dose of intravenous immunoglobulin, in g/kg, is used in Guillain-Barré syndrome?","Quelle dose totale de globulines intraveineuses, en g/kg, est utilisée dans la syndrome de Guillain-Barré ?"
+URG01-en,en,What dose and route of adrenaline are recommended for severe anaphylaxis in adults?,Quelle dose et quelle voie d'administration de l'adrénaline sont recommandées pour une anaphylaxie sévère chez les adultes ?
+URG02-en,en,How is carbon monoxide poisoning treated?,Comment est traitée l'intoxication au monoxyde de carbone ?
+URG03-en,en,Which antidote is used for acetaminophen overdose?,Quel antidote est utilisé pour l'overdose d'acétaminophène ?
+URG04-en,en,Why might a patient who wakes up after naloxone relapse?,Pourquoi un patient qui se réveille après naloxone pourrait-il faire une rechute ?
+URG05-en,en,What are the lowest and highest Glasgow Coma Scale scores and what do they mean?,Quels sont les scores les plus bas et les plus élevés de l'échelle de Glasgow et ce qu'ils signifient ?
+URG09-en,en,What core temperature defines hypothermia?,Quelle température de température centrale définit l'hypothermie ?
+URG11-en,en,What is the initial adult dose of pralidoxime in organophosphate poisoning?,Quelle est la dose initiale adulte de pralidoxime dans la toxicité par les organophosphates ?
+URG12-en,en,What is the loading dose of fomepizole in ethylene glycol poisoning?,Quelle est la dose initiale de fomepizole dans l'intoxication à l'éthylène glycol ?
+CAR02-ar,ar,كيف يُعرَّف النبض المتناقض في السطام القلبي؟,Qu'est-ce qu'un pouls contradictoire dans la phase de contraction cardiaque ?
+CAR03-ar,ar,ما مسار التوصيل الشاذ المسؤول عن متلازمة وولف باركنسون وايت؟,Quel est le trajet anormal de la transmission responsable de la maladie de Parkinson-Wolff ?
+CAR04-ar,ar,ما المظهر الذي يُظهره تخطيط القلب في التهاب التامور الحاد خلال الأربع والعشرين ساعة الأولى؟,Quel est l'aspect que montre l'échocardiogramme dans l'endocardite aiguë pendant les 24 premières heures ?
+CAR06-ar,ar,ما السبب الرئيسي لتضيق الصمام التاجي؟,Quel est le principal facteur de sténose de la valve aortique ?
+CAR07-ar,ar,ما النفخة التي تُسمع عادةً عند تسمّع تضيق الصمام التاجي؟,Quelle est la bruit cardiaque qui est généralement entendu lors d'une sténose coronarienne ?
+CAR09-ar,ar,ما أعراض الجهد التي تكشف تضيق الصمام الأبهري؟,Quelles sont les manifestations du travail qui révèlent la sténose de la valve aortique ?
+CAR10-ar,ar,ما العلامة في صورة الصدر الشعاعية التي تعكس الركود اللمفاوي في قصور البطين الأيسر؟,Quelle est la marque sur l'image radiographique du thorax qui reflète la stase lymphatique dans la faillite du ventricule gauche ?
+CAR11-ar,ar,في اعتلال عضلة القلب الضخامي، ما العمر عند التشخيص الذي يُعدّ عامل خطر للموت المفاجئ؟,"À quelle âge, lors du diagnostic, est considéré comme un facteur de risque pour un décès soudain dans la cardiomyopathie hypertrophique ?"
+CAR13-ar,ar,ما أقصى مهلة موصى بها بين أول اتصال طبي ورأب الأوعية الأولي في احتشاء عضلة القلب مع ارتفاع القطعة ST؟,Quelle est la durée maximale recommandée entre le premier contact médical et la première angioplastie dans un infarctus du myocarde avec élévation de la section ST ?
+NEP01-ar,ar,ما عتبة البيلة البروتينية التي تحدد المتلازمة الكلائية عند البالغ؟,Quelle est la limite de la protéinurie qui définit la maladie de Focalin chez l'adulte ?
+NEP03-ar,ar,ضد أي هدف تتوجه الأجسام المضادة الجائلة في التهاب كبيبات الكلى الغشائي؟,Quel est l'objectif visé par les anticorps circulants dans la néphrite glomérulaire ?
+NEP04-ar,ar,ابتداءً من أي مستوى للبوتاسيوم في الدم يُعدّ فرط البوتاسيوم شديداً؟,À partir de quel niveau de potassium sanguin est-on considéré comme ayant une hyperkaliémie sévère ?
+NEP05-ar,ar,ما المضاعفة العصبية التي يُخشى منها عند التصحيح السريع جداً لنقص الصوديوم المزمن؟,Quelle est la complication neurologique redoutée lors d'un traitement rapide d'un déficit chronique en sodium ?
+NEP07-ar,ar,ما الإنزيم العضلي الذي يؤكد قياسه في الدم انحلال الربيدات؟,Quel est l'enzyme musculaire dont la quantité mesurée dans le sang indique la dégradation des myofibrilles ?
+NEP08-ar,ar,ابتداءً من أي قيمة تصبح البيلة الألبومينية الدقيقة مرضية عند السكري، وفوق أي قيمة نتحدث عن بيلة بروتينية؟,"À partir de quelle valeur devient la protéinurie microalbuminurique pathologique dans le diabète, et au-dessus de quelle valeur on parle de protéinurie ?"
+NEP10-ar,ar,ما التصفية التي تحدد المرحلة الخامسة (النهائية) من القصور الكلوي المزمن؟,Quelle est la fonction rénale qui définit la cinquième (dernière) étape de la maladie rénale chronique ?
+NEP12-ar,ar,بكم ملي مول/لتر كحد أقصى يمكن رفع الصوديوم في الدم خلال 24 ساعة عند تصحيح نقص الصوديوم المزمن؟,Combien de mEq/L de sodium maximum peut-on augmenter en 24 heures pour corriger une carence chronique en sodium ?
+INF02-ar,ar,ما الحيوان الذي يُعدّ المضيف النهائي المعتاد للمشوكة الحبيبية المسببة للكيس العداري؟,Quel est l'hôte final habituel de la gêne hystérique responsable de la hydroadénite ?
+INF03-ar,ar,ما البكتيريا المسببة للحمى المبقعة المتوسطية، وما الناقل الذي ينقلها؟,Quelle est la bactérie responsable de la fièvre typhoïde méditerranéenne et quel est son vecteur de transmission ?
+INF04-ar,ar,ما الآفة الجلدية المميزة للحمى المبقعة المتوسطية؟,Quelle est la lésion cutanée caractéristique de la fièvre typhoïde méditerranéenne ?
+INF06-ar,ar,ما الذيفان العصبي الذي تنتجه المطثية الكزازية ويسبب الكزاز؟,Quel est le toxine neurologique produite par Clostridium tetani qui cause la tetanie ?
+INF08-ar,ar,كم حقنة يتضمن بروتوكول إيسن للتلقيح ضد داء الكلب، وفي أي أيام؟,"Combien de doses comprend le protocole d'Eisen contre la rage, et à quelles dates ?"
+INF09-ar,ar,ما العلاج الموصى به للزهري المبكر، وبأي جرعة؟,"Quel est le traitement recommandé pour la syphilis précoce, et à quelle dose ?"
+INF10-ar,ar,عند مريض مصاب بفيروس نقص المناعة البشرية وإيجابي المصل لداء المقوسات، تحت أي عدد من خلايا CD4 يوصى بالوقاية؟,"À un patient atteint du VIH et positif au test de la maladie de Pneumocystis, quel est le nombre de cellules CD4 au-dessous duquel il est recommandé de prendre des précautions ?"
+INF12-ar,ar,ما جرعة الأرتيسونات الوريدي (ملغ/كغ) في الملاريا الوخيمة؟,Quelle est la dose d'artésunate intraveineuse (mg/kg) dans la malaria grave ?
+INF13-ar,ar,في تقنية PAIR لعلاج الكيس العداري، بأي جرعة يُشرك الألبيندازول؟,Quelle dose d'albendazole est utilisée dans la technique PAIR pour traiter la cyste hydatidienne ?
+END01-ar,ar,ما الآلية المناعية الذاتية لفرط نشاط الغدة الدرقية في داء غريفز (بازدو)؟,Quelle est l'immunité auto-immune mécanisme derrière l'hyperréactivité de la glande thyroïde dans la maladie de Graves (Bazin) ?
+END03-ar,ar,ما الاضطراب الشاردي والاضطراب في ضغط الدم اللذان تسببهما متلازمة كون؟,Quels sont les troubles anxieux et l'hypertension qui sont causés par la maladie de Conn ?
+END04-ar,ar,ما المستقلبات البولية التي تُقاس لتشخيص ورم القواتم؟,Quelles sont les substances urinaires qui sont mesurées pour le diagnostic du syndrome des cellules de Castleman ?
+END05-ar,ar,على أي فترة يعكس الهيموغلوبين السكري (HbA1c) مستوى السكر في الدم؟,Quelle période reflète le HbA1c le niveau de sucre dans le sang ?
+END06-ar,ar,ما الأثر الجانبي النادر لكن الخطير الذي يُخشى مع الميتفورمين؟,Quel est l'effet secondaire rare mais grave qui est craint avec la metformine ?
+END08-ar,ar,ما عتبة السكر في الدم التي تحدد نقص السكر عند غير المصاب بالسكري؟,Quelle est la limite de glycémie qui définit la hypoglycémie chez les non diabétiques ?
+END09-ar,ar,ما نسبة السكر في الدم على الريق التي تحدد داء السكري؟,Quelle est la valeur de glycémie en jeûne qui définit le diabète sucré ?
+END10-ar,ar,ما السبب شبه الدائم لضخامة الأطراف؟,Quel est le motif récurrent d'acromégalie ?
+END11-ar,ar,ما جرعة الهيدروكورتيزون الوريدية التي تُعطى دفعةً واحدة في القصور الكظري الحاد؟,Quelle dose de hydrocortisone intraveineuse est administrée en une seule dose dans le glomérulonéphrite aiguë ?
+HEM02-ar,ar,ما نقص الفيتامين المسبب لداء بيرمر، وما آليته؟,"Quel est le déficit en vitamine qui cause la maladie de Biermer, et comment se produit-il ?"
+HEM03-ar,ar,أي عامل من عوامل التخثر ينقص في الهيموفيليا ب؟,Quel facteur de coagulation est diminué dans l'hémophilie B ?
+HEM04-ar,ar,ما الشذوذ الكروموسومي الذي يؤكد تشخيص ابيضاض الدم النقوي المزمن؟,Quel est le défect chromosomique qui confirme le diagnostic de leucémie myéloïde chronique ?
+HEM06-ar,ar,ما أساس علاج فرفرية نقص الصفيحات التخثرية؟,Quel est le fondement du traitement de la thrombocytopénie hémorragique ?
+HEM07-ar,ar,ما الطفرة الجينية الأكثر شيوعا في داء ترسب الأصبغة الدموية الأولي؟,Quelle est la mutation génétique la plus fréquente dans la drépanocytose hémolytique majeure ?
+HEM08-ar,ar,ما الترياق الذي يعاكس مفعول الهيبارين غير المجزأ؟,Quel est le traitement qui annule l'effet du hémophile non dérivé ?
+HEM10-ar,ar,ما الطفرة الموجودة بشكل شبه دائم في كثرة الحمر الحقيقية؟,Quelle est la mutation présente de manière quasi permanente dans les globules rouges normaux ?
+HEM11-ar,ar,ما الذي يحرض نوبة انحلال الدم لدى مريض مصاب بعوز G6PD؟,Quel est le facteur qui déclenche une crise d'hémolyse chez un patient atteint d'une déficience en G6PD ?
+HEM12-ar,ar,ما الجرعة الابتدائية للديفيرازيروكس (ملغ/كغ/يوم) في الثلاسيميا بيتا الكبرى؟,Quelle est la dose initiale de déférasirox (mg/kg/jour) dans la thalassémie majeure à transferrine?
+PED01-ar,ar,ما العامل الرئيسي المسبب لالتهاب القصيبات عند الرضيع؟,Quel est le principal facteur de risque de l'yncéphalite chez le nouveau-né ?
+PED02-ar,ar,ما العلامة المبكرة المميزة للحصبة؟,Quelle est la marque précoce caractéristique de la rougeole ?
+PED03-ar,ar,ما العلاج الذي يقلل خطر إصابة القلب في داء كاواساكي، وبأي نسبة؟,"Quel traitement réduit le risque de maladie cardiaque dans la maladie de Kawasaki, et à quel pourcentage ?"
+PED04-ar,ar,ما فحص التصوير الأول عند الاشتباه بانغلاف الأمعاء؟,Quel examen d'imagerie est le premier à effectuer en cas de soupçon d'occlusion intestinale ?
+PED06-ar,ar,ما الإنزيم الناقص في بيلة الفينيل كيتون؟,Quel est l'enzyme en déficit dans la biphénylkétourie ?
+PED08-ar,ar,ما أكثر أورام الكلى شيوعا عند الأطفال؟,Quelles sont les tumeurs rénales les plus fréquentes chez les enfants ?
+PED10-ar,ar,متى تعتبر النوبة الاختلاجية الحموية معقدة؟,Quand une crise convulsive aiguë est-elle considérée comme complexe ?
+PED11-ar,ar,ما الفيروس المسبب للوردية الطفلية؟,Quel est le virus responsable de la varicelle chez l'enfant ?
+PED13-ar,ar,ما الجرعة الشهرية للباليفيزوماب (ملغ/كغ) لدى الرضع المولودين قبل الأوان؟,Quelle est la dose mensuelle de palivizumab (mg/kg) chez les prématurés ?
+NEU02-ar,ar,بعد أي مدة تعتبر النوبة الاختلاجية المعممة حالة صرعية؟,Quelle est la durée pendant laquelle une crise généralisée est considérée comme étant une attaque de l'épilepsie ?
+NEU04-ar,ar,كيف تعالج النوبة الحادة من الصداع العنقودي؟,Comment traiter l'attaque aiguë de la migraine ?
+NEU06-ar,ar,ما الهدف الرئيسي للأجسام المضادة الذاتية في الوهن العضلي الوبيل؟,Quel est l'objectif principal des anticorps auto-immuns dans la maladie de Duchenne ?
+NEU07-ar,ar,ما الشريان الذي يتمزق عادة في الورم الدموي فوق الجافية داخل القحف؟,Quel est le vaisseau sanguin qui se rompt généralement dans l'hématome sous-dural intracranien ?
+NEU08-ar,ar,ما السبب الأول للنزف تحت العنكبوتية؟,Quel est le premier facteur de risque pour le saignement sous-épidérmique ?
+NEU09-ar,ar,ما الثلاثي السريري الذي يوحي بنقص حاد في فيتامين ب1 لدى مدمن الكحول؟,Quel est le triadé clinique qui suggère une carence aiguë en vitamine B1 chez un alcoolique ?
+NEU10-ar,ar,ما العصب المنضغط في متلازمة النفق الرسغي؟,Quel nerf est comprimé dans la syndrome du canal radial ?
+NEU11-ar,ar,ما جرعة الألتيبلاز (ملغ/كغ) في السكتة الدماغية الإقفارية؟,Quelle est la dose d'altéplase (mg/kg) dans l'AVC ?
+NEU12-ar,ar,ما الجرعة الإجمالية للغلوبولينات المناعية الوريدية (غ/كغ) في متلازمة غيلان باريه؟,Quelle est la dose totale de globulines intraveineuses (g/kg) dans la maladie de Guillain-Barré ?
+URG01-ar,ar,ما جرعة الأدرينالين وطريقة إعطائه في التأق الشديد لدى البالغ؟,Quelle est la dose d'adrénaline et comment l'administrer en cas d'asthme aigu chez l'adulte ?
+URG02-ar,ar,كيف يعالج التسمم بأول أكسيد الكربون؟,Comment traite-t-on l'intoxication au monoxyde de carbone ?
+URG03-ar,ar,ما الترياق المستعمل عند فرط جرعة الأسيتامينوفين؟,Quel est le traitement utilisé en cas d'overdose d'acétaminophène ?
+URG04-ar,ar,لماذا قد ينتكس مريض استعاد وعيه بعد إعطاء النالوكسون؟,Pourquoi un patient qui a retrouvé connaissance après avoir reçu la naloxone peut-il s'évanouir ?
+URG05-ar,ar,ما أدنى وأعلى قيمة في مقياس غلاسكو للغيبوبة وما معناهما؟,Quel est le score le plus bas et le plus élevé sur l'échelle de Glasgow de la comateuse et ce qu'ils signifient ?
+URG09-ar,ar,ما درجة الحرارة المركزية التي تعرف انخفاض حرارة الجسم؟,Quelle est la température centrale qui définit une hypothermie ?
+URG11-ar,ar,ما الجرعة الابتدائية للبراليدوكسيم لدى البالغ المتسمم بمركب فوسفوري عضوي؟,Quelle est la dose initiale de phénoxycidine chez l'adulte intoxiqué par un composé phosphoré organique ?
+URG12-ar,ar,ما جرعة التحميل للفوميبيزول في التسمم بالإيثيلين غليكول؟,Quelle est la dose de charge pour le fomépipizole dans le saturnisme par l'éthanol ?

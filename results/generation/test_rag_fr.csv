@@ -1,0 +1,3 @@
+system,slice,n,n_answerable,n_unanswerable,refusal_accuracy,correct_refusal_rate,false_refusal_rate,f1,gold_recall,gold_recall_answered,cited_rate,lang_match,citation_hit,faithfulness,numeric_fidelity,n_numbers,refusal_accuracy_ci_low,refusal_accuracy_ci_high,gold_recall_ci_low,gold_recall_ci_high
+test_rag_fr,overall,70,60,10,0.8571,0.2,0.0333,0.4309,0.7652,0.7916,1.0,1.0,0.7586,0.84,0.8636,88,0.7714,0.9286,0.6897,0.8327
+test_rag_fr,lang:fr,70,60,10,0.8571,0.2,0.0333,0.4309,0.7652,0.7916,1.0,1.0,0.7586,0.84,0.8636,88,0.7714,0.9286,0.6897,0.8327

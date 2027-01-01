@@ -1,0 +1,13 @@
+split,chunking,retriever,lang,n,hit@1,hit@3,hit@5,hit@10,mrr@10,mrr_ci_low,mrr_ci_high,ms_per_query
+test,structure,bm25,fr,60,0.4333,0.6667,0.7833,0.85,0.5744,0.4714,0.6792,0.3
+test,structure,bm25,en,60,0.1167,0.25,0.3333,0.3833,0.1951,0.1164,0.28,0.2
+test,structure,bm25,ar,60,0.0,0.0167,0.05,0.0667,0.0169,0.0019,0.0385,0.1
+test,structure,dense,fr,60,0.45,0.7333,0.7833,0.85,0.5891,0.4851,0.6892,23.0
+test,structure,dense,en,60,0.3667,0.6333,0.7167,0.8,0.5232,0.4237,0.6225,20.3
+test,structure,dense,ar,60,0.1667,0.3167,0.35,0.4333,0.2507,0.159,0.3451,19.5
+test,structure,hybrid,fr,60,0.5167,0.7333,0.85,0.9167,0.6409,0.5388,0.7409,20.0
+test,structure,hybrid,en,60,0.3,0.5167,0.6167,0.7167,0.4227,0.3236,0.5265,19.4
+test,structure,hybrid,ar,60,0.15,0.3333,0.35,0.4333,0.241,0.1542,0.3333,21.4
+test,structure,hybrid_rerank,fr,60,0.6,0.85,0.9333,0.9333,0.7239,0.6283,0.8117,1880.6
+test,structure,hybrid_rerank,en,60,0.5,0.7167,0.7667,0.8,0.6149,0.5056,0.7177,1850.9
+test,structure,hybrid_rerank,ar,60,0.3,0.4167,0.4333,0.4667,0.3635,0.2579,0.4783,2219.3
