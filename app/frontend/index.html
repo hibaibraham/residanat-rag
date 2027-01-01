@@ -20,9 +20,9 @@
   </header>
 
   <main class="wrap">
-    <section class="composer" aria-labelledby="intro">
-      <p id="intro" data-t="intro"></p>
+    <p id="intro" data-t="intro"></p>
 
+    <section class="composer" aria-labelledby="intro">
       <div class="modes" role="group" aria-labelledby="intro">
         <button type="button" data-mode="ask" data-t="modeAsk"></button>
         <button type="button" data-mode="mcq" data-t="modeMcq"></button>
@@ -31,6 +31,7 @@
       <form id="form" novalidate>
         <label for="question" data-t="question"></label>
         <textarea id="question" rows="3" maxlength="4000" dir="auto"></textarea>
+        <p id="paste-hint" class="hint" data-t="pasteHint" hidden></p>
 
         <fieldset id="options" hidden>
           <legend data-t="options"></legend>
@@ -42,14 +43,17 @@
         </fieldset>
 
         <p id="form-error" class="form-error" role="alert"></p>
-        <button id="submit" class="primary" type="submit" data-t="submit"></button>
+        <div class="actions">
+          <button id="submit" class="primary" type="submit" data-t="submit"></button>
+          <button id="clear" class="plain" type="button" data-t="clear"></button>
+        </div>
       </form>
-
-      <div class="examples">
-        <h2 data-t="examples"></h2>
-        <div id="examples"></div>
-      </div>
     </section>
+
+    <aside class="examples">
+      <h2 data-t="examples"></h2>
+      <div id="examples"></div>
+    </aside>
 
     <p id="status" class="sr-only" role="status"></p>
     <section id="thread" aria-label="Réponses"></section>

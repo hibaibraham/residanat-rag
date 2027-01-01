@@ -8,7 +8,9 @@ const TEXT = {
     modeMcq: "QCM",
     question: "Votre question",
     options: "Propositions (au moins deux)",
+    pasteHint: "Collez ici le QCM entier : les propositions A à E se remplissent toutes seules.",
     submit: "Obtenir la réponse",
+    clear: "Effacer",
     examples: "Essayer un exemple",
     disclaimer: "Prototype de recherche pour la révision. Ne constitue pas un avis médical.",
     sourceNote: "Sources : articles médicaux de Wikipédia en français (CC BY-SA 4.0).",
@@ -52,7 +54,9 @@ const TEXT = {
     modeMcq: "Multiple choice",
     question: "Your question",
     options: "Options (at least two)",
+    pasteHint: "Paste the whole question here: options A to E fill in by themselves.",
     submit: "Get the answer",
+    clear: "Clear",
     examples: "Try an example",
     disclaimer: "Research prototype for exam revision. Not medical advice.",
     sourceNote: "Sources: medical articles from French Wikipedia (CC BY-SA 4.0).",
@@ -96,7 +100,9 @@ const TEXT = {
     modeMcq: "اختيار من متعدد",
     question: "سؤالك",
     options: "الاقتراحات (اثنان على الأقل)",
+    pasteHint: "ألصق السؤال كاملًا هنا: تُملأ الاقتراحات من A إلى E تلقائيًا.",
     submit: "الحصول على الإجابة",
+    clear: "مسح",
     examples: "جرّب مثالًا",
     disclaimer: "نموذج بحثي للمراجعة، ولا يُعدّ استشارة طبية.",
     sourceNote: "المصادر: مقالات طبية من ويكيبيديا بالفرنسية (CC BY-SA 4.0).",
@@ -175,6 +181,7 @@ function setLang(lang) {
 function setMode(mode) {
   state.mode = mode;
   $("options").hidden = mode !== "mcq";
+  $("paste-hint").hidden = mode !== "mcq";
   document.querySelectorAll("[data-mode]").forEach((b) => {
     b.setAttribute("aria-pressed", String(b.dataset.mode === mode));
   });
@@ -192,10 +199,36 @@ function renderExamples() {
     dir: "auto",
     onclick: () => {
       $("question").value = ex.question;
-      KEYS.forEach((k) => { $(`opt-${k}`).value = ex.options?.[k] ?? ""; });
+      fillOptions(ex.options);
       $("question").focus();
     },
   })));
+}
+
+function fillOptions(options = {}) {
+  KEYS.forEach((k) => { $(`opt-${k}`).value = options[k] ?? ""; });
+}
+
+/** Split a pasted question into its text and its options, or return null if it has none.
+ *  The letters must follow each other from A, first at the start of lines, then anywhere. */
+function splitMcq(text) {
+  const clean = text.replace(/\r/g, "").replace(/\n\s*(?:→|réponses?\s*:|answers?\s*:)[\s\S]*$/i, "");
+  for (const before of ["(?:^|\\n)[ \\t]*(?:[-•*][ \\t]*)?", "\\s"]) {
+    const marks = [];
+    for (const key of KEYS) {
+      const from = marks.length ? marks[marks.length - 1].end : 0;
+      const found = new RegExp(`${before}${key}[ \\t]*[).:\\-–][ \\t]*(?=\\S)`).exec(clean.slice(from));
+      if (!found) break;
+      marks.push({ key, start: from + found.index, end: from + found.index + found[0].length });
+    }
+    if (marks.length < 2) continue;
+    const tidy = (s) => s.replace(/\s+/g, " ").trim();
+    return {
+      question: tidy(clean.slice(0, marks[0].start)),
+      options: Object.fromEntries(marks.map((m, i) => [m.key, tidy(clean.slice(m.end, marks[i + 1]?.start))])),
+    };
+  }
+  return null;
 }
 
 /** Read the form, or show what is missing and return null. */
@@ -287,7 +320,8 @@ function renderAnswer(data, request, t) {
         ...Object.entries(request.body.options).map(([key, text]) => {
           const picked = data.selected_options.includes(key);
           return el("li", { className: picked ? "picked" : "" },
-            el("span", { textContent: key }),
+            el("span", { className: "box", ariaHidden: "true" }),
+            el("span", { className: "letter", textContent: key }),
             el("span", { textContent: text, dir: "auto" }),
             picked ? el("span", { className: "tag", textContent: t.picked }) : null);
         })));
@@ -366,6 +400,22 @@ $("form").addEventListener("submit", (event) => {
 $("question").addEventListener("keydown", (event) => {
   if (event.key === "Enter" && (event.ctrlKey || event.metaKey)) $("form").requestSubmit();
 });
+
+$("question").addEventListener("paste", (event) => {
+  const mcq = splitMcq(event.clipboardData.getData("text/plain"));
+  if (!mcq) return;
+  event.preventDefault();
+  setMode("mcq");
+  const box = $("question");
+  box.setRangeText(mcq.question, box.selectionStart, box.selectionEnd, "end");
+  fillOptions(mcq.options);
+});
+$("clear").onclick = () => {
+  $("question").value = "";
+  fillOptions();
+  $("form-error").textContent = "";
+  $("question").focus();
+};
 
 const preferred = (navigator.language || "fr").slice(0, 2);
 setLang(TEXT[preferred] ? preferred : "fr");
