@@ -347,8 +347,8 @@ function renderSource(s, number, prefix, t) {
   if (facts.length) meta.append(`${meta.childNodes.length ? " · " : ""}${facts.join(" · ")}`);
   const summary = el("summary", {},
     number ? el("span", { className: "num", textContent: number }) : null,
-    el("span", { textContent: s.title }),
-    s.section ? el("span", { className: "section", textContent: ` · ${s.section}` }) : null);
+    el("span", { textContent: s.title, dir: "auto" }),
+    s.section ? el("span", { className: "section", textContent: ` · ${s.section}`, dir: "auto" }) : null);
   const details = el("details", { className: "source" }, summary,
     // The passages are in French whatever the language of the interface.
     el("p", { className: "passage", lang: "fr", dir: "auto", textContent: s.text }), meta);
